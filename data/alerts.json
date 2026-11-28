@@ -1,12 +1,52 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T18:28:42.474305Z",
+  "generated_at": "2026-11-28T23:56:37.295506Z",
   "alerts": [
+    {
+      "id": "GF-BB560DC05C8982",
+      "level": "review",
+      "title": "الدفاعات الجوية السعودية تعترض صاروخين باليستيين استهدفا المنطقة الشرقية - جريدة القدس",
+      "published_at": "2026-11-28T23:45:03Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "جريدة القدس",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUpmeUZTXzVxTUdLcTNjSFYzdmpkYlVnOEtadGZoSXdUcVlVMHdRbm9PVld2RnBKeU0zME9aV2dIbUhFMUcwaUtSanBITjlNSzBWM1NEZWw3WHkyNmtfZkVNTHZDWl9ta0ViQXFRbGJ2N3VGRm85eElzY212ZDhYUW9aT0JyYzBHQXVMWmR5a1pYUWRHeXVB?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-18EFBE47740366",
+      "level": "review",
+      "title": "تصعيد متبادل فى مضيق هرمز.. والحرس الثورى يعلن انفجار ناقلتى نفط - بوابة الأهرام",
+      "published_at": "2026-11-28T22:21:12Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxOQ3VXNGprSUkzdW5vTTdVeGxteFE5Q09tbG1WeFVRYkVSd0pBWVdfaUtWanZIX2E3dFBISDE0ZlBXdm1vTjFsYmNLQmkzZTViYmZNdmhSMi16bWpjY2ZtcC0zbm4xbWtUN2s4Y2hpLUJKT2FCV1dGSkRpRG0xbmJBV19vQXlvdFdzNjBBT1dKYlVPbkd5Z0R0dkFHVG56LTlYdWh0a0xlSTBEaUZkU21hSkdNODFYUWxaUUJMdE5jZFhMQmNEZUFER1hCd2JwWVVaNmNKMVpQdUZtc2djdDd3T2dab29DeWhnRFVGWkxiYUltU1dhbXk3ZWd4NUNkZ1Z6RnkyM09BQ0NNVTNpWmppVmlOTDFqUFVVTEZTdHZ4NUcxRnRDVlljM1ZCU2VZX25mS3JfcGVneTByZkRsMEZZaWRrRnNCNE11ZkMyc0Y0MThQa210MGlpRnRxc293LUpUTFpZcXhPclJXdFJuUzEzLTFZUG8zTl93NEVDX3c4bFNGQ0I0LThSVXpKWnZIQ0hCUTV1NVZSU0NZaks4ZHJuNEpjMXNvd2VienhGOWFJQTM1aGp4TW00VFQtYlk3M05OcmU4YkRTLXVlSzlGaEJYem5aTFhCOFF5N1QyREhSWnNiZEJsUWxYZV9GQ2M2RG8zUWoySFFGS19XeXFPWUxxQUtjc3U2ZHZtenRSbU05eTBKZVg4alBKZGRnaGxpd2h0WDdWU3hlQU5GYUJIcTJkaXE3STVQeXFFeXhFZ1pjX2ppaWVKZ3oyT1FXeEE3UXJ5QW1PMw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
     {
       "id": "GF-2FB2371A68C2C7",
       "level": "review",
       "title": "IndiGo Flight Update: Jeddah and Madinah Services Resume, Riyadh and Dammam Flights Cancelled Till December 7 - theopenpress.in",
-      "published_at": "2026-11-28T17:59:00Z",
+      "published_at": "2026-11-28T22:15:32Z",
       "countries": [
         "Saudi"
       ],
@@ -18,6 +58,27 @@
         {
           "name": "theopenpress.in",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3JfVXZTUWI0RndPdGt5cHBmUkdEenRTN1NweVREMF8zRURpQkFmV0JSWGM0dlhBc2R6YUc2YWR6cmtNWGh0OGJhZERwV0M0Y05ZZmFIZDlHd1ZSN2lKbFhJdFVKaWotTmpKXy00LS0takJWREFJaFBVWnFjNENxbXpwQi1nbjRnbUE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-EE31282A57C2A1",
+      "level": "review",
+      "title": "التحالف: اعتراض وتدمير 3 صواريخ باليستية حوثية استهدفت جنوب السعودية - الشرق الأوسط",
+      "published_at": "2026-11-28T22:11:14Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPWFFxb0kzNXZjVEIzZ0RVNDgtQ21VT19HU0psaEtmRGRoRDZRangxRDFJRG5VUEhWODBwdXBOVmRTT2JEMVZVSGVZZ054ZEJiUTNqODVjMndqZnA5WkFvRmNHby1mYkNPQVhqVjVrTFV3aFdWWjJXZEtFWmRqWlhoeFlvZHlqNkFEb3ZTcy1OaXAzTm5NMVBFNWM2OXhGTkVXRUQ3S3lTNHIwdVJabllrZ2cwWEJCNUdzMlVqSTlwdHp5bWZVT2xJV1YwYVhTSlhQX2RXSUI2VW9fVEEtNVlnVTN1dHFxQVlDWnFFQlYwT3lpNENVT0VIaTdRYm1kbjFTVlc3ZnhveC03N0Fudl91czYzdlNuSG1GV2l2NW5YbHV3SjgwUFhvMlViNUJVMUVxUXlqaGNMcXNtaS1UX1JHRW1ROWFxRlNnc05hd2RwZHU1X05xdEl1amw4YjlHU2RrbmN4WWhWNGtLZ1FVX043TkhucllPOWo5bndtSG5lMDZlTjBtOTRPOTdpRzEwMXFNUVZqRkhWWkNiZ2N3TzlBa0hwNEFhb2ZseXpIbGZmR28td0dYMWtrLWtLOF9hd1FmX0pITzByMWpvTlJMbGR0TjlnYVVxdmlzQ1E0cS1yWnBlRW9FTDR6cG5JMXVhWnVQaHhNNU95dUx3aWxsZENmWHIxcVF3Xy0wZHNSeUF2TmpFZFdvSEFjeHBuY1p0aEk3dFZwOHB3UldNRzJFY1JIcnN3aGtOMG9fOXdnLUU4cGFDa1RmdDl0MFFRcjZ5QlR0QVl3bU5ZVW5qX2trUzlLNVRFVWVHVHREZW1URnkwRWZmbnk2cEY4ZGFZMlY4NUNoWmZNUTk3ZGpNai1IdUxQTUhWSzNDcWx1Tnp0Q1loUFJlbkZYalFON0pR?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
