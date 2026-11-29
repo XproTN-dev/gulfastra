@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T07:04:19.322245Z",
+  "generated_at": "2026-11-29T16:12:14.511634Z",
   "alerts": [
     {
-      "id": "GF-4A6A75EC61373E",
+      "id": "GF-F4CCE5A9771491",
       "level": "review",
-      "title": "مقتل 14 شخصا في هجوم مسلح على منطقة غربي نيجيريا - Qatar news agency",
-      "published_at": "2026-11-29T06:45:00Z",
+      "title": "Mossad chief backs Israeli strike on Iran, but not necessarily without US support, 'Post' learns - The Jerusalem Post",
+      "published_at": "2026-11-29T14:51:08Z",
       "countries": [
-        "Qatar"
+        "Iran"
       ],
       "category": "security",
       "topic": "regional",
@@ -16,106 +16,36 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Qatar news agency",
-          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOQTdNd3FfUjA3dEFkZWpYRFJpX0FJMnYyYVRRSHA4MWFwN3F6cmVRVmtKenJWRTc1cXM2bm05cm95QW1QUEctYjVFWHZQOFhUdWRKRFA1bUtXSl9LSXlkMElhN0pQWHFVMzRxbVRaeDdyeEtjWFRLOE5vaURINnR3V2FmVVJpSWI2dVdFdHJfRi05TzZYaVhTZ0dwRnN5Q1JfUnh4eEZEbkg0OEh1dGpwUF9kNDNVY3psWVJuRzFWNWtJUnNYNHV3VlQ0VVZ1UG9GT0xJWHM2bU5LRnpzd1RxOExESGN1MVFYcWV3VW90bExjaHlscXdOOUp5bThXM3lqSW9aOFdid29nSE9BOGR2YkVjTTk3ekptcFNPRTZKWUpVbDRhV1ZMY0wxUE1qVTYzdE4zR0lxM0lNT1JzUnctRlhFYzVyR3E1N3dhNjFHUzc3Y0lZaUUzOTRiRndERlY1NHZGemdFTkpqQnkydUgyb2FWeFNidlZVNlNDWGpUMFUtRzNtX3ZyR3FqbElxVGE1bngxZjRnbw?oc=5"
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uNDU3X2dmSkNoU1hWdDJwWTlwQ1padDZmX2hjbUlYQ0w1VjlXMUl3WktJVWdWMkhISU9NNXliamJ5UjFiWk9RcjJGNUY1ZmJrWmowWjkwREEzNndlYXVhWDNyZ3hQUFJwMUEyVWVn?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-3BA8DC4CC0A8C0",
+      "id": "GF-C4A92FA579149A",
       "level": "review",
-      "title": "عام / مقتل 14 شخصًا في هجوم مسلح غربي نيجيريا - وكالة الأنباء السعودية",
-      "published_at": "2026-11-29T06:40:38Z",
+      "title": "Iran Reports US Drone Strike on Boat - Oz Arab Media",
+      "published_at": "2026-11-29T14:34:04Z",
       "countries": [
-        "Saudi"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1YSVJSeDd0S3N6R3V3c3RuWHY2R2MtVjhWSWtPanpkLXEzWW51U1VxMEkwUllaU3dVSFFOVVl4bkg?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-A0BA1F8B624CC3",
-      "level": "critical-reporting",
-      "title": "Iran says US drone struck fishing boat in Hormuz; 1 person missing - The Times of Israel",
-      "published_at": "2026-11-29T06:20:56Z",
-      "countries": [
-        "Iran",
-        "Israel"
+        "Iran"
       ],
       "category": "security",
       "topic": "drone",
-      "outlet_count": 2,
+      "outlet_count": 1,
       "article_count": 2,
       "source_urls": [
         {
-          "name": "The Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU013eTVMUV8yM0dOZTRPNXNfNHpwWGRuNjNLMWVLeGl3VGhqRjFENm9Rdm1TZ2xFa1BPQ1ZYOGJfWEpaWGJIcWxKZE9seDhTTVJIZHFycnFrQ1pueDNUcHFmQjNvN0NJR2hRNjlOZHJiY2tsMkR4UGl4WEs1RkE1d2YxenViWWItOVp2R0V2X3BFTnRPeUlFWHhLX1dSRENZX2JlcFFFa0ZrcE9iYUZFSQ?oc=5"
-        },
-        {
-          "name": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjJKamhFYXE1TkFyNnpSbHBXZWlzY1J2cW4wNF9UZ3RGaGZHQ19uc3ZKeTdqMEFPbWxMUGNrVU5raE15ak1fNkozWklzUFk3MENtLVhuT3U2b0JWU2Q5NmVyNTY3djljbGc5VDd0T1FBRFN6Nzd5RjdKTC1HamJ1M2JaRlI3ZjZBZU9Yckw0THpnZWozbmtaNkNFRWlqUE5QSDFrOFYweno?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-5B7327D4766280",
-      "level": "review",
-      "title": "Iran says US drone hit fishing boat, one missing - Anadolu Ajansı",
-      "published_at": "2026-11-29T05:42:50Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGRUcWMtaGVhZ3lFejNRTUZEN1NGOFJzS25SM0xscHpNRzZPWXpwTXY2bXhhOXlwYWtkbDRjVGhiNmJYc3ZwMm9ob2VHYVctRDVpNDQ5c1NnMkZYRTBRYzFfR0FaclJiYVppVTJENlphemw1c0pGeU44YWFKVXpDOUNnMnI4TmxGRkg0LTNjRmZkMVRXU1Jv?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-D9BF0F9764F999",
-      "level": "review",
-      "title": "Iran’s Army Navy Says Tanker Struck Mine and Caught Fire in Strait of Hormuz: how 5 outlets framed it - NewsCord",
-      "published_at": "2026-11-29T05:21:53Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "transport",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "NewsCord",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaTQ2Q0RNd19Nb2JFSEh1STg1V2Raa0IxcWZWWVRHN3NtcnBrY0xJUGVaMU5BZk84QXBtS2RHOUc1Y19SeWVXekJGakhrQ2FIelkzZFRQWEdjRm11YkNWVk5ZcE1IalpPZlluQU9IMkp1ZUdDbHk5Ykp4MlhYTkFfaHRmS3NTbEw5WnF6MDFPSWFqMXozbUgtZE9UdkRTS3NJRU1XWG93Yk5USGJuQWl1SEVuZXUzcGJzZ2RUWDkyRDVabU5TQWc3aHZhM1hQX25XUVhYdDIxREFrcnVrcmZkQkRORQ?oc=5"
+          "name": "Oz Arab Media",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zMkNjRlNTQktLUllTc3cwbFEweVVfX0dkRGk4cjNzVGRsVWRra3RmUldEdmdwQ1p4MU9LNGJIbmdzOXhEOEV6dnQ4QTMxSGN3bkNYd1U3WkRxOWJyWDgyLWs4UGt6bGRNSVE?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [
-    "GF-A0BA1F8B624CC3"
-  ],
-  "critical_count": 1,
+  "new_alert_ids": [],
+  "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
