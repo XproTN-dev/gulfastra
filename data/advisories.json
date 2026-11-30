@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T03:45:28.526712Z",
+  "generated_at": "2026-11-30T14:37:06.800636Z",
   "items": [],
   "sources": {
     "GDACS": {
-      "last_attempt_at": "2026-11-30T03:45:28.526712Z",
-      "ok": true,
-      "state": "healthy",
-      "new_records": 0
+      "last_attempt_at": "2026-11-30T14:37:06.800636Z",
+      "ok": false,
+      "state": "failed",
+      "error": "<urlopen error timed out>"
     },
     "ReliefWeb": {
       "ok": null,
