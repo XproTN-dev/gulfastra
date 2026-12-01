@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T14:36:42.715096Z",
-  "alerts": [],
+  "generated_at": "2026-12-01T05:05:43.563684Z",
+  "alerts": [
+    {
+      "id": "GF-DB9A8D15EED41D",
+      "level": "review",
+      "title": "Ukrainian strikes on Russian military targets at Libya's Benghazi port bring Iran into alignment with North African nation - Business Insider Africa",
+      "published_at": "2026-12-01T04:41:12Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQVAycndrSjNpRmRhdTE5Q0NlQ1ktdFZNSjdwR2lsUkR1V0FjVk5iREdpajE4ME9yT0c1U2ZNaVloZkJKclZkZDB1UTl5TDZUaFBhQ1VqcDFSQmhubV9kZzBYRmZpWG5TT2lqR081R1Mtc3phWmxZZ1V2cHlVUVRQYzNPMjlZdmJyeEZlUWxHY0t4eHBtMmo1eG9rV3FDRE5nZDZoaDdlQ21tRnlveHJPUFZNSnl2Ynk4MWV4dHRoeDdBeFYweGlISF8wX1ozZUpPYVNXeDJVczh2dw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-B60B92650A9320",
+      "level": "review",
+      "title": "التحالف: اعتراض صاروخين حوثيين و6 طائرات مسيرة استهدفت السعودية - قناة المملكة",
+      "published_at": "2026-12-01T04:22:11Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "قناة المملكة",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQQU5nY295Q2p4S2dNVWZNdVRFc3hKTXZieUo1TXZmS3FBNWtPc19DWnJjRU9ZSjNiRkxFWUhSc2Q2YnNCRUdoQVhQX2tjVkhjYlUtR3ZLMjRTZWx2OHdubkw0WXNIaGlDcVN2aE9NVFREZlVrX1d6b1BTRUdyVjhLVmMydGZmTUFfNF9zYy1XSkczeHFyVFdvdl9BRXdLbmQ5QzVuSWxMTVpZX1I4YW1HMHZvMHZEQUk5ay1JLW40aUlUX3ZtaWZCaUNfeGs3MUdjSEg0eXUtVnVEQmJpTjZFTFk4NDNFbTZhazNzVkpBZElJWUJxQ1hhd05HZ1pBTzM3d1FLdFNETEdRX0dSN0FHdVZpTDZKeWtaWE1iazFVY3A4RVpMRmFHMjJDZFJIOVBGOHlrRzJEU3ZoMEktVGFPRVJMV0JydWNobF84N2hVRmlKSS00dzVpeVh1TFNJalFNYWRDZHBOZEw3QUpUMGdOc1NHRjUzT1E3cFNUUi1Oak9kVXJHYmVoWXM0aE1oeExGdGJKTDBxNThjdDJ3RGhMbGVLbE1jSWQxcWZGMEIwejZiNkM2X0xtY0hWRDNpS015a3RjYXZGOURlbUxMNXJQZ0RmQUdYQWVBRVo1bVdSQlZQOGxJLWxwWnE4X0JMOGxGUWdLaHJXaWZpYm8?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
