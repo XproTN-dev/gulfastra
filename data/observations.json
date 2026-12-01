@@ -1,7 +1,21 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-01T05:05:49.669880Z",
+  "updated_at": "2026-12-01T23:47:21.691361Z",
   "observations": [
+    {
+      "id": "usgs:us6000uesx",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.9 - 45 km ESE of Īlām, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx",
+      "occurred_at": "2026-12-01T09:56:27.454000Z",
+      "published_at": "2026-12-01T09:56:27.454000Z",
+      "lon": 46.867,
+      "lat": 33.472,
+      "magnitude": 4.9,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
     {
       "id": "usgs:us6000ueqp",
       "kind": "earthquake",
@@ -43,59 +57,31 @@
       "magnitude": 4.5,
       "coordinates_quality": "observed",
       "classification": "observed-natural-hazard"
-    },
-    {
-      "id": "usgs:us7000tyvt",
-      "kind": "earthquake",
-      "source": "USGS",
-      "title": "M 4.5 - Owen Fracture Zone region",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyvt",
-      "occurred_at": "2026-11-17T23:25:33.527000Z",
-      "published_at": "2026-11-17T23:25:33.527000Z",
-      "lon": 57.6884,
-      "lat": 13.022,
-      "magnitude": 4.5,
-      "coordinates_quality": "observed",
-      "classification": "observed-natural-hazard"
-    },
-    {
-      "id": "usgs:us7000tyt1",
-      "kind": "earthquake",
-      "source": "USGS",
-      "title": "M 4.4 - 11 km SE of Shahrud, Iran",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyt1",
-      "occurred_at": "2026-11-17T14:54:00.982000Z",
-      "published_at": "2026-11-17T14:54:00.982000Z",
-      "lon": 55.077,
-      "lat": 36.358,
-      "magnitude": 4.4,
-      "coordinates_quality": "observed",
-      "classification": "observed-natural-hazard"
     }
   ],
   "health": [
     {
       "source": "USGS",
       "ok": true,
-      "count": 1,
-      "last_run": "2026-12-01T05:05:43.742515Z"
+      "count": 2,
+      "last_run": "2026-12-01T23:47:18.056481Z"
     },
     {
       "source": "NASA EONET",
       "ok": true,
       "count": 0,
-      "last_run": "2026-12-01T05:05:43.742515Z"
+      "last_run": "2026-12-01T23:47:18.056481Z"
     },
     {
       "source": "Cloudflare Radar",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "CF_RADAR_TOKEN",
-      "last_run": "2026-12-01T05:05:43.742515Z"
+      "last_run": "2026-12-01T23:47:18.056481Z"
     },
     {
       "source": "NASA FIRMS",
-      "last_run": "2026-12-01T05:05:49.669880Z",
+      "last_run": "2026-12-01T23:47:21.691361Z",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "NASA_FIRMS_MAP_KEY"
