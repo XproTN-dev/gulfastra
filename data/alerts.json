@@ -1,86 +1,21 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T23:47:17.829987Z",
+  "generated_at": "2026-12-02T18:36:36.480880Z",
   "alerts": [
     {
-      "id": "GF-B18E78A2134428",
+      "id": "GF-82DE4B2076C2FC",
       "level": "review",
-      "title": "مقتل 60 عسكريا يمنيا بهجوم حوثي قرب الحدود السعودية وترامب يستبعد اتفاقا مع إيران",
-      "published_at": "2026-12-01T23:30:03Z",
-      "countries": [
-        "Iran",
-        "Saudi"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "© أسوشيتد برس",
-          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261201-%D9%85%D9%82%D8%AA%D9%84-60-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A7-%D9%8A%D9%85%D9%86%D9%8A%D8%A7-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D8%AD%D9%88%D8%AB%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A8%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7-%D9%85%D8%B9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%AA%D8%B1-%D9%81%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-DBAF7443A34F7F",
-      "level": "review",
-      "title": "مقتل 60 عسكريا يمنيا بهجوم حوثي قرب الحدود السعودية وترامب يستبعد اتفاقا مع إيران - France 24",
-      "published_at": "2026-12-01T23:30:00Z",
-      "countries": [
-        "Iran",
-        "Saudi"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMirgdBVV95cUxOa2Y3LXlMSGd2Q1FIcmt4b1c2RkVITUdGZi1vMmpEQktONmRTMmwxbGd3azVTWjBWYzFjZURVeVZ5VE0zeTZQNnEyTzNmelNxNHFCLTA0N0pmTWxiaThWODVsVXRSQWstWDVKNVNXMjlzUGZ3amxJYXpHdlk1c1hTLTlZZGZFU2lRejR3NlVOUnVMYzZ1ZkQ1OExqR2tmYng1aFRHYXdnWm1Mcl9KSW1LanZUaFZSbVU5SkpuUzNtQndLc2J0cGUzTWRWdXkxWVFXQ3ZLV09fV1gtZEpKNE5LY1VfcWdlUnZxbEdWV2x1TXBYTGVtMTVpa2g1Z0tGNG81QlR3b3NwYkRTeHRSREdialdNT2NPNVlvWjZ2cmFsd0lNdkNsZ2NOblA2Z2xmTnRlaEpUaVVpUkdGYTg3UDZqZjVCVTNfRWJyVHR1UngweUtobGhQSk4yZXhFVFk2Um9GcUQwaEJDckZHWGJxY012aHY4UWc3SWN4VVhHd3hOMm1yM1MyUmVxUzdQR1ZNMm5PdDZmVmdNa1cyMVZuamF0Zlo3V19yTXQ4X1lsT010OG5mVjUzME04bnNhcmhVWi1JdmoyVVkyUVJQUUY4Sm1ISGp0cWlnLTJqS2dEX3hxLV8zdHJPa3dVOXF1dTN3YkFmTUw5dUVBM1NlVG1FSWFlT2tyUFBfME9LNEF0eHY0bDczeFVJeUFEekVyQjg5NEZYQWtLLTQxdzhRMFVHUDB1Z1Y5NVNqZjhnV2tjWDgxbWs0dExQRlRLWmpFOC1SVXM3b19NTnVxSUJ5RUZUSnNYY3FGaE11a0lwLVFmZWItVlVhang4YXV6cDNyaEE3ejQyNVktRU1hX21aUjZSUGFqTVlXOXc2ZzFrMkRXa29lNjNnZEcxV082S1ZXUnJYbHQ2anBJcW5IbW9adXlmS0dqRUpfQzhxTzdzZGZOVjJGZExHcmFLZm83dlZ0RWlDNnd3VDNtR1dZbkJRSE0zXzhkbHJjRU90MDBEdl9XTnhHT2tqSjdBbEtqYV9fT04xN1NJSHRqZ0dJWHlVa1hKdXJHLWthWGF1ZDVXUGUzZmZmemtiX0dMXzZkc1dWQk5ZVk5tV2NxeXdQSWRhd2J4aF9BZmxxMW11dWUwNC0xQUd4WGJ3ajk0TE16dlFOU2pyVktfWDF6NVhqdXZwMnBYSHg3MEZ2XzgyS1pST3ZwaXdYU2MwcERWXzJJS3o1NGU3ZnRpQVZLeEtidDVOV0huRlE?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-5ED9AB65E64700",
-      "level": "review",
-      "title": "خمسة قتلى على الأقل بهجوم جوي روسي قلما تشهد كييف مثله نهارا - أخبار الخليج",
-      "published_at": "2026-12-01T23:00:00Z",
+      "title": "Indian Seafarers Safe After LNG Tanker Attacked in Strait of Hormuz - INDIA New England News",
+      "published_at": "2026-12-02T16:46:22Z",
       "countries": [],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "أخبار الخليج",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yQ2tvUkFTcjNneTUxZkJCSll5UGJPd3JoTW1vV0pEU3hISG4xYjhIcXlDZGdLY3RVN0hTdk41ckl0YkN5Zl83NmlhbmRISmwwZ2ZoaUNEMkoyV1FDcXc?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-80825C77F5E2CE",
-      "level": "review",
-      "title": "إيران تعلن انفجار 3 ناقلات بمسار «هرمز» الجنوبي - الشرق الأوسط",
-      "published_at": "2026-12-01T22:06:00Z",
-      "countries": [
-        "Iran"
-      ],
       "category": "security",
       "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOOHA5VVRDa2hmZkZYTnZkUVZhMXFZWjNreTBRNHFpTTJmZGh4REhTYjBOVGdoMUw1Z2dDUEdkSmJ6RnBpUUkzNE9lR2RrVGtaT3ZBcTFWOGJMVDZ4U3Y1WWF4eXRvRGRCamRKVW11TTI0OUwzNmFtVXdmS0sxaUJnWDFMdkdxcXdnRXljZ0hadDk4bUFfUGFJc0NtTnlWSm85TkhtcmtoTUgxUWxFMVVwcHJadXlUMHBRZ0dxZnlkRWhaQTFNVzgxSFRIbE9UOE9XaEZOcUh1SWdvcGRFQU5rUTVTcTFNRDdUaUNjTVBBNjFrUXdoT3JaejhzNFMxS1VKOXJYVF9MamxHNF81bkhfMGc4cW9fWHdrSVhxYUxDaGFBZVFmOGhrNVBlQUg5Y19VM2xZZm9JNGN4eUVwUHRGY05YQUVoWHZ2MGlGM0phRXJ0UDJIdGdvLVdxdl8wQnNRcWp4NFQtWHlZbG9IeWZvdEtZVDNJTmpwSjNLSDFCa21fLU1xWFJjbGlCY1p0LUFnVjV0UHF5QmJiTG10b3puUjg0YXVLNEJSVVNQTVJRblAtampLRzlDX1RCaUVXTC1QS2oyUEEtWklRT3JqRVE?oc=5"
+          "name": "INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYm03Q0dTR3hoWGs0ckJ3VTZIcHlNQnBrTEVBR1dlV0Y0WUlLSk50cno5cjBIV1VzSTJhQWE1TnhLWENDcWRVZDdsZXd2T0pwVEVna0JiTFBkMnI5ZjRrMUdkaHRFR1h0QVhJWlowNmJyOUR1dWdnekx4MDhSRkc5VWQ2SVVBRlJqbW5KcHRyMldwMDY1TktDdTZIRV8?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
