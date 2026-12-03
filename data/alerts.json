@@ -1,21 +1,66 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T18:36:36.480880Z",
+  "generated_at": "2026-12-03T19:59:05.213088Z",
   "alerts": [
     {
-      "id": "GF-82DE4B2076C2FC",
+      "id": "GF-9705B4A8C2DF6D",
       "level": "review",
-      "title": "Indian Seafarers Safe After LNG Tanker Attacked in Strait of Hormuz - INDIA New England News",
-      "published_at": "2026-12-02T16:46:22Z",
-      "countries": [],
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "published_at": "2026-12-03T19:10:57Z",
+      "countries": [
+        "Saudi"
+      ],
       "category": "security",
-      "topic": "maritime",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYm03Q0dTR3hoWGs0ckJ3VTZIcHlNQnBrTEVBR1dlV0Y0WUlLSk50cno5cjBIV1VzSTJhQWE1TnhLWENDcWRVZDdsZXd2T0pwVEVna0JiTFBkMnI5ZjRrMUdkaHRFR1h0QVhJWlowNmJyOUR1dWdnekx4MDhSRkc5VWQ2SVVBRlJqbW5KcHRyMldwMDY1TktDdTZIRV8?oc=5"
+          "name": "BBC Middle East RSS",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-3371B8DC5D7330",
+      "level": "review",
+      "title": "Syrian naval chief, others killed in Saudi Arabia: What to know - Al-Monitor",
+      "published_at": "2026-12-03T18:23:39Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG02STZHeFdoMWV6dUhpNXVmTlFrNUp3X3pSazBKU1BnaXp4UURfRERpby1WQ2hrbUVBTE5BdXNOcnBjUzZsNnNpTVZnQTlGMkRoOU5KN2lhd2hBNUlOcVRORWwxbnp6NXFqVmxnS1owZG9pREROSEhTcERZMC1mZG1qcEJfZFk5dDVfN0RyRTNIY19iY2l6VTY2Z01Oak95bVE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-402E6EC32685B9",
+      "level": "review",
+      "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say - Los Angeles Times",
+      "published_at": "2026-12-03T18:20:06Z",
+      "countries": [
+        "Saudi",
+        "Yemen"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYjdGb1JmLVR6Zk1RdWx4N243SG93MHBQVFNMNHUtYktIdXNzZ1pkZHBJTmRWS2FGbzNzVDZMNjE5cEFQTTh2Y2poSDBsOWZDMkpjckFlSVN5LWJxN0cwS0JLQ2VuOFZNR05jX3V1d1VqblR4UDMzT1ZaUFhMWWVXaGxLd0E2eV9naHdlcU9jdG55NXVGM293b3pCN1BWcUVObFNJNVRFbjRzS0RjN2hYcUZhV2pwLWduSWtJcU9jQ1ZJR0VtcENLOWFVQ0xpelprdFdjZXJZWFotZTFZZ2o0?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
