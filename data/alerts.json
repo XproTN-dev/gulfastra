@@ -1,73 +1,67 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T19:59:05.213088Z",
+  "generated_at": "2026-12-04T10:13:08.905723Z",
   "alerts": [
     {
-      "id": "GF-9705B4A8C2DF6D",
-      "level": "review",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "published_at": "2026-12-03T19:10:57Z",
+      "id": "GF-B54396F87A2774",
+      "level": "critical-reporting",
+      "title": "الحرس الثوري الإيراني: اصطدام 3 ناقلات نفط بألغام في مضيق هرمز - Masrawy",
+      "published_at": "2026-12-04T09:47:00Z",
       "countries": [
-        "Saudi"
+        "Iran"
       ],
       "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
+      "topic": "maritime",
+      "outlet_count": 5,
+      "article_count": 6,
       "source_urls": [
         {
-          "name": "BBC Middle East RSS",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+          "name": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNRUZmNXN4SEV1YU9RWFNpcGZ4STg0azEzWUZtS3pyWTA3RGI0cUYyX2lQbHUxQ3pZTVdXOTh6YVZYUEVrRjZvOG8tZU4yUU0zRDFJQmgwaW1vVmgycVVZSWxpZkMxSzJMOGdPT2x5SG93ODFKOUZldUdyZk1iME9XOVBJNEkzYkFaVDdxOWUwRnltcGQ5YjM1UWpweFo5V0NsQkdtWE0zM1FDRUZwTW81NWdxX0xGdU9vRDBxTG1yeGxNLTFoTGpaUVc4dmw0a0NMeVlMTUJ0dUZndldxU0tTUDVKSFpreEZMVVk2Z2xqNVZaZnNXUU8xLUt2UjhPWUhWYTFrd2Z5aDVsLVJSRFlMRGs0U3docUdLU2UxTl9iRzJoYUs3bjBkWDhoYm9UZDVqbHlSbl95ZmhjdnZxZ285NWxCS09zN1hTTkUxcC1zeVk1UFk0bUw2c0YyVnJoYjgzMlg4M2wtTWZiRjdFRWg3Um1zZEZuVUl5Qkltc041d1F5ZHlMUWFIamJWNHRRdlhfT0xsWkhMZFJndkk5UVFYRHBSTTdya2FweDRoaUFKSkRWd0FYQVVXeUhEdUJWcUVHNjJ0djFmdVhNM1BHMWJLVUxKVVhBb0RJa0lUckdOeTR2QmIwRmRVT1d6NGxsZ1Q3Y3IxT3E4cXhEa1FkOXQ2a1VBY3l3Q2JnNW52QXJGdUJzSlVmYlpEUklUa1pZUdIBowRBVV95cUxNWEZRMWZDUTUyb1hsSDhaaTVfSU5rQWhBVTlSOW9LaUJSRVJnZEx4azNKOEdUdmh5cHZpOUFra2dBeXc2cFVUZmNTTFo1UEJha2R0Z0tWMWxYUkxZemc1YUJ4Nkt5SXJRcmZlRWZGN190SzZjRFRPTGJLcnlEWUR5RExUQTV0MTN1aHREc01WYXlUZS1VbzFmeGc1eS1LeGRjOVRFUjF5bnR3Sk1FeFN1VVlxM3ZVS3FHSjE0bGFiOHpfZ21EcVdQVHFsMzhKNFJFZGt0SjlMOFBrSGtBRW14TnN4YVY5RFhfOTQtakcxenVDZmw5cWJGaFJQRjdDdFRibjNlTlhTRGw3S1JjRi00bWIwSTIwcFhhWHBOOGxMMVlLVzRhSjNWVTFJWl9rY1A1M3g1MFJrNDBHY3A2bGJkSXAxQUUyaURfUHlpVUNqOW1wV2l3TGpGT01xa0VEYUFzM2k1VUFyUE9PbFhad0VuVmlkQmxJcHNJcjIzdzVhUGJIUE85M0JRYUZBM1BtWFVVNW1DZGZjYUdESGpTem9hVVpXdklYWVBBZmdtc2YxMXlEVm9NRTFRSjFOVnZSd0pVTkY3NExMVFdLYWJoekVfRWxiaDJ3cE5udUVFLU9fZnZhT2lPYUloUjlybVZkOFEwNVM3MUtneXRjaFVvQ3hMMTNqQXFpYXhzbWFkbmRIbEpFRTM2U0hLektlWXc4dThqRnJn?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pRlNNUUw1MENUTElGZHVKSVU2cWJfS2p0X1hMVHZKMFVYZGRfdGE2dkpvRjJoZlVPaVVSUTl3Mk92cWRDM2kyZDhYMG9pNkJPYy1IU056QXIwV3VCOW9NUC1iT1h3ZzR6S05jbGdYcVJYUXRVTjA2aG5qSQ?oc=5"
+        },
+        {
+          "name": "新华网",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNNXdSM0dqejFqaTVSOUpmWkJGdTRacHJZNkU3dTZJa2JiTEFQaDJFcUc3VWMya0E4QU5TLVRoYzY3V0dmdUFMU2NLVWlPZ1g5Z2FURmNKZGdaS01fN1BWTFB3cW9ueFZJTDRkaHJHZ0l3eC03MGU3TWhB?oc=5"
+        },
+        {
+          "name": "SWI swissinfo.ch",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPdHZtNld0WEdpY2l2RjY3Rl9MZjJzVjU5RnJHb3U1VHBXYVFzLUc0ZzlmNnZ4TGZ2QnE2VXNKWHRFUnJnSGR2aVJxUi02cW9Yb3RZRElpZjd0cEVmMllqVVhQUGMwMGJLN1Y0VlRTd2s1azlORTZPam52NTVmSjZSYUd0Qnc5eVBTREJJVlAtM2NLelVGV3pTdTR6Q1VmY3BzbGoyOWhxV0VTajg5LTR4UkhCaC1xZUJlZUhMU0dpQU9taXREcF9PSE1CQUQ5N1VSV0tScUJjWXVUSXFqdnhUMXMyVGZKekV3YjJhZkhNdFQ1UWNsLW02cmg3VGtYZlg5ZG9tbWRwQldpbGpkQ3NCVGFtWVg4Z0pJajJNbkJ3d24yYXJfSmNkTkFzWVdSaGRfdkdiVWhHNmJPQjNKM2ozakFpblhadTlQbW1MN3RlR3NacmJuUi1wQlFBb2pmakhrWDRLX19URkpKazlOOEo4NGR2X3A1ZHloUVBid0hxMFh0NlJ4ZlY5WERvOWdBb2JOdkJFaWdTQm42SF9hRTh0MnRYUWpUZnNOc1BkMWI5dzgyUjEybVdPbl9Wd2lTZDEwRnBkSnk3VktEVE1vT1gtYkxoNklBblp3VC0ybElzTl9xX3VWd3Y5TnBwN0ZOUC1YeHc?oc=5"
+        },
+        {
+          "name": "وكالة وطن للأنباء",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Td1FJcDNhMmZGbC04SFNzQTFvSWp0dGY3M0Q3RGZQTFpaZVhrZ3RxX0RPMWxlcWgxeFRDRV9odW1abk5SYkRYQzRIS1hsTmlvUm5DbQ?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-3371B8DC5D7330",
+      "id": "GF-3315CB67F87A4F",
       "level": "review",
-      "title": "Syrian naval chief, others killed in Saudi Arabia: What to know - Al-Monitor",
-      "published_at": "2026-12-03T18:23:39Z",
-      "countries": [
-        "Saudi"
-      ],
+      "title": "وتراجع 2 .. انفجار 3 ناقلات نفط بعد اصطدامهم بألغام بحرية في مضيق هرمز - صدى البلد",
+      "published_at": "2026-12-04T09:22:00Z",
+      "countries": [],
       "category": "security",
-      "topic": "regional",
+      "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG02STZHeFdoMWV6dUhpNXVmTlFrNUp3X3pSazBKU1BnaXp4UURfRERpby1WQ2hrbUVBTE5BdXNOcnBjUzZsNnNpTVZnQTlGMkRoOU5KN2lhd2hBNUlOcVRORWwxbnp6NXFqVmxnS1owZG9pREROSEhTcERZMC1mZG1qcEJfZFk5dDVfN0RyRTNIY19iY2l6VTY2Z01Oak95bVE?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-402E6EC32685B9",
-      "level": "review",
-      "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say - Los Angeles Times",
-      "published_at": "2026-12-03T18:20:06Z",
-      "countries": [
-        "Saudi",
-        "Yemen"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Los Angeles Times",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYjdGb1JmLVR6Zk1RdWx4N243SG93MHBQVFNMNHUtYktIdXNzZ1pkZHBJTmRWS2FGbzNzVDZMNjE5cEFQTTh2Y2poSDBsOWZDMkpjckFlSVN5LWJxN0cwS0JLQ2VuOFZNR05jX3V1d1VqblR4UDMzT1ZaUFhMWWVXaGxLd0E2eV9naHdlcU9jdG55NXVGM293b3pCN1BWcUVObFNJNVRFbjRzS0RjN2hYcUZhV2pwLWduSWtJcU9jQ1ZJR0VtcENLOWFVQ0xpelprdFdjZXJZWFotZTFZZ2o0?oc=5"
+          "name": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SRGQwYzI1NmFmMl95cFZaRi1FamQyU0ZNdHJSanlNSzZPNmVrcUlUY1J2WnlEZlBWbl9pVmVXTjZBeXVocDdv?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [],
-  "critical_count": 0,
+  "new_alert_ids": [
+    "GF-B54396F87A2774"
+  ],
+  "critical_count": 1,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
