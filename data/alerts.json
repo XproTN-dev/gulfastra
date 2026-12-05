@@ -1,29 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T19:12:43.338454Z",
-  "alerts": [
-    {
-      "id": "GF-CB3B82BB932982",
-      "level": "review",
-      "title": "CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3. A U.S. military aircraft destroyed the unmanned vessel after the Islamic Revolutionary Guard Corps launched the drone from Iran's central coastal region, - Forth.News",
-      "published_at": "2026-12-04T18:02:22Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Forth.News",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PaTFKcFJGMVBaUG5XN1puTmxzVENJNjJwMmhjZFZjcENOMjhXR0N5ZWs3eXJaWGkyR2RlRndWUllyRkdwaXd0T0cxdHFTWWlXTHpiRVk4azJpTVRhQWtfTW42VVFiNVNvWVE?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    }
-  ],
+  "generated_at": "2026-12-05T01:53:04.535759Z",
+  "alerts": [],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
