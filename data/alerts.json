@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T00:39:55.361029Z",
-  "alerts": [],
+  "generated_at": "2026-12-06T08:15:05.656997Z",
+  "alerts": [
+    {
+      "id": "GF-CCD11BB3FF494F",
+      "level": "review",
+      "title": "إرنا: انفجار واحتراق 5 ناقلات نفط شرق مضيق هرمز - فيديو - أمد للإعلام",
+      "published_at": "2026-12-06T07:27:23Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "أمد للإعلام",
+          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQcE5PZGZzRGp4WllQYkdSRlU5YVJLQkRnOXZ2WVczdmhIR3pQdDhZTmJsZklveERMVUVpckZmdUdMakJHMWxCZGd6eHVUOEpPdUJ4OWExSVMzVFBXMUYwMy1IaU9jcE1IXzNUc0NSS2lYVGhIVVFkYkpCd1hYY2prQmZjRkpPcFlHNTlZNlplclFMeUJLZ1hDSUNPd3pON3hvQjl0UFRyUFNabTNZa3lLMURoM0JZeHR2REo3NDdNZHBqWnpTUUNwckg4aG1pdjZKTko1Q3BoUW9halFPd3d4M1hGaGEzX2ZjRGROWkpPZDlkeW8zR2ZMVXE2X0J1NF9kLXVXbUJlMS1ZcXprYlViMU1RNngwaGhoczVjc3dycDFROW0yZkRUVTNNQUdCZUlKOWxVQnY2NUZ6V3J5WjNreDlXZ1dDLXNFUlRtWGhSYzBsbGhXSHpfX3djaV9UMnZPb05sdEJIZVViOWIyNFBfZ3lfVmJKTUkzc0NWNWRPTXdtZ3d4S0FBMXk2YlhfVjRreUlwdW1ZTnZ5MS12T1ow?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
