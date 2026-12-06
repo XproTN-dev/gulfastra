@@ -1,14 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T17:16:32.234801Z",
+  "generated_at": "2026-12-06T23:28:09.658948Z",
   "alerts": [
     {
-      "id": "GF-D400E744051274",
+      "id": "GF-9D81CE567765AE",
       "level": "review",
-      "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis - New York Post",
-      "published_at": "2026-12-06T17:11:00Z",
+      "title": "السعودية تدمّر مسيّرات حوثية استهدفت الرياض وجنوب المملكة - البيان",
+      "published_at": "2026-12-06T22:48:00Z",
       "countries": [
-        "Iran",
         "Saudi"
       ],
       "category": "security",
@@ -17,49 +16,29 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "New York Post",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZnBRUjR2OEFSSG9VU0JNNE5rd3E0NGxfaUxrS0dRSGI2TVIxRVVaUDhyeEdtNFNXNnl3UzBfNmhLMVFvRkg1WU9pTHJIWFlyZ2hLcmNIUnBod0ZJSXIxSFU3ZmlIMThLT0F2azhwT2c4WFpuRXc2bE0tTWg1a0tFWHFpQmxLY01tY3Ffd3hfNTRZQ3hhS3FYdktJV19nbzFYZjl6M1J5eXRKVklUTWNuN2pPVnlWaS10bzZJMVpmUzY?oc=5"
+          "name": "البيان",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxN0NMb0dDQTlQSFlMd0ItejdZc0ZlR3ByRDBvMW9zWDJXVEFZX1FKc19pV1RLYUludzFzQ1g0OHNmbFlnaGhBWldLWVRJZmZkUk1tUEhFUzc2aWc?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-2C3F07B091DDC5",
+      "id": "GF-13E48C75EDFD71",
       "level": "review",
-      "title": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
-      "published_at": "2026-12-06T16:50:36Z",
+      "title": "Iran says oil tanker exploded after hitting naval mine east of Strait of Hormuz - Anadolu Ajansı",
+      "published_at": "2026-12-06T21:39:34Z",
       "countries": [
-        "Saudi",
-        "Yemen"
+        "Iran"
       ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-AAC2658B952FFC",
-      "level": "review",
-      "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz - The National",
-      "published_at": "2026-12-06T15:20:39Z",
-      "countries": [],
       "category": "security",
       "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "The National",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRklsTVpDNFNBWDZ3bDFqeVZBVXV2M1NkRi1vcWRKRUQ5VFlyOEgyekxyeWdWLTN3TDdmZDJ1ZktqZC1RYzQ1RDhqUUJzNHJNRGdXRXp5aWY5TWlFWDRSejJKQkhWUHVMb0xsc0NkYlNscUFxMkpVeTE1NlkxTTVrdzBMNzdjeW14dEk0UWIwMjg?oc=5"
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjQyVktlcUwtMVZ3T3FSYjVzTXhQY3l3VjhFTXZ0Q0hZeXduN211dGhMTGl2d3JDcnZpMTVOdWZOdG9vVG5lLXIxZF9QbDZ5MEFBWlRHalVKLVBGUUY3aFJNX0NkekhFLTYtVmpUQTIzdmllWjl2Ml85a0ZwR2VtU1dwSTNsRDFEUncyaGtZRDc1NDUzSkNFZFBOdW02dklBTW9DR2lVTFcxSlBRRkg4V2JGck5nTDVUUkh4RA?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
