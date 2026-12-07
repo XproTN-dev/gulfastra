@@ -1,14 +1,15 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T23:28:09.658948Z",
+  "generated_at": "2026-12-07T04:31:24.071171Z",
   "alerts": [
     {
-      "id": "GF-9D81CE567765AE",
+      "id": "GF-2C3F07B091DDC5",
       "level": "review",
-      "title": "السعودية تدمّر مسيّرات حوثية استهدفت الرياض وجنوب المملكة - البيان",
-      "published_at": "2026-12-06T22:48:00Z",
+      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
+      "published_at": "2026-12-07T03:43:30Z",
       "countries": [
-        "Saudi"
+        "Saudi",
+        "Yemen"
       ],
       "category": "security",
       "topic": "drone",
@@ -16,29 +17,8 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "البيان",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxN0NMb0dDQTlQSFlMd0ItejdZc0ZlR3ByRDBvMW9zWDJXVEFZX1FKc19pV1RLYUludzFzQ1g0OHNmbFlnaGhBWldLWVRJZmZkUk1tUEhFUzc2aWc?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-13E48C75EDFD71",
-      "level": "review",
-      "title": "Iran says oil tanker exploded after hitting naval mine east of Strait of Hormuz - Anadolu Ajansı",
-      "published_at": "2026-12-06T21:39:34Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjQyVktlcUwtMVZ3T3FSYjVzTXhQY3l3VjhFTXZ0Q0hZeXduN211dGhMTGl2d3JDcnZpMTVOdWZOdG9vVG5lLXIxZF9QbDZ5MEFBWlRHalVKLVBGUUY3aFJNX0NkekhFLTYtVmpUQTIzdmllWjl2Ml85a0ZwR2VtU1dwSTNsRDFEUncyaGtZRDc1NDUzSkNFZFBOdW02dklBTW9DR2lVTFcxSlBRRkg4V2JGck5nTDVUUkh4RA?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
