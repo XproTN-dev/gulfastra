@@ -1,24 +1,42 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T04:31:24.071171Z",
+  "generated_at": "2026-12-07T16:09:51.549997Z",
   "alerts": [
     {
-      "id": "GF-2C3F07B091DDC5",
+      "id": "GF-6377B4AB61C430",
       "level": "review",
-      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
-      "published_at": "2026-12-07T03:43:30Z",
-      "countries": [
-        "Saudi",
-        "Yemen"
-      ],
-      "category": "security",
-      "topic": "drone",
+      "title": "UKMTO says tanker hit by 'unknown projectile' in Hormuz - Middle East Eye",
+      "published_at": "2026-12-07T15:35:00Z",
+      "countries": [],
+      "category": "transport",
+      "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
+          "name": "Middle East Eye",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXExV0paOEtKdTRvNk1fbG5Sa1poa1c2eGpwSjBaUTVPczlvRXdVVHB4TGRlNURkQnRXNHNfcGlkUjRUNmlBLUV0VGNQNklGc0hRdHBVWHo3Tno4ZEw2RUw0bkdRM1RLa3lDQmNSSFZjbmxDVUNMQkRJQ2R6R0g3OWwzeGFPcU56LWwxSXVQTFE4SldzQmJtaUVPUXVUZE1rdkVhc0ljNA?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-1C157F6CAF9E48",
+      "level": "review",
+      "title": "Iran says oil tanker hit mine in Hormuz; UKMTO reports tanker struck by unknown projectile - Arab News",
+      "published_at": "2026-12-07T15:09:36Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Arab News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmRwczcwamhBTk14YUJSWjhzU2JCUm9JV2NIR1VGSXhmMXRxOGVTUlN4M2NyUFRtSlJuUHJYRDBXaTFZa2xFcXFuZGFGSWE0QUFnYjBLOUJfd0lHanljN2gxc2tVLVVGUWNoemxPZWhHTU9qb1J5NmRaalZrNnk5ZFRqeUVJcmxjSzlHbWMzY3ZLSkJMeUl5eWNlWWdTNDdWSHExS3RUeWRrTnZfc3ZqSklSalBaR1E1UlFBT2Y4QnktYjllalVUMTVhclY3SjA?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",

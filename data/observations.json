@@ -1,7 +1,63 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-07T04:31:28.057495Z",
+  "updated_at": "2026-12-07T16:09:54.940086Z",
   "observations": [
+    {
+      "id": "usgs:us6000ugpu",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.7 - 122 km NNE of Caluula, Somalia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+      "occurred_at": "2026-12-07T15:23:20.251000Z",
+      "published_at": "2026-12-07T15:23:20.251000Z",
+      "lon": 51.0584,
+      "lat": 13.0304,
+      "magnitude": 4.7,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
+    {
+      "id": "usgs:us6000ugi5",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.5 - 114 km N of Bereeda, Somalia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5",
+      "occurred_at": "2026-12-07T14:34:34.071000Z",
+      "published_at": "2026-12-07T14:34:34.071000Z",
+      "lon": 51.2537,
+      "lat": 12.8917,
+      "magnitude": 4.5,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
+    {
+      "id": "usgs:us6000ugds",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.4 - 21 km WNW of Khowy, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds",
+      "occurred_at": "2026-12-07T14:24:36.679000Z",
+      "published_at": "2026-12-07T14:24:36.679000Z",
+      "lon": 44.7077,
+      "lat": 38.5892,
+      "magnitude": 4.4,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
+    {
+      "id": "usgs:us6000ugd1",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.5 - 130 km NNE of Caluula, Somalia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1",
+      "occurred_at": "2026-12-07T14:16:56.916000Z",
+      "published_at": "2026-12-07T14:16:56.916000Z",
+      "lon": 51.0993,
+      "lat": 13.0959,
+      "magnitude": 4.5,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
     {
       "id": "usgs:us6000uesx",
       "kind": "earthquake",
@@ -35,25 +91,25 @@
     {
       "source": "USGS",
       "ok": true,
-      "count": 2,
-      "last_run": "2026-12-07T04:31:24.207281Z"
+      "count": 6,
+      "last_run": "2026-12-07T16:09:51.780177Z"
     },
     {
       "source": "NASA EONET",
       "ok": true,
       "count": 0,
-      "last_run": "2026-12-07T04:31:24.207281Z"
+      "last_run": "2026-12-07T16:09:51.780177Z"
     },
     {
       "source": "Cloudflare Radar",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "CF_RADAR_TOKEN",
-      "last_run": "2026-12-07T04:31:24.207281Z"
+      "last_run": "2026-12-07T16:09:51.780177Z"
     },
     {
       "source": "NASA FIRMS",
-      "last_run": "2026-12-07T04:31:28.057495Z",
+      "last_run": "2026-12-07T16:09:54.940086Z",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "NASA_FIRMS_MAP_KEY"
