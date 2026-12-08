@@ -1,23 +1,45 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T05:03:44.468656Z",
+  "generated_at": "2026-12-08T16:35:53.149668Z",
   "alerts": [
     {
-      "id": "GF-78696E08AF6CA1",
+      "id": "GF-8E2ECCAEE0535E",
       "level": "review",
-      "title": "التحالف يعلن إسقاط طائرة مسيرة حوثية استهدفت غرب المملكة - الكويت بوست",
-      "published_at": "2026-12-08T03:22:12Z",
+      "title": "«تهديد جسيم للملاحة».. الإمارات تدين هجوم إيرانيا استهدف ناقلة غاز قطرية - العين الإخبارية",
+      "published_at": "2026-12-08T15:51:16Z",
       "countries": [
-        "Kuwait"
+        "UAE"
       ],
       "category": "security",
-      "topic": "interception",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "الكويت بوست",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWGNEU1FHbEx0emRzdmNGbENJVmNGdU1Ja3RsdHRZTkgyYkpkaER1TWp1Ylpua2h0SjVRa3NNTGcxVVRBN3dXZWRGWU9fOHZlRjdMQ1cyNjVkSzJpbFE?oc=5"
+          "name": "العين الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkUtSG1XWGFIb1FZWGozWFJ5amtwZEZ4d1Q3LXhKQnBqSjVpOC1xM0RnWUpPU0RWZ01WRkFOSk5YY1l3VHFQdFhLZ3VmNEF6UW9UNnVQQUF4UFN3amhwN29BLXdqTElBUE1aNU1nTi03QTNMRy1VNU55VUU4d1VNZw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-909355199840C4",
+      "level": "review",
+      "title": "الإمارات تُدين الهجوم الإيراني الذي استهدف ناقلة غاز طبيعي قطرية - Sharjah24",
+      "published_at": "2026-12-08T15:18:44Z",
+      "countries": [
+        "Iran",
+        "UAE"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Sharjah24",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GcnpISGV3ZjZFS0Q2TW5sSGVESzV0NjEyeWlEUHVnUmFHXzFhQlRCeEQzMG9rS0xfWkQ5RXhPemFXRVJIczZQNHdKdG9FZ2dvNmt3Z3NoYUV3YkRPQ1E?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
