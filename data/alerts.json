@@ -1,42 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T16:09:51.549997Z",
+  "generated_at": "2026-12-08T05:03:44.468656Z",
   "alerts": [
     {
-      "id": "GF-6377B4AB61C430",
+      "id": "GF-78696E08AF6CA1",
       "level": "review",
-      "title": "UKMTO says tanker hit by 'unknown projectile' in Hormuz - Middle East Eye",
-      "published_at": "2026-12-07T15:35:00Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Middle East Eye",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXExV0paOEtKdTRvNk1fbG5Sa1poa1c2eGpwSjBaUTVPczlvRXdVVHB4TGRlNURkQnRXNHNfcGlkUjRUNmlBLUV0VGNQNklGc0hRdHBVWHo3Tno4ZEw2RUw0bkdRM1RLa3lDQmNSSFZjbmxDVUNMQkRJQ2R6R0g3OWwzeGFPcU56LWwxSXVQTFE4SldzQmJtaUVPUXVUZE1rdkVhc0ljNA?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-1C157F6CAF9E48",
-      "level": "review",
-      "title": "Iran says oil tanker hit mine in Hormuz; UKMTO reports tanker struck by unknown projectile - Arab News",
-      "published_at": "2026-12-07T15:09:36Z",
+      "title": "التحالف يعلن إسقاط طائرة مسيرة حوثية استهدفت غرب المملكة - الكويت بوست",
+      "published_at": "2026-12-08T03:22:12Z",
       "countries": [
-        "Iran"
+        "Kuwait"
       ],
-      "category": "transport",
-      "topic": "maritime",
+      "category": "security",
+      "topic": "interception",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmRwczcwamhBTk14YUJSWjhzU2JCUm9JV2NIR1VGSXhmMXRxOGVTUlN4M2NyUFRtSlJuUHJYRDBXaTFZa2xFcXFuZGFGSWE0QUFnYjBLOUJfd0lHanljN2gxc2tVLVVGUWNoemxPZWhHTU9qb1J5NmRaalZrNnk5ZFRqeUVJcmxjSzlHbWMzY3ZLSkJMeUl5eWNlWWdTNDdWSHExS3RUeWRrTnZfc3ZqSklSalBaR1E1UlFBT2Y4QnktYjllalVUMTVhclY3SjA?oc=5"
+          "name": "الكويت بوست",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWGNEU1FHbEx0emRzdmNGbENJVmNGdU1Ja3RsdHRZTkgyYkpkaER1TWp1Ylpua2h0SjVRa3NNTGcxVVRBN3dXZWRGWU9fOHZlRjdMQ1cyNjVkSzJpbFE?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
