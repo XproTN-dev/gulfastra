@@ -1,7 +1,48 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T21:11:19.823609Z",
-  "alerts": [],
+  "generated_at": "2026-12-11T10:55:42.549930Z",
+  "alerts": [
+    {
+      "id": "GF-AFEEC6F4DC9E24",
+      "level": "review",
+      "title": "التليفزيون الإيراني يعلن انفجار واحتراق ناقلتي نفط بألغام بحرية في مضيق هرمز - اليوم السابع",
+      "published_at": "2026-12-11T10:43:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxNSGF6ZHdUMGVXdFlZMGhjbzA0UkhHV09weGROS25YVUtMMDJQSGUza09vc1lmZjFMam5hR2lfT0NVNkNwMG5mOXk5dXZmLTFXcVZKOExSZF9YZkx6MVY5ZDkzeW4wSHRpOEdwRllRRWVxZ0tRamVXUU83OUxEbkZPWkkwX2dhcEZPc1NXclFFLTRETG1YQzJPMENtTEpyUUhiLXRoZndCc2puZWhjTTh4eGJwbHFRTERVejUzb19Ddm5md3BoTVFnYm4zUnlmX2dWZURxMWhKcWgxMVByS0NYc0c2LU1XMFJXdmJmdGQ2N09WeEMxTFg0LXJ2cGR6ejBOeUFvaWFSNUFjVkxIYlFvWFlJZHZXdl9yN1Z0VmJSWnZZM3pDTFltZWVqaHZxeHRBenBPZUR2YzYzcFcycVRtbFhtYVBUU0VwWDBiQ25TaUNsSWx3bk1lMTBfUHN4bXZjd1hmb1BTUk10dlRhallVYnNBU2NELTRCWGFmanVYeVNDc2hqZlBSMFdYck1maURDSVUxdms2UnVlcFpaQUNHMzBjM25rWDh0LUlYMVI5WjFxT2VvQU1YX2VPcTZZZEJ6TGdPSUFjSXZRbXZuZzRIWFpPd3BsVjBWamlGT0N6SWd6ck9sQ1ZzalhCbVFqZ2swMFRrR2hfLUJXWks4czZvczM2N3EyZ0RzQnRZVVA0RXhFT0xhZ3pzeW5laEFtMmJsVVF0OGFFYkgxallYeVRN0gGqBEFVX3lxTE0yN2JsN1FCSDV0emZrb0FudXdmQVJVMFVFZDJzVV9CVGgzY3BxbzltTllucFktS3Rfb1M4SmlqNWJzNXJibENZLU84V2g5TzN1WXV6OWFLTGxGVVhMOE83djUyc1VyY1VVTVBoSXRxSlNwZDIyVldnd19hTWFldUxpMENsOUthR3AyNUdCZXI1a0c2S21KZjJfTG9QcUNjVk9TbGtnOFpqSkU3QlBCek5QWmM1NG5VdkpHY3ViY0hvQmp3RDZEZ29uQUVnVmtTUUFieGJKeFFjb09UR3BBdDUzclBLWXhHTzNYVFhCODFpVjViUlZBdjZ1VlpnNTRnSUxkcWFtV1VmOXZ1cElyR19vd0VPbmhIT0hCREFwanV6V0dpZlpMa1d4UXRhUms0TlRocUxRSkFDYWpNam41bkQ3QTVwYThtOXZhOFk2Y1lYdUw3a25SQlRwWTIzWDEzd3VZWTNVWnNrYlNoc0g4MTJKeTlhZkRVWlFOQVN3ZDFQQVd1d3VBaGY3RlkyOGVrb09NZG1tblJiMnFQblZjYTVyYXRpMkxXTW1IemZJSFVYbEVhOFN3d3BybUk3dXg2SzhxdlRPQm1vSDl3X0xHblZ4WDRhelZleEQ5X2d6aGpIODRkZzVFV3cyZlJoXzcxWkl0Q1A1OGk1QV9qMDZfVFN5a3VqY3NrOVlJOW9xVXJ0YnJRd09KNGtqZmdjMWJrOExia2hNVG1IQXNR?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-8CBD2327ADE613",
+      "level": "review",
+      "title": "انفجارات في مضيق هرمز وإطلاق نار على ناقلة نفط في خليج عدن - شبكة الساعة",
+      "published_at": "2026-12-11T10:36:41Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "شبكة الساعة",
+          "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQUElvaHd4Q25YWE5vOVJYdTBNR2lydDJmVXBEb2IyZWNvUFdlUl83NXRmdnR1cHJoc3N1dW9XdW4wTGpRRzEyaUxFVDNhcHpJOWR1SXZvMXhfRXRDQkFuVGRJOXh2VnlWUEpZVnd2eWhIMl9QU014b0ZkNmdNQlg5SGxDd0FSblJRRXM2UnpSSXE2VTdaZlNKZGNIQUVvemFWVGpiZG4tQWdCUlRfVUVDYXoySjFEQXVqaEVFbnl0ODVsSFZmRldsM0p3Wm5QV3FTZ1NwU0dRSEx1X1N5bVNDdmR5YUNTcWp0LWd4Rl9TSDg3ZktONUl6SmgwVE5LelFqS2dSSHBpU3Vmd092d0ZvN3FWa1ZDenZGanhLQWF5OWMtZXRRR1hRWEM2ZnN0MVlublRwUE90TTZWN29WTjd2dmNMVU1JcXUwZVFoWktGYUU3MmxhVDQ1THIyZEp2Z2tiOWtRTkRrRWNzbU9QVkZEdElZWVQtVVBqZnk1dHhzUzQ2UExTaV92V0xXNTl1LUhVeEdPSUpVb1Bvc3BZOEQ0Sk1SdVprLTN2T2VlY3Y2TnF2VWZhWC1fS3N3dDFqVHVETTYtQXJqTzVJa1c2cDF3R2JR?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
