@@ -1,7 +1,72 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T23:48:20.697868Z",
-  "alerts": [],
+  "generated_at": "2026-12-14T11:04:46.106892Z",
+  "alerts": [
+    {
+      "id": "GF-BEFF57360B7727",
+      "level": "review",
+      "title": "إيران: انفجارات وحرائق بـ3 ناقلات نفط بعد اصطدامها بألغام بحرية شرقي مضيق هرمز - اخبارك نت",
+      "published_at": "2026-12-14T10:56:35Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "اخبارك نت",
+          "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxONldBS1FEMy1MdjFmOFRjY2tvNTFSRzFNaEFraGRsRXAtaGRBek1oMVVTSHotUzF3empSc2VTc0JUd0JORHRuNk5IOG9qTWpMbF84VDFfb29LaVd0TjBJQlBSSm9HaWpqR0hWdGhFY2FHWEhGX1RvUGtfY2ZXVmhad0JLSUs1N3BNOVNpOF9vM2tLMGhVMGxaajBEcWg3LVFWSzFOaUtaelFmcktydkNiQjJCTHZCMkMwdlp6dkE1N1RvOHU5cmU3alJ3WS1yT25VWXdhZ2tFcUhnc0kzNWRhd2gzOG9pWjVLaHFPRmRSb29rZkNlc3BCSXUyRzdhVDBBVjFvYzllTF8zQV91RXlWT0lZcGY2Z1ZqT21PbzZscnRMdmk1UEJuSXRZMkpRY1VIcWFMLVUteG8wTmxyQ3RSZmRKaXJ3QnpKcEVWRjBlZUlJMGplT1NoaDVJVUN2SVVNWUVUYTQzYndxcHl6SDk3TGg5QjdaZGtRdXZGSlk2U3lyeTI4cWhOOGdtSkhUU1NUQ2JOLWdCOHdVeXNFZlJmd2FadzRhVlhPRFo0SDE1c1dPeDltaXdlckt1c3Bzb2J3SHJ0TUNfM3hXanQ0U08tV1ctUHpQM21jVlJpS0xPcmJzQnVHeTFseml4MzdFc1JORFdkcFgtUFk5TjRyeEFtejA1cGs4Y2ItN3A2b0FLT21SSkRvSmFVQlBqM2R3NG04Z21ISlRNTWV2VENoZmlPZFRtQXZpVy1XcjdRbzdVQlN5cmtoN2tLZVV5QnZVY2NmUjVzbWVpSV9tRnMtZnlrNDQwT2xueXVQTnc?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-F40919E0EFB648",
+      "level": "review",
+      "title": "UKMTO: Oil Tanker Hit by Projectile in Strait of Hormuz - Yemen Online",
+      "published_at": "2026-12-14T09:31:00Z",
+      "countries": [
+        "Yemen"
+      ],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Yemen Online",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jQlEwazVCa2t6QXhWUDZua1FNaFRCSkZrQUFDdTA1MVZOcTI1WXlBUkRmWjNEQWItd2xDR3dKN0xDNUtiaVh6Qmd3NExNUUZpZGc?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-4A96E11E7BD8F4",
+      "level": "review",
+      "title": "Iran claims it struck U.S. military base in Kuwait as tensions rise in the Persian Gulf - dukagjini.com",
+      "published_at": "2026-12-14T09:11:18Z",
+      "countries": [
+        "Iran",
+        "Kuwait"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "dukagjini.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVVPY0toZW1SWWZ0eEh5QUUybnBqZzF3d2k5Q1RDT3BYaWVNdl9KZzNYR0JwcFdLQmZaVW13T2VxcEo3eGJfNGExcHBuZUJYR2VHbGZIQWEtSWdGaE1nb2tMVlNDaHlVZ3lUSE9rTU9vUHIwUHp0UFl1RW5RVTROVG9GLXhPQWJXeU1sNlpfVUw1cnJ6WlY0YjJ6Qy1WX2lsMFQ1ZlRUZw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
