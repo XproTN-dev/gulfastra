@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-16T15:16:30.326883Z",
+  "updated_at": "2026-12-16T22:41:59.335157Z",
   "observations": [
     {
       "id": "usgs:us7000u6ij",
@@ -120,24 +120,24 @@
       "source": "USGS",
       "ok": true,
       "count": 3,
-      "last_run": "2026-12-16T15:16:28.744723Z"
+      "last_run": "2026-12-16T22:41:34.255670Z"
     },
     {
       "source": "NASA EONET",
-      "ok": true,
-      "count": 0,
-      "last_run": "2026-12-16T15:16:28.744723Z"
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>",
+      "last_run": "2026-12-16T22:41:34.255670Z"
     },
     {
       "source": "Cloudflare Radar",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "CF_RADAR_TOKEN",
-      "last_run": "2026-12-16T15:16:28.744723Z"
+      "last_run": "2026-12-16T22:41:34.255670Z"
     },
     {
       "source": "NASA FIRMS",
-      "last_run": "2026-12-16T15:16:30.326883Z",
+      "last_run": "2026-12-16T22:41:59.335157Z",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "NASA_FIRMS_MAP_KEY"
