@@ -1,48 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T02:52:11.269378Z",
-  "alerts": [
-    {
-      "id": "GF-21C344544AA60A",
-      "level": "review",
-      "title": "الحوثيون يعلنون مقتل 15 شخصا بغارة سعودية في اليمن وهجمات تستهدف ناقلات نفط",
-      "published_at": "2026-12-17T02:11:06Z",
-      "countries": [
-        "Yemen"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "© أ ف ب",
-          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261217-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-15-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-FC254535953430",
-      "level": "review",
-      "title": "اشتعال الناقلات وحرب الروايات.. مضيق هرمز على حافة الانفجار - اليوم السابع",
-      "published_at": "2026-12-17T00:54:00Z",
-      "countries": [],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPdlFLVVNwajVPLXVmdkk1Z0d5cUhFNmREOHUxeVdmc0EwV2hIa1U0MjBCb1lNV0VkMjF4ZXdpbE1tbFZCb25kNVFtR1ZqY19fOFdRTlYyMk16SFBJYnZtSElnYzZyaGhCZkpQOHVaeW12cDJvejRvVXNXR0M1eWFqR1lHY0lsNC1GVXBjN2lvdlpKemtBd1pMNDIxNWlMUFlhdG5wc2cwNzIyUnFNVXU1eTF5eGtxYkdRcFp1bGpkWHYwMzQ3UzJIWlZGbEJpV2QxVkFHeXR2aXlseVdoNERuazlvanFaekFPT1l4SEVqMHhDbDZlMkdHUDJpY1JuMG0yOU1ZQmZHQThnZ2RnWXJvSE5lbWtaeDNOZE9ZNTBVWmxUc2xsTzJ2QmdlOEtvQ3M5akhSZXpFeDlYMGI2SF9ZWlBLX3oxUUVabmxCdnAyYkhqMVZyaW10dXp0VEZnM3loN21nbTB3NnRPT0JXbTZCYUp1SXU4SWFlbmU3bi1EZGx2Y09FRVFFQmJjNVBqQ3hqZE1mQjNzNGJMek81RTBxbVV4Mk1sMmYwSi03Z04zNUpoaFp4aG9WeVR5T2VFYktWQk5XX1Qxd3RPdEZzZU5McVZnaEtqOXpXNUVYbVkyZS1Udi1nY3NHZUVpVTFPZ9IB6ANBVV95cUxQUlZ3NWZVZEJaVXgyNWlyRllXamxPcFJHWmliRHlHWTR2bmF1TEMzaWdnYkxvQmMtY1JuY29IUlBLZGZXRWdYZVBEbDhQRC1pemRuOGxsc1Z4N0JTQlJwcEtRYzA1RTVUY19ZQVlyOGN6S1BsSkkwbXNVdVM0UUlXZkQtQWY0dVRjODNzcml4aHdTempNLUJpU3drT09LZHVNY3lJck9XMkJtUkZFUWJLVFd6N1RydDNZT1Q4dW5sYUpFSVFSdHFNZ2N4OWdnQU5DOTFfYi1VbG5XNmNxT1dnSm5CZ1R5N1k0RU0tZU1zS3AzenZYWE8wb2tSRlFJN2dPMnUzZTFuRXFKbk5uOEhua052MXdUbHZhQVh5M01adkYxMTBRVXVqUHE5RDZUZE9KNHVOYkwzbFlTU29mQjRXSjlUcGJGeEptWHM3WDhEeFRVWGhxeUxXUjd0emJKTC02WUpFZ1VJUVQ1bkU3QXBWbTFhX01aMUxoMHdURG5DUWVBcXFvTXI5aUZ4SjRMdFhLTjRCRjVnWFMzaGFtNTB1UVI5S09wTFJhaGFXSTk3WTEwMGtacnlKTmZtUEFhbnpuSTRLeWNYVlBrX3k0eDB3aEs1dFBFWGlzWk1RWk8wMGZaUzdrYnpmVQ?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    }
-  ],
+  "generated_at": "2026-12-17T09:12:09.380893Z",
+  "alerts": [],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
