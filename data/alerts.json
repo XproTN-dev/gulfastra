@@ -1,7 +1,29 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T09:12:09.380893Z",
-  "alerts": [],
+  "generated_at": "2026-12-17T15:51:53.564284Z",
+  "alerts": [
+    {
+      "id": "GF-883B4154CA944C",
+      "level": "review",
+      "title": "الحرس الثوري الإيراني يعلن وقوع انفجارات في ناقلتي نفط شرقي مضيق هرمز - TRT عربي",
+      "published_at": "2026-12-17T14:12:57Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "TRT عربي",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LdVJjSzdWa09VeEdsaTJ6Q3cyb0c4M2pZbWlWNkprd09RNTFYN09ybFFDTkhld09SQmxQNGl5Uk1DVG5wa0dyLTVrQ1NldXhvdGRreGh1cGk?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
