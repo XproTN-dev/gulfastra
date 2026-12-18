@@ -1,40 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T02:46:41.844101Z",
+  "generated_at": "2026-12-18T08:54:03.325448Z",
   "alerts": [
     {
-      "id": "GF-D31222C58AA97D",
+      "id": "GF-0BBD9E7E5BE802",
       "level": "review",
-      "title": "انفجارات في مضيق هرمز تصيب أربع ناقلات نفط وفق إعلان الحرس الثوري - أخبار الغد",
-      "published_at": "2026-12-18T01:33:55Z",
-      "countries": [],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "أخبار الغد",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRkhmekxQQ0NWOXF3OEM4U01mWDVJaUp3U2xyQ0ZmNy1hYWM5NENkMFFwV1U3ejlJazVfN0NVaWJnREphSUx1bjljWmtYWlBlSTFVY0w3U2g5VFBrMmRWUEZLcjJxZUNoSjM0MldkaFBwM1NXOFBpeEZrN0VxeU1pZVlfQkRtWkx1MWo3LUZSQ001bTFid21GZzB0Mi1xcjJVTm8yOXdCc1hnTlRKbU1FSy1sMm1IV1pkTDdZbVY1bzRyME1MSVViNUx5Rzc4X0o3X1dPUTBsYUY3bGFURUViTVAzc2g5TVhXeURVd3FrOVRmWTVqTVBUWWNoSnhHanllSjJxZ2lpcEdXX3dFWG5uMEZ1YjJOWU5DZ0lGNGlR?oc=5"
-        }
+      "title": "حرب الناقلات.. انفجار سفينتين قبالة عُمان واستهداف 8 ناقلات نفط فى هرمز - اليوم السابع",
+      "published_at": "2026-12-18T08:40:00Z",
+      "countries": [
+        "Oman"
       ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-89556D73A3A2FA",
-      "level": "review",
-      "title": "«الحرس الثوري» يعلن تعرض أربع ناقلات لانفجارات في مضيق هرمز - الشرق الأوسط",
-      "published_at": "2026-12-18T01:29:09Z",
-      "countries": [],
       "category": "security",
       "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQSlh6akFGTlJZZkhMQXVfQ3dsb1o0WTR4YkhqMjR5SjRLdGVWZDF2OWxvMnRIUlU0MHlWb3Eyd1FpTzNQX1J3QnRyRTFwN2RYa3Npcy1RQUhoNDQzNGNaQThsRm40UUhnNWE0NnZZRW9jcVdqWlFVWDh1MUtqTElKeHdjSmhqR2kxUXVyTndCVU5CTHlNNjlvam53Um5MR21tdkdHSVQxSjRUWXNSSTR3NWVhdDVPQnp4Y1M4V1NJRENrZVVocE9VYmxCZXJtN0pjRURKaGQ3eERNc3BXalBReUhuWm5HaEsyU05IdW9vU01RaUt5UEtReVVfRUN0N0YxdTN3Y2FyVUJZX1N2RThGTXFleS1IaVZXdThlR0U4WnF6MlVpUkZ6TEZ2RzA4ZmtaQVFRR0pWNHRzMG8zMVZLdVQyYzRyTkd0YW5YcGNsUnltTWlIOXhFMTNsSVpibTYwRVoySWw2VlE5Tm4wSUVkeV9Wb1NPcFRCZUtvUEVhOEVmci1ZUzJLVXZ2YU5YMEV4S1VnYTdrN2t0eVVXN2xHNXQ1b1lTMEdaUDNSM1BaQXVYWjR6TWlZTjZtSnBIaVZsM0NXQ1VRSFJpaHFaczZsVEhCMFdreVM0VVhNeFlEakFiT1h5YzJpVUpjY3FTdWc5Y0Y2eFdFMDA1QlBQVENRaDR3bk9fRkJ1UzJpS3pRTGh0eTF2cHJpSmtYZXJ5ejhMZzZxdU94WQ?oc=5"
+          "name": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxPOEVnMEk4LU1CdjM4QXBRNjBBU2xoYXdiWVhSYkFGMlROcTlQMXdLVjdXMUFsVVEzbHVKMTFfUUc1cXU2WEhRdk55LUxFcDA4OFNhdU5BdEMwNXVfQW9TUnZYZ3VzQTF5SUN3emNuS0F5Q2hadG02NDdnUkxYZ2owcHZJVzdmQ1IyM3lRUVpja2FRUlJPYzduaHB4TDJtUFZBNm83TzJiX0RNZGFQWEVVcjNQb1N0RElnMFNWZDFMaUhsQWxHdVVoSzcwVnFJbWotdmdvcC0tNVNyNnBDRVVTRTZ5SXExNHkxXzZJYmFrbm9YNmt0dU1VMjRzd2FRZXR2M2hJRlNldW1lcjB4SE53WU9zYjc3SGgtdGNJR3ZGTWNLcTBuanIzWXpQcGhOTnlRTkVqb1R3dGIxeE44S2tnanl2NHdYR1JXdkJRMFhMOGJfVkxtRjB3VUdYRjVWNHJSVzhmQ3VjT01iakhCNlhySVFzQmpSbGZDR3NNRlY5TUt1Mmt4SHhOUVVFaTNZN1hBTlJpOWh1cFYtSmw5ZG1qVnYySENxTWhxNGg5S0ZSYzFWRFI2TU1zdFhkSTN2OS1iOUJLeHNia1JEVkd6SjNNS3VwRTJIaUJpLUhSQ1dQU0Y2S0pfUU9jN2ZPN1ZiVzg3NmtmdDJKeTAxTXNURHBhM9IB-wNBVV95cUxQOHZHZnVFbDVidUZvYUxXbGRIclNscjJhNnZKS3R3MGFrV2JpMWgwaExwbk9QZ0hNVnhDRDh5QW5iZ0ZGYXZEazEtSjA1STdNZjIyNkZuaFlzQkFTejBfa3ZKUExMLXFJbkNzUnlCYmI1bEQ2M2FrTWJZSVpKUi0zLTlyLW9ZWjV5Z3JsdnZESGFibkdQbW5ldDZnN3ktMk5ZaW5sVW1NSjRlYWpaMmVDMjFiaF9kX2Z3ZkN4RDBqWW1ZLUhhYmZCVzUwRzFZNFhDb2ZoX2J6QWI3dE9MRDlmOWZuVlJ4REZfNFRtTGswTVd0Skw2NGNwTFkwNzRiYmw2Ym1HQXgzaHF4UEpMZjNqdVgtU2w4ZXd6WEgxUkN4X1VEOGJ1Mm9BZWE0QkpVLVU3a2NSSU43ZXF2X2Jja2RpckExS0ZnVDYyLWlVbF9Uc0w5ejd2ZUZvYnNGWHR4ZTdtb2ZEV1F6YnF0bFFwdGtmd2c3OGMyb1JqamxZaDhKVjQ4dHFSSTVTWnJSNUlLa2drTl9xQzN0Z3RXNTNPSnJpSE1TWVk5X1RMVmlsbEV1emJVLU16LVZydHhaZnRqQXJTQnZOVEpiT0dUdHp4MF93U3VUcTNvWlF1aHZ4MzQ1eWJiUFM1cV9mTTA2WE5XWWlEZ2tZdzJKMll6dTg?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
