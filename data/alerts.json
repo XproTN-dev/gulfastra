@@ -1,7 +1,46 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T23:41:07.184930Z",
-  "alerts": [],
+  "generated_at": "2026-12-18T02:46:41.844101Z",
+  "alerts": [
+    {
+      "id": "GF-D31222C58AA97D",
+      "level": "review",
+      "title": "انفجارات في مضيق هرمز تصيب أربع ناقلات نفط وفق إعلان الحرس الثوري - أخبار الغد",
+      "published_at": "2026-12-18T01:33:55Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "أخبار الغد",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRkhmekxQQ0NWOXF3OEM4U01mWDVJaUp3U2xyQ0ZmNy1hYWM5NENkMFFwV1U3ejlJazVfN0NVaWJnREphSUx1bjljWmtYWlBlSTFVY0w3U2g5VFBrMmRWUEZLcjJxZUNoSjM0MldkaFBwM1NXOFBpeEZrN0VxeU1pZVlfQkRtWkx1MWo3LUZSQ001bTFid21GZzB0Mi1xcjJVTm8yOXdCc1hnTlRKbU1FSy1sMm1IV1pkTDdZbVY1bzRyME1MSVViNUx5Rzc4X0o3X1dPUTBsYUY3bGFURUViTVAzc2g5TVhXeURVd3FrOVRmWTVqTVBUWWNoSnhHanllSjJxZ2lpcEdXX3dFWG5uMEZ1YjJOWU5DZ0lGNGlR?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-89556D73A3A2FA",
+      "level": "review",
+      "title": "«الحرس الثوري» يعلن تعرض أربع ناقلات لانفجارات في مضيق هرمز - الشرق الأوسط",
+      "published_at": "2026-12-18T01:29:09Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQSlh6akFGTlJZZkhMQXVfQ3dsb1o0WTR4YkhqMjR5SjRLdGVWZDF2OWxvMnRIUlU0MHlWb3Eyd1FpTzNQX1J3QnRyRTFwN2RYa3Npcy1RQUhoNDQzNGNaQThsRm40UUhnNWE0NnZZRW9jcVdqWlFVWDh1MUtqTElKeHdjSmhqR2kxUXVyTndCVU5CTHlNNjlvam53Um5MR21tdkdHSVQxSjRUWXNSSTR3NWVhdDVPQnp4Y1M4V1NJRENrZVVocE9VYmxCZXJtN0pjRURKaGQ3eERNc3BXalBReUhuWm5HaEsyU05IdW9vU01RaUt5UEtReVVfRUN0N0YxdTN3Y2FyVUJZX1N2RThGTXFleS1IaVZXdThlR0U4WnF6MlVpUkZ6TEZ2RzA4ZmtaQVFRR0pWNHRzMG8zMVZLdVQyYzRyTkd0YW5YcGNsUnltTWlIOXhFMTNsSVpibTYwRVoySWw2VlE5Tm4wSUVkeV9Wb1NPcFRCZUtvUEVhOEVmci1ZUzJLVXZ2YU5YMEV4S1VnYTdrN2t0eVVXN2xHNXQ1b1lTMEdaUDNSM1BaQXVYWjR6TWlZTjZtSnBIaVZsM0NXQ1VRSFJpaHFaczZsVEhCMFdreVM0VVhNeFlEakFiT1h5YzJpVUpjY3FTdWc5Y0Y2eFdFMDA1QlBQVENRaDR3bk9fRkJ1UzJpS3pRTGh0eTF2cHJpSmtYZXJ5ejhMZzZxdU94WQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
