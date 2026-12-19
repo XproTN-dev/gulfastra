@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T14:42:37.006617Z",
+  "generated_at": "2026-12-19T18:54:20.941349Z",
   "alerts": [
     {
-      "id": "GF-06FC42C1B507A9",
+      "id": "GF-6881DC4BB58A3A",
       "level": "review",
-      "title": "ألغام أم ضربات مباشرة؟.. تحقيق يشكك في رواية إيران بشأن انفجارات السفن في هرمز - الجزيرة نت",
-      "published_at": "2026-12-19T14:33:05Z",
+      "title": "الحرس الثوري الإيراني: انفجار 4 ناقلات نفط بمضيق هرمز بعد اصطدامها بألغام بحرية - صدى البلد",
+      "published_at": "2026-12-19T18:23:00Z",
       "countries": [
         "Iran"
       ],
@@ -16,15 +16,125 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "الجزيرة نت",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPVEVLVzQtZWxjXzJvcHIyZVFxUTlqQ2FBWml1QWs2bFd3LUg0ajg0NUotUkE2WFlWZDAyV1BJcmN1TWJ2NlhtNVhGMWViV2JLM2R4RTdwNGV0VUlpNXlCZTdLX0VrNVJjQmFfUzZxSnNLbW93RktPZzh0ZGFEdzh5Y1ZaX2VRaTNYM1VOd28wbEZwZ0FvWGpTWnJOeDhJQm9NX0FTaDVMOEZxLU01aFFVOUxBdDNQY3Z2TE1rUzJoZ04xZXlmNUpjVXpjblZhOGJqT2N5VWZOZ2RUSnAwNTdQcFZ3VnJ5SjhyRlJab0dpM1JEV2o4ZzdhbF9YV3RQbWpnekZueGE0cHFpRmpYVUdqRGFscl9KNVhucVF2d0ZzQl9tcDExdkJ4VDdwdjJZNW1XZXBZZ0ZfQmlEOW1iLWRRNGtEa3E?oc=5"
+          "name": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zLUllUWFua1BqbGd1VHdRUW1OTTFTMjYzSkVadHJKZmllZ19VcWZoRklPYVcxQWRBaHU0ajBweERTWnAxeTRr?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-5C3267405866BF",
+      "level": "critical-reporting",
+      "title": "إعلام إيراني: اشتعال النيران بأربع ناقلات نفط عقب انفجارات في مضيق هرمز - بوابة الأهرام",
+      "published_at": "2026-12-19T17:44:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 2,
+      "article_count": 4,
+      "source_urls": [
+        {
+          "name": "بوابة الأهرام",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rUndXazJhU0ZCRXh0SHRpSkh6R21UWTZxeDhQM29Vd01JWExuVHRqUEkxT1NCeWVwT2ZWd1BSUGJNRk8zWXZ6NUZ1UlZ0bEg1Tk5Fc2JB?oc=5"
+        },
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWEE5YzRSdzQtYVB0OUlPdVljQUg5c2I3NXlJbFFoWWEyTzFEbDItNkhHb2lLMjM4ZjBZRDB6akpMNkxoVkFMem13RkZhMkw2TVB2N2wyY2ZVLWw3MWppZU9XMC0zU3lFVlpSbEpyb0cyWmpVdHdXeUpPM3E5SzlOQl9WTl9CbXZvQ01sY3VpNTlySzZNZUNsazNKazV2SFVJSWY1bDhEQmQzeWd4cjl1ZXZDYkEzZEhibkI0MnJ0SzhlWUM4WjRadHUyN1VLR0x6M1gzVlh6YzhnZ3hBNUtpV2otSWNOZHBfNWdfTVJrVHB0R2xMQWtKYlotNVhkOVVzSmstVmY2N2xsMlFVYW9fWWpmZGluVzkxQ2JVc2FzVHc4TFhic0dTYjlYRFFqZXN5enlXc3MydGJfVTlVeDNBbTNIT2lpVWVkd0dYWEN6WFFnNTRqTEx6My1jVURydzBjUGF5ZXk3YVdyeDVfQ090UlVpbjNDbG8?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-73BEA30B794CF3",
+      "level": "review",
+      "title": "إيران: انفجار ناقلتي نفط شرقي مضيق هرمز - Anadolu Ajansı",
+      "published_at": "2026-12-19T17:35:26Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQbjNraEREallnZ1JkMV9OX0tzVlRtbUx5SjBZVk81VGFiWnNVY2JlNVpHTW9kS2YxUzAybW9SRjZIUmFUQ21wbnhwbnUzLTczN2JVaEJ4NlhFdjJ0dFV4T0pRcHZtNkFja21lMm5xQ2JrbTh5NUFQTEZfYUtZcndyZ2o4ZGYwVC14SUxtc25SWGlaX2s5UEdqY1dGdEVvS1BkYzg2VjkwZUpwT1E3MHlGcDNIbHI2RVc5WVNINmRfbHpQbU01QnFUaGxKODNHYXB4c19QcXpvcFNPTFF1R0RmakUtaDdFZENWTmsyWkxjeGJnQW1nejJvOUZScWV5RGpsUFVnRmdqSlQ4MUtvcjNkM0lUSHEtR18xVm5OMkJLU1NiNnp2NURFU1psWXExckZSa05SY1VWTU5HbzVIdWVfdEFPUmVVS1MtaDY5Ym83ZGJnU0NoZ2M1Z0JmdkRjekFxUmVOVzFPTmhCUGw2V0E?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-CE4B72AC2EF328",
+      "level": "review",
+      "title": "الحرس الثوري: اشتعال 4 ناقلات نفط إثر انفجارات في هرمز - صحيفة درة الالكترونية - Howl.link",
+      "published_at": "2026-12-19T17:32:01Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMcVV2RkpBdlltU01wRjZzNWlFdk5OWnBoV3h0LUlwTnVuSlVtNl8wRWpvSndUb182Mjdz?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-C2CDBB9C22B551",
+      "level": "review",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "published_at": "2026-12-19T17:19:35Z",
+      "countries": [
+        "Saudi",
+        "Yemen"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-30EEEBE7C05343",
+      "level": "review",
+      "title": "الحرس الثورى الإيرانى: 4 ناقلات نفط تعرضت للانفجار فى مضيق هرمز خلال يوم - اليوم السابع",
+      "published_at": "2026-12-19T17:05:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQcXJZcVZhM2RMUUpUX1kwdG1kblo2SkdVM0FMZ0RzVVAwSnBYbjlicG9JdW5McUxVM2FIODVwRVZlS2tIX0x2QUJYdWg4dkwzd2dTOS1GdUpwQTBoREJSYWpiaUFrRHZIdGxTQVE5bDM2VlVHU1VEa0xISWdrd2dldDBkYU9SeTQ5eGZ6R1M2WExXY2lvWlF2bDBrcEFQTElnTm9UeUhONkhLWU5NaGNUWU5aMkhrWnE3TGxUeFRpSkRzRFNFRHRrdWxFN1FCdEtXNHR4VEFkZ0dKalNuNmlERE56Y2VaZEJJT1BEWmx6dG1GdkFoZmJEYUhCR2RIOHpvOTRPQjc2MFJjY3J3bU0zTGtmVTk3U1BQLWE4ckVnSUYzdEdkYzJadnF6c1VEaHdLM1NOYXRoTkxYY052QXh3RDV1N3VjVEJ1M20xVDZKSkNra2xyMjdJOUJlRlAwbzJ6eHVmT2NlMklnQTlVZ1cxRV9ZclB1T2lUTW50LUJWYWpEZzVVd1dCYzJYaFNLbDNZX1pjVzlwTl9zeFluOTdUMGl1Qi1YbE1ZY3dsR1JYeFlnNzFNZkZuVlFyczlNU0JteXNYRktxRUZoZHlWUXBFbHU1QVhVdFZRRHpROTFOdkfSAdsDQVVfeXFMTmV6QUFORkxuTENTQ0M0aXVxSHM5eGZIUGV0NktIVExaNDdMd2stTFU5SVozNW0xZFFRSENKaWJTbWlRN2hiZXo5dmROdFhmOTFRMXE0b200b0VUWXBvYWxMbUt5UkpmMTFrZEdTTTdSYXBkRXRYTnJmMUZJLUxuZzJOYlpwQ0FGWlV5enV5OEV4TlVGa3ozbU0zZnZlazJKVTMzWmRUVWtTUUo3VHJPVDVhdmlrdXlGb2VTY3VNazBXcGJwN3RSRUZTYnZsMDBSNTJ1bXVUbnNSY3NmWWZHT0FxSzJYMUhOdmR4T2RWdGVxbW1FX3NPQkxCa3gxZmFWWV9TcHJQYWFJRW1vdmhkcDFBTlE5Z1lQT29Yd2ZCdkctQ3lSRW5COVQ0SkcyU0k3LWRYTGdkQ2pEY1cyX0p3a2FxUy1PbUItdlhWb0hhMmV2WGpkS1FMT3ZlODRHSmRRWWlVZ2NvLWJ2WVhMZ2lZUGFrNWhaQThnSDY5UEhaTlIwSHhac0R4WThuTEJoMG9sRDFnLWtOLWx4UGN5UDlzMUQzRFBmUWdaYmRSdkR5a3YzaTRQT2J0Vlc2OHdndHR2SlhKYktSSHI0cWR1NGx5eEhkNnJCaDBQeXdXOA?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [],
-  "critical_count": 0,
+  "new_alert_ids": [
+    "GF-5C3267405866BF"
+  ],
+  "critical_count": 1,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
