@@ -1,100 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T18:54:20.941349Z",
+  "generated_at": "2026-12-19T21:55:17.558842Z",
   "alerts": [
     {
-      "id": "GF-6881DC4BB58A3A",
+      "id": "GF-BA04B1F8B03801",
       "level": "review",
-      "title": "الحرس الثوري الإيراني: انفجار 4 ناقلات نفط بمضيق هرمز بعد اصطدامها بألغام بحرية - صدى البلد",
-      "published_at": "2026-12-19T18:23:00Z",
+      "title": "الحوثيون يهددون باستهداف موانئ سعودية ويعلنون 10 قتلى جراء غارات نفذها التحالف على صنعاء",
+      "published_at": "2026-12-19T20:41:45Z",
       "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zLUllUWFua1BqbGd1VHdRUW1OTTFTMjYzSkVadHJKZmllZ19VcWZoRklPYVcxQWRBaHU0ajBweERTWnAxeTRr?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-5C3267405866BF",
-      "level": "critical-reporting",
-      "title": "إعلام إيراني: اشتعال النيران بأربع ناقلات نفط عقب انفجارات في مضيق هرمز - بوابة الأهرام",
-      "published_at": "2026-12-19T17:44:00Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 2,
-      "article_count": 4,
-      "source_urls": [
-        {
-          "name": "بوابة الأهرام",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rUndXazJhU0ZCRXh0SHRpSkh6R21UWTZxeDhQM29Vd01JWExuVHRqUEkxT1NCeWVwT2ZWd1BSUGJNRk8zWXZ6NUZ1UlZ0bEg1Tk5Fc2JB?oc=5"
-        },
-        {
-          "name": "بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWEE5YzRSdzQtYVB0OUlPdVljQUg5c2I3NXlJbFFoWWEyTzFEbDItNkhHb2lLMjM4ZjBZRDB6akpMNkxoVkFMem13RkZhMkw2TVB2N2wyY2ZVLWw3MWppZU9XMC0zU3lFVlpSbEpyb0cyWmpVdHdXeUpPM3E5SzlOQl9WTl9CbXZvQ01sY3VpNTlySzZNZUNsazNKazV2SFVJSWY1bDhEQmQzeWd4cjl1ZXZDYkEzZEhibkI0MnJ0SzhlWUM4WjRadHUyN1VLR0x6M1gzVlh6YzhnZ3hBNUtpV2otSWNOZHBfNWdfTVJrVHB0R2xMQWtKYlotNVhkOVVzSmstVmY2N2xsMlFVYW9fWWpmZGluVzkxQ2JVc2FzVHc4TFhic0dTYjlYRFFqZXN5enlXc3MydGJfVTlVeDNBbTNIT2lpVWVkd0dYWEN6WFFnNTRqTEx6My1jVURydzBjUGF5ZXk3YVdyeDVfQ090UlVpbjNDbG8?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-73BEA30B794CF3",
-      "level": "review",
-      "title": "إيران: انفجار ناقلتي نفط شرقي مضيق هرمز - Anadolu Ajansı",
-      "published_at": "2026-12-19T17:35:26Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQbjNraEREallnZ1JkMV9OX0tzVlRtbUx5SjBZVk81VGFiWnNVY2JlNVpHTW9kS2YxUzAybW9SRjZIUmFUQ21wbnhwbnUzLTczN2JVaEJ4NlhFdjJ0dFV4T0pRcHZtNkFja21lMm5xQ2JrbTh5NUFQTEZfYUtZcndyZ2o4ZGYwVC14SUxtc25SWGlaX2s5UEdqY1dGdEVvS1BkYzg2VjkwZUpwT1E3MHlGcDNIbHI2RVc5WVNINmRfbHpQbU01QnFUaGxKODNHYXB4c19QcXpvcFNPTFF1R0RmakUtaDdFZENWTmsyWkxjeGJnQW1nejJvOUZScWV5RGpsUFVnRmdqSlQ4MUtvcjNkM0lUSHEtR18xVm5OMkJLU1NiNnp2NURFU1psWXExckZSa05SY1VWTU5HbzVIdWVfdEFPUmVVS1MtaDY5Ym83ZGJnU0NoZ2M1Z0JmdkRjekFxUmVOVzFPTmhCUGw2V0E?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-CE4B72AC2EF328",
-      "level": "review",
-      "title": "الحرس الثوري: اشتعال 4 ناقلات نفط إثر انفجارات في هرمز - صحيفة درة الالكترونية - Howl.link",
-      "published_at": "2026-12-19T17:32:01Z",
-      "countries": [],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMcVV2RkpBdlltU01wRjZzNWlFdk5OWnBoV3h0LUlwTnVuSlVtNl8wRWpvSndUb182Mjdz?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-C2CDBB9C22B551",
-      "level": "review",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "published_at": "2026-12-19T17:19:35Z",
-      "countries": [
-        "Saudi",
         "Yemen"
       ],
       "category": "security",
@@ -103,21 +16,40 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Al Jazeera RSS",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+          "name": "© أ ف ب",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261219-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%88%D8%A7%D9%86%D8%A6-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D9%84%D9%86%D9%88%D9%86-7-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%B0%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%B9%D9%84%D9%89-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-30EEEBE7C05343",
+      "id": "GF-C9CBA5410CF566",
       "level": "review",
-      "title": "الحرس الثورى الإيرانى: 4 ناقلات نفط تعرضت للانفجار فى مضيق هرمز خلال يوم - اليوم السابع",
-      "published_at": "2026-12-19T17:05:00Z",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "published_at": "2026-12-19T20:02:06Z",
       "countries": [
-        "Iran"
+        "Saudi"
       ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-900927F97A2CDF",
+      "level": "review",
+      "title": "العالم هذا المساء.. إجلاء رئيس الكنيست الإسرائيلى من منزله.. مظاهرات فى فرنسا بسبب غلاء المعيشة.. انفجار 4 ناقلات نفط فى هرمز خلال يوم.. تنفيذ حكم الإعدام بحق منفذين هجوم كنيسة الكرك بالأردن - اليوم السابع",
+      "published_at": "2026-12-19T20:00:00Z",
+      "countries": [],
       "category": "security",
       "topic": "maritime",
       "outlet_count": 1,
@@ -125,16 +57,14 @@
       "source_urls": [
         {
           "name": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQcXJZcVZhM2RMUUpUX1kwdG1kblo2SkdVM0FMZ0RzVVAwSnBYbjlicG9JdW5McUxVM2FIODVwRVZlS2tIX0x2QUJYdWg4dkwzd2dTOS1GdUpwQTBoREJSYWpiaUFrRHZIdGxTQVE5bDM2VlVHU1VEa0xISWdrd2dldDBkYU9SeTQ5eGZ6R1M2WExXY2lvWlF2bDBrcEFQTElnTm9UeUhONkhLWU5NaGNUWU5aMkhrWnE3TGxUeFRpSkRzRFNFRHRrdWxFN1FCdEtXNHR4VEFkZ0dKalNuNmlERE56Y2VaZEJJT1BEWmx6dG1GdkFoZmJEYUhCR2RIOHpvOTRPQjc2MFJjY3J3bU0zTGtmVTk3U1BQLWE4ckVnSUYzdEdkYzJadnF6c1VEaHdLM1NOYXRoTkxYY052QXh3RDV1N3VjVEJ1M20xVDZKSkNra2xyMjdJOUJlRlAwbzJ6eHVmT2NlMklnQTlVZ1cxRV9ZclB1T2lUTW50LUJWYWpEZzVVd1dCYzJYaFNLbDNZX1pjVzlwTl9zeFluOTdUMGl1Qi1YbE1ZY3dsR1JYeFlnNzFNZkZuVlFyczlNU0JteXNYRktxRUZoZHlWUXBFbHU1QVhVdFZRRHpROTFOdkfSAdsDQVVfeXFMTmV6QUFORkxuTENTQ0M0aXVxSHM5eGZIUGV0NktIVExaNDdMd2stTFU5SVozNW0xZFFRSENKaWJTbWlRN2hiZXo5dmROdFhmOTFRMXE0b200b0VUWXBvYWxMbUt5UkpmMTFrZEdTTTdSYXBkRXRYTnJmMUZJLUxuZzJOYlpwQ0FGWlV5enV5OEV4TlVGa3ozbU0zZnZlazJKVTMzWmRUVWtTUUo3VHJPVDVhdmlrdXlGb2VTY3VNazBXcGJwN3RSRUZTYnZsMDBSNTJ1bXVUbnNSY3NmWWZHT0FxSzJYMUhOdmR4T2RWdGVxbW1FX3NPQkxCa3gxZmFWWV9TcHJQYWFJRW1vdmhkcDFBTlE5Z1lQT29Yd2ZCdkctQ3lSRW5COVQ0SkcyU0k3LWRYTGdkQ2pEY1cyX0p3a2FxUy1PbUItdlhWb0hhMmV2WGpkS1FMT3ZlODRHSmRRWWlVZ2NvLWJ2WVhMZ2lZUGFrNWhaQThnSDY5UEhaTlIwSHhac0R4WThuTEJoMG9sRDFnLWtOLWx4UGN5UDlzMUQzRFBmUWdaYmRSdkR5a3YzaTRQT2J0Vlc2OHdndHR2SlhKYktSSHI0cWR1NGx5eEhkNnJCaDBQeXdXOA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOLWxsVTVneVJscVYzSXlMU0s3ZWExOXdXWjJVNGFnbW91MzNBZm16UHpSaWJWMHV0cXpLMENNZGtpblFrWVpSbDBhOVZSdDdVd0tfUnZ5SXhLMGUwODdHWUc5LUFRZVp5dTJQYm1SdjZZVXlORVJsWGI2WTAzMzNJNkdUS2p1UEVXc2RyWWFUNlVBbVVRV0ZnMEM4SFdmVTRkMkVUdDlUS25tY2FLNW9DVmk0bU96elFMTzEzUkpwd3BZWFZaWHdacVllejJqTGN1ZUZqNHRBLVZxb1labzFac3h5NHVtcEVNUmlvYXVtN01vVEczZ0Jxc3hqaTJ5TW5sMWNHTUgzWXhjeXh1NmlTVU9Ib2hRc3NaWEE4OHlOdmZrSGxxeDlEWTlSZU04UC1WbkVyQUd2c0x4RlZxWTcyMTJ4U1poYi1Zb1A3WEJ5TXNocnNGMUFPQ3lZRm5rR29aaUM5eURaTm5NQzR0YXRGYnFCWF9jU2dvUVJqUzF2VmJjcm1RdTktX0RHNU9PS09vbHdDc1VSbUE5aUNSTDN5M0VJNjFWM1dob3RKSDd0Sm9sWEhXUU12VzNmUHNRWHZHMEJmOWhWU1RVSDRueHJTOUR4czE0Nkl5N0lacV9Qd3E3YTAxU2pHVFJFbm4zcFgxMHRwLWVBb2dPb2I5ekVleUEzcHpsdzc4MDlFR3Vram1wQWZnRWsyVjRpeHRPNknSAZoEQVVfeXFMTlNEbWUtLUw4RWM4TGZMcXRBSndTODNudDd6M0p1V1FsSHF6SDRUYzN0UzVfT21NMk9vSUxtdlZBUEpwRkFnNVlidmp2Z2cwaUZjQ3FSZ1hONmxaeWo0cHUtOEYxZGtudzdzeTkxbHV1bWZqc2dmSXE4aFd5RU4tdTVqdkwwd0JBZktucWdUaEtISmNfY3I5VDFvbUE0RE1DM19vYXMwWmVsWVJhSi1ZU3lYMHZfblpJRHM3Zm1OWTN6NThwZGZvQkJ5SDg2TUFqZ2lUZVQtZXUyS21HMnAyZzFBck42NVdkTl8tZTRvR2VwX1lxaV9POUVEYkcwU19kYmYxT0Q3VG9jSzRTMjRISFV2UzR3U1pVb19OWGJqbWZkVDBCWDEtc0Rkc0RCQjg0bFhCYW5jZS1qdnZidnBfSnFlbnpRU1FGUG82VHVERm45R05kcmRlVk16c1dvYW1CUEZvQ2FXcGE2aW1iblFzaXhERGFKd282cy1QZTRCZEVidjNnSS1BcWFlYlk0V0RCdXdNdzZVQmxDRG53Q2tfaV9UNWtPMGY2TEIyUG9BU2pWb2RTVUtLVk1ObHV2anNZYUpHNk9ENHBlZHFySmVzb3FEYUlQVTBLOEp5dmNDT1QwbGwxUXMwaTNHZHp2TEpjZEhjRmdZT3BQS2JyOTRWdWE5VjByZUhKc3BzbndhbkVHN1ZPT296SlA5UQ?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [
-    "GF-5C3267405866BF"
-  ],
-  "critical_count": 1,
+  "new_alert_ids": [],
+  "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
