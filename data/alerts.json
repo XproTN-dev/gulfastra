@@ -1,31 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T08:40:41.716839Z",
+  "generated_at": "2026-12-19T14:42:37.006617Z",
   "alerts": [
     {
-      "id": "GF-FDE0A1EDA82E8A",
+      "id": "GF-06FC42C1B507A9",
       "level": "review",
-      "title": "الحرس الثورى يعلن انفجار واحتراق ناقلتي نفط بألغام بحرية في مضيق هرمز - اليوم السابع",
-      "published_at": "2026-12-19T07:49:00Z",
-      "countries": [],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "اليوم السابع",
-          "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNdkRCN0s3TFFyTEI2V2lPanhONjBVa0kxTWVkTVlJUmtCQ2tKX1Zld3RlSGxQZkVYSzlyZ085bWkzdmVKTGNqUFJJUUF0cFpxNGJMV21nbW9RMFVJSWV4dS1QSjZMYUp1X05kWk9ObFp0bzFoM3MzQWkwS25yNHNTWURMYnpsNzBrdUFMamdhYWJZbVVKVWFuZlNtVnJ5UXJvT21LQ3ZfcWcwRWpWLWdDMzlrOXY0UkkwLVdWSE1OR0xOWUNSWk9vTTg3ckd6NVItLW1EQnRGNTZic2RBWDdyUE9TdERJZWhraG82dS1sTm1EQ3V5aEw3U1FsVEtQb3Z1cXBVT0lLVjJ1OVY0MW9FNFRtR2NtNHpGZWk4ZFpqb09LekpJRW0zNnJZYjNWZTlxdjFTSVgyUjN6Uk83bzI5SlB3ZmlmOWw1eEJMRGJ4LU13aUxidDlkRVl6QlZDcnUxNDZ4UTBzNXpzQ1ZMOGFoVlB3dm1oZjlQcDFtckxuTG9jRWQyeFB5ODdpZTdxdjNKekZNOWJQVVU3eVMwbThWS3YzUHZHeUdvSGRGUmhZSHlBdFNJNkt4a0dsZmVsYXZBb1NtcG5NSWFDRVpYT2Z5Zk1qNzAyczV0bXdnR1l5UTlVZ3RBdll5RkJLamZfMkloS3J2QkFUQdIB8gNBVV95cUxNbkZyWm9kWU9BRDJBTnZzR2NhV2pBWEktUkszUDZDdUJudzUwb2swUmVoUDVvSWxUckR3dWxPbWVhZlQ4NmVseVdoUldMaExTWU01U195OTlzUVZwVUZXd0lPUW5meTdBZGdSU3Iwd0dYNWdTV1plaEl0V1BnbEdvcmZ6THY2Slg2ZHdsV1dRVkMwa1ZyeHlfaUNEWU9MZ3JrTGdCZnQ3bXltaWZvN2EyVjFnOE5KNGp1dk1YbTBITURfV3cyYWowMERkemlFZXh4VHl4TDRIWUNKRk9uYmJzTzF0V3ZFMmtPa19xQXpZc195dl92MEpiMGhlbWl4d2YyeEJZeUNSMV8zc2hYX04tcE1hUE9MaXBlZmF5eUtJS291MzU5ZXRndHVVSHkxYlNFREUyRFlzeVlDdnI4aDctSGx3aUFMYVQ0NmczbTF6eFlCOTZQcmJ5UGdzZFJ3MFJmUklXZ0xabU1RRjV2WFpwZnp0N19lTlJIa0ZOVHJkeXJ0ZDYtanJUbjdKRHBQeWJuYTVGYmtkbDFpenJXdVhFRHNwd3hka0N2SWZYN3NhY2Rnd21UaFhaa2d1eGRPeEoxUE13dXo2Q2RpNlVERG95SU05YUpQVXlYTTRZcTVlTUYxUHdSY0k5bjUtRDduamktX1E?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-F6D888917D66A4",
-      "level": "review",
-      "title": "الحرس الثوري الإيراني: انفجار ناقلتي نفط لاصطدامهما بألغام بحرية فجر اليوم في مضيق هرمز - الجزيرة نت",
-      "published_at": "2026-12-19T07:38:43Z",
+      "title": "ألغام أم ضربات مباشرة؟.. تحقيق يشكك في رواية إيران بشأن انفجارات السفن في هرمز - الجزيرة نت",
+      "published_at": "2026-12-19T14:33:05Z",
       "countries": [
         "Iran"
       ],
@@ -36,7 +17,7 @@
       "source_urls": [
         {
           "name": "الجزيرة نت",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOTXVjMGVfREk3QURpWTJleVZGRWIwZGpFeU9TbFpQSEpZSm41ZXpJUGJUdElNbzZnOTJhQUlaV0Z2NXRTR0VfeGFFMnhoX0pvaU5Mb0V5UjhQanBBTFpMVFJBTTJER0RaOUFpQXRsQkRSenl6M3IzVDNNd0RoWV9WOGhiTHpScTBZTU9ONXpURUlncUxla0Jua2Eza1FKWmlLakN4NHdLc29PbEd1MjBueHVJWjI1M29xR0wtRUNpOGUyZmVGV2NhaXZURFR1YzNscTFQWDh6RVRmNnQ0SWxBanRzZ1lBMFZTSkFNTEc3S05BSHc1V0lybl9nVmNZWmkza28ybk54c2YwY3RVclpVT2Zzd0VueHBQU1hjTnlfdEd5VnVuM3lpU3pGZWJuTUNJYXY1dzBzUlZTWXFDSFJqR3VwTXQ4ZGdYdlh3SDVLUUxrMmZu?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPVEVLVzQtZWxjXzJvcHIyZVFxUTlqQ2FBWml1QWs2bFd3LUg0ajg0NUotUkE2WFlWZDAyV1BJcmN1TWJ2NlhtNVhGMWViV2JLM2R4RTdwNGV0VUlpNXlCZTdLX0VrNVJjQmFfUzZxSnNLbW93RktPZzh0ZGFEdzh5Y1ZaX2VRaTNYM1VOd28wbEZwZ0FvWGpTWnJOeDhJQm9NX0FTaDVMOEZxLU01aFFVOUxBdDNQY3Z2TE1rUzJoZ04xZXlmNUpjVXpjblZhOGJqT2N5VWZOZ2RUSnAwNTdQcFZ3VnJ5SjhyRlJab0dpM1JEV2o4ZzdhbF9YV3RQbWpnekZueGE0cHFpRmpYVUdqRGFscl9KNVhucVF2d0ZzQl9tcDExdkJ4VDdwdjJZNW1XZXBZZ0ZfQmlEOW1iLWRRNGtEa3E?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
