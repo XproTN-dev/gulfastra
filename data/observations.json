@@ -1,7 +1,35 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-20T20:07:37.038222Z",
+  "updated_at": "2026-12-20T23:32:40.494067Z",
   "observations": [
+    {
+      "id": "usgs:us7000u7fl",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+      "occurred_at": "2026-12-20T14:37:03.001000Z",
+      "published_at": "2026-12-20T14:37:03.001000Z",
+      "lon": 57.2327,
+      "lat": 28.2863,
+      "magnitude": 4.6,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
+    {
+      "id": "usgs:us7000u7f5",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.3 - 15 km NW of Doğanşehir, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f5",
+      "occurred_at": "2026-12-20T13:06:49.426000Z",
+      "published_at": "2026-12-20T13:06:49.426000Z",
+      "lon": 37.7608,
+      "lat": 38.1921,
+      "magnitude": 4.3,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
     {
       "id": "usgs:us7000u7d7",
       "kind": "earthquake",
@@ -147,25 +175,25 @@
     {
       "source": "USGS",
       "ok": true,
-      "count": 3,
-      "last_run": "2026-12-20T20:07:32.396375Z"
+      "count": 5,
+      "last_run": "2026-12-20T23:32:36.638674Z"
     },
     {
       "source": "NASA EONET",
       "ok": true,
       "count": 0,
-      "last_run": "2026-12-20T20:07:32.396375Z"
+      "last_run": "2026-12-20T23:32:36.638674Z"
     },
     {
       "source": "Cloudflare Radar",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "CF_RADAR_TOKEN",
-      "last_run": "2026-12-20T20:07:32.396375Z"
+      "last_run": "2026-12-20T23:32:36.638674Z"
     },
     {
       "source": "NASA FIRMS",
-      "last_run": "2026-12-20T20:07:37.038222Z",
+      "last_run": "2026-12-20T23:32:40.494067Z",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "NASA_FIRMS_MAP_KEY"
