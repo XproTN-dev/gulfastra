@@ -1,9 +1,347 @@
 {
   "schema": 5,
-  "generated_at": "2026-12-19T21:55:16.760287Z",
+  "generated_at": "2026-12-20T00:35:00.786484Z",
   "model": "deterministic-source-correlation-v2-coverage-lifecycle",
   "disclaimer": "Clusters are related PUBLIC REPORTS, not confirmed incidents. Source counts are not proof. Country names are mentions, not incident locations.",
   "events": [
+    {
+      "id": "GF-C6FA04CA07C29F",
+      "title": "إيران تحظر حركة السفن فى مضيق هرمز حتى صباح الغد بسبب ارتفاع الأمواج - قناة النيل للأخبار",
+      "category": "transport",
+      "topic": "maritime",
+      "countries": [
+        "Iran"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "ar"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T23:08:41Z",
+      "last_published": "2026-12-19T23:08:41Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "50233f9978cf81335caf9e04",
+          "title": "إيران تحظر حركة السفن فى مضيق هرمز حتى صباح الغد بسبب ارتفاع الأمواج - قناة النيل للأخبار",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPbFNlZEhtV0t2eGJBS0dkM3dtTnZtbWxLRGZfbGtUQ0lkNkhsYUhoSVZOblhEUEd3X2xuOUNIdWxSejdkVWxxbjBxUFYyUDFNSTVSQXNrTGFZcnJveWd2eENSUXNTeHY1Q1lBMEVlN2pYVWdOaXZJLXhCeVQ1U2hVZktGTVRzRjFJUnAtSzdyQ3lCWnhPZzRfalFvTXRBTUc1ek0zd2VyMUdlOGJZcE94VU9BdWZXR3QyZ0t6eUg2MXU3aVQwaWEwWjFqc243YjRibHhVNzhyOW9pMk1WdlFXRnYxRHJkbVBnQ0twUjBINGFNdlBLZEV4WUVvWXMxbUNZTy1BVUFjdWhoMVBrMHBaajhGSHB4QUI3QUFnMEpYMk9qbUpISXRTS1VydDZ0R2lEcHFfRDJXRHZ5RHpwN0FtSlVn?oc=5",
+          "source": "قناة النيل للأخبار",
+          "publisher_key": "قناة النيل للأخبار",
+          "provider": "عربي · مضيق هرمز",
+          "published_at": "2026-12-19T23:08:41Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-19T18:54:11.977010Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Iran"
+        }
+      ],
+      "coverage_stage": "new-coverage",
+      "coverage_first_published_at": "2026-12-19T23:08:41Z",
+      "coverage_last_published_at": "2026-12-19T23:08:41Z",
+      "current_reporting": true,
+      "recent_publisher_count": 1,
+      "recent_article_count": 1,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "b917f63234857dcb3c70",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
+      "id": "GF-4B5E1FF9BF8EE3",
+      "title": "Coalition to Restore Legitimacy in Yemen Takes Action Against 3 Vessels for Violating UNVIM",
+      "category": "transport",
+      "topic": "maritime",
+      "countries": [
+        "Yemen"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T23:06:51Z",
+      "last_published": "2026-12-19T23:06:51Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "6f336a71993074e6e1cceefa",
+          "title": "Coalition to Restore Legitimacy in Yemen Takes Action Against 3 Vessels for Violating UNVIM",
+          "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/coalition-to-restore-legitimacy-in-yemen-takes-action-against-3-vessels-for-violating-unvim",
+          "source": "Qatar News Agency · General RSS",
+          "publisher_key": "qatar news agency general rss",
+          "provider": "Qatar News Agency · General RSS",
+          "published_at": "2026-12-19T23:06:51Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Yemen"
+        }
+      ],
+      "coverage_stage": "new-coverage",
+      "coverage_first_published_at": "2026-12-19T23:06:51Z",
+      "coverage_last_published_at": "2026-12-19T23:06:51Z",
+      "current_reporting": true,
+      "recent_publisher_count": 1,
+      "recent_article_count": 1,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "9b95cea05e854335a67c",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
+      "id": "GF-511B4B4A6151ED",
+      "title": "توسع الهجمات الإيرانية خارج «هرمز» يهدد أسواق الطاقة.. تدفقات الخام تتراجع إلى 60% من مستويات ما قبل الحرب.. مدة الرحلة ترتفع لـ 100 يوم وسط رفع تكاليف الشحن والتأمين.. 200 هجوم على السفن بالمضيق منذ بدء الحرب - اليوم السابع",
+      "category": "security",
+      "topic": "maritime",
+      "countries": [
+        "Iran"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "ar"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T23:00:00Z",
+      "last_published": "2026-12-19T23:00:00Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "29de6f7e13646badd3b10a52",
+          "title": "توسع الهجمات الإيرانية خارج «هرمز» يهدد أسواق الطاقة.. تدفقات الخام تتراجع إلى 60% من مستويات ما قبل الحرب.. مدة الرحلة ترتفع لـ 100 يوم وسط رفع تكاليف الشحن والتأمين.. 200 هجوم على السفن بالمضيق منذ بدء الحرب - اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOamVrVy1Oc3pMeGp2MjNXQ05BZ1h5THFfVGhINXVNeUcyZWc3dUZJYUtLNEhhZGljOVI1TEZIMElfUVdFZU1qdVhnc3pwOWJuOVdVbHRYTnZvdmswVnZsMnhXVnpiTzU4ZGR1VHdYV29XQUFtNXFlTGRnOFVkNTU2UDVWdWdybEpwRko1UWpxbFVkVF9VMllUYWNuMHA4Q1VlSWxSVnUwRDFnX3VDYWp1RW9KR1prN0d5bTRBcFlVSXNGRmhCd1VkRlVXalpsdGVJQmlVUENTV3FaZDNocDhEZVdPS3oyN2NRSDQ0LUlmd2JSS2tRR3VDYzYwYnQxc0xwUFhhNmJfRFpIcU0yZVNnUkF1OXhBbjlucWRqUHU5RVpwVWZXcnFaVXNESUQ4NENwcU5XVHRmSFFrUzJEOWpLTXR5amdFSlI2d2NRd1FGcU4zQUpXTVc3Y0ZfOGk3UVoydW5LNExjbzFycjZWajJnajNZYmxFR3dBcDlCWEw1emRPZ3R5eEpVY3ZPMUlJTVF6d2puMVdnbWdZS1k4bWpxLVpCRjIyMVJVMjNyb0pucHhsQ3Z0ZHVhclRsajFHcHJCRTFvS3lCNlVkUXNScHM0WXA1aWFfaEFmblVnaVlqaGN6SmFOejdEZ2luSGxaQzU0Mm9YZm9TdjRJaUkzQkd3RFdES0FuQVZxVGp3ZGNVMnkwcndCcGxkOFJrYXNxdGR2VTlzTHFoNNIBogRBVV95cUxQZlFJTG9TMUgzcVB5aWJFalhjSU9HMXFNT2xVNF96S2EyeXYtTmVaMi1WZ3lSRThNdTF3UVE3bFRkMm1rNEUyR2NXQVZxWUJRZExCaHR1YlUyN0k2b2l4VGdEUURlZU9pN2VOOVBLZXg0cHVhNEw3cE54dnFZSXFNTDhxQmNlTDVyRkxNNE9DUEFUajB6M3BPSWV1NDlsSXktOTA1Y1dvZFZ0VjUwRzM0MVVnT0R1OVE5T3FGT2dHaXB1NzFxcjJRTjJSYnZ1X3lpdkpubDJuNmhnMEFpSGVVemlRUWdFT0FSN0o2TUlIT2RRbVBPYlJNbHloT2V6QlRRNjhTbnBLTFRLWXJZdWhvRlpaY09lOXM3MUxxSWhVZ0tIbXNPRHlMTE1nU2tDZGtaODQ5QVVwZzZMelJha1dXcm5YaTVpMDJCNl9hcktkSm5ORWxyR20xejZnaWtvbGVnZ2xSdzY0cGM2SVNIZWRPSXVoUlRtRFVXRDBzaGZ2ZFU1MnhTelR5Z2t5NmNERXNZalVFOV9XWXUzakJlMWxHeDQwdWdnRXhacnlzbWgwcnVhSzJiVUhHSkF1cmFsWnlzZ0QxdjBnY3JKNHdRWDhPYklLeHRvd29FVllJLWhWSU52djg5MHVOUVduTVhhcklfdXVKT19VaE1vMnNtV1gyRUJZNGNoNl9VN0tDdUs0OEl0MUFYVHlXcmw0UkVWRlZLQXc?oc=5",
+          "source": "اليوم السابع",
+          "publisher_key": "اليوم السابع",
+          "provider": "عربي · مضيق هرمز",
+          "published_at": "2026-12-19T23:00:00Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Iran"
+        }
+      ],
+      "coverage_stage": "new-coverage",
+      "coverage_first_published_at": "2026-12-19T23:00:00Z",
+      "coverage_last_published_at": "2026-12-19T23:00:00Z",
+      "current_reporting": true,
+      "recent_publisher_count": 1,
+      "recent_article_count": 1,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "d43f67ae9ac0882b746f",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
+      "id": "GF-677ACDF4818B6E",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "category": "security",
+      "topic": "regional",
+      "countries": [
+        "Israel"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T22:46:48Z",
+      "last_published": "2026-12-19T22:46:48Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "d67fb176d0d30d8704a02e0a",
+          "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "source": "The Guardian · Middle East",
+          "publisher_key": "guardian",
+          "provider": "The Guardian · Middle East",
+          "published_at": "2026-12-19T22:46:48Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Israel"
+        }
+      ],
+      "coverage_stage": "new-coverage",
+      "coverage_first_published_at": "2026-12-19T22:46:48Z",
+      "coverage_last_published_at": "2026-12-19T22:46:48Z",
+      "current_reporting": true,
+      "recent_publisher_count": 1,
+      "recent_article_count": 1,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "1fffacd34ad3cdb71ad0",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
+      "id": "GF-447D61FE5FD1EE",
+      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "category": "transport",
+      "topic": "regional",
+      "countries": [
+        "Saudi",
+        "Yemen"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T22:28:08Z",
+      "last_published": "2026-12-19T22:28:08Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "0496aafee93c472a072be51e",
+          "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+          "source": "Reuters",
+          "publisher_key": "reuters",
+          "provider": "Reuters · indexed Gulf reporting",
+          "published_at": "2026-12-19T22:28:08Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-19T21:55:08.474829Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        }
+      ],
+      "coverage_stage": "recent-coverage",
+      "coverage_first_published_at": "2026-12-19T22:28:08Z",
+      "coverage_last_published_at": "2026-12-19T22:28:08Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "017d3e71f8204b51ef2f",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
+      "id": "GF-B59DB810DC8FE6",
+      "title": "الإمارات تدين بأشد العبارات هجوماً حوثياً على محطة كهرباء في جازان وتؤكد تضامنها الكامل مع السعودية - الخلاصة نت",
+      "category": "security",
+      "topic": "regional",
+      "countries": [
+        "Saudi",
+        "UAE"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "ar"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T22:04:09Z",
+      "last_published": "2026-12-19T22:04:09Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "f194a88a94df2e4602f170d7",
+          "title": "الإمارات تدين بأشد العبارات هجوماً حوثياً على محطة كهرباء في جازان وتؤكد تضامنها الكامل مع السعودية - الخلاصة نت",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yY1dVa3kxLUJuWUFWdHNmZzdfckFsY1VwbGprM3ZESHNNZGVlNTNuaU8tZE9fT3E4TGNvTmRKdFI3MUpfT0E?oc=5",
+          "source": "الخلاصة نت",
+          "publisher_key": "الخلاصة نت",
+          "provider": "عربي · الإمارات والبحرين",
+          "published_at": "2026-12-19T22:04:09Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": ""
+        }
+      ],
+      "coverage_stage": "recent-coverage",
+      "coverage_first_published_at": "2026-12-19T22:04:09Z",
+      "coverage_last_published_at": "2026-12-19T22:04:09Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "1b198eb369035f53e328",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
     {
       "id": "GF-BA04B1F8B03801",
       "title": "الحوثيون يهددون باستهداف موانئ سعودية ويعلنون 10 قتلى جراء غارات نفذها التحالف على صنعاء",
@@ -47,18 +385,18 @@
           "country": "Yemen"
         }
       ],
-      "coverage_stage": "new-coverage",
+      "coverage_stage": "recent-coverage",
       "coverage_first_published_at": "2026-12-19T20:41:45Z",
       "coverage_last_published_at": "2026-12-19T20:41:45Z",
-      "current_reporting": true,
-      "recent_publisher_count": 1,
-      "recent_article_count": 1,
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "e159e9cd91bbaee8f026",
-      "revision": 1,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "digest": "2145d87e775f0e2a8b43",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-E5FA1D993286F2",
@@ -103,18 +441,18 @@
           "country": "Saudi"
         }
       ],
-      "coverage_stage": "new-coverage",
+      "coverage_stage": "recent-coverage",
       "coverage_first_published_at": "2026-12-19T20:08:00Z",
       "coverage_last_published_at": "2026-12-19T20:08:00Z",
-      "current_reporting": true,
-      "recent_publisher_count": 1,
-      "recent_article_count": 1,
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "000ff5e9c15d7167583b",
-      "revision": 1,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "digest": "c47ff9378eabaf7f9435",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-C9CBA5410CF566",
@@ -159,18 +497,18 @@
           "country": "Saudi"
         }
       ],
-      "coverage_stage": "new-coverage",
+      "coverage_stage": "recent-coverage",
       "coverage_first_published_at": "2026-12-19T20:02:06Z",
       "coverage_last_published_at": "2026-12-19T20:02:06Z",
-      "current_reporting": true,
-      "recent_publisher_count": 1,
-      "recent_article_count": 1,
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "b609dabdb6ec30f6b8d2",
-      "revision": 1,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "digest": "a99b3814df4a27d4e813",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-900927F97A2CDF",
@@ -213,23 +551,23 @@
           "country": ""
         }
       ],
-      "coverage_stage": "new-coverage",
+      "coverage_stage": "recent-coverage",
       "coverage_first_published_at": "2026-12-19T20:00:00Z",
       "coverage_last_published_at": "2026-12-19T20:00:00Z",
-      "current_reporting": true,
-      "recent_publisher_count": 1,
-      "recent_article_count": 1,
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "20381ad34e75e266b443",
-      "revision": 1,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "digest": "391a35bd18821fa9859e",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
-      "id": "GF-447D61FE5FD1EE",
-      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
-      "category": "transport",
+      "id": "GF-89A28217991D5A",
+      "title": "اليمن | السعودية تستهدف ميناء بالحديدة بعد قصف الحوثيين محطات كهرباء - العربي الجديد",
+      "category": "security",
       "topic": "regional",
       "countries": [
         "Saudi",
@@ -246,42 +584,42 @@
         "note": "No obvious opposing wording cues detected; absence is not corroboration."
       },
       "languages": [
-        "en"
+        "ar"
       ],
       "publisher_count": 1,
       "report_count": 1,
-      "first_published": "2026-12-19T19:47:32Z",
-      "last_published": "2026-12-19T19:47:32Z",
+      "first_published": "2026-12-19T19:41:51Z",
+      "last_published": "2026-12-19T19:41:51Z",
       "event_occurred_at": null,
       "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
       "sources": [
         {
-          "id": "0496aafee93c472a072be51e",
-          "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
-          "source": "Reuters",
-          "publisher_key": "reuters",
-          "provider": "Reuters · indexed Gulf reporting",
-          "published_at": "2026-12-19T19:47:32Z",
+          "id": "b02d1a54c175f8b0c613d45b",
+          "title": "اليمن | السعودية تستهدف ميناء بالحديدة بعد قصف الحوثيين محطات كهرباء - العربي الجديد",
+          "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxQWWFGeGVVWk5jU3FodlNpXzlzRjN1LVJSdmRFbHN0NXBZNm44NEdIYlNaMWVpTlRYMUIzUnYwLXNfVjk0Rkl5NVZQWURWcC1DZm1zYVVwNVQ2QXZ0QnRFd3pmVEdqZDBMWk9kQXJubm05RkpHUFFGdnZHZl9CRF8teXgzWXJIMDFHSTV0Qmdrc1hqWG5ZSEVhTndCVmxtSFRZN2xCUXFyT2FqRWZzdWd0WVBQNUlwdmF3dFMzU0hGdERmUDgyWjlQd0tOR1QwcFdhbUVXWDI0UDJDS2hlemdXbE0zd0RJMXhHZHdwOXZCc3pPeDRSTVVJekJTazZTdDF3SGJjdk9TTk8yWEdEeG1aMHlyaWRnemFqYVpBcDhGTUY4NWFONXNTUkxTbFFyelBZQ3dEa0ZpdGFtNDBTa1ZFZ2dYaFBRa3RCUWhvMVhGa2t2ZEpib0NnT29zbWdacXpqMy1HT2IwbmZUX3RvNXgyZUdzVlZ0dklGSjFpLTlJWF9jMzhLSTVOcDZVUUktNUZxeHpYR1k0RzdieFFEYi1iLUtwX0RMTzVfaFdKN29BUkFXc1k1MXFtNGhTQ21heHg1V2NuQ25SZDdSamZXbW9PTEN0anZzRzdFa3RXYWNQemJMVGRvOExTWjBnSDRNcDFTRXAyN1Myd2x6R3VUT01VdHFwT3Flc2pYR3R6dXNmZzhGWjBuU0JDSTN1eVpMUC1RUlczRtIBpARBVV95cUxQWWFGeGVVWk5jU3FodlNpXzlzRjN1LVJSdmRFbHN0NXBZNm44NEdIYlNaMWVpTlRYMUIzUnYwLXNfVjk0Rkl5NVZQWURWcC1DZm1zYVVwNVQ2QXZ0QnRFd3pmVEdqZDBMWk9kQXJubm05RkpHUFFGdnZHZl9CRF8teXgzWXJIMDFHSTV0Qmdrc1hqWG5ZSEVhTndCVmxtSFRZN2xCUXFyT2FqRWZzdWd0WVBQNUlwdmF3dFMzU0hGdERmUDgyWjlQd0tOR1QwcFdhbUVXWDI0UDJDS2hlemdXbE0zd0RJMXhHZHdwOXZCc3pPeDRSTVVJekJTazZTdDF3SGJjdk9TTk8yWEdEeG1aMHlyaWRnemFqYVpBcDhGTUY4NWFONXNTUkxTbFFyelBZQ3dEa0ZpdGFtNDBTa1ZFZ2dYaFBRa3RCUWhvMVhGa2t2ZEpib0NnT29zbWdacXpqMy1HT2IwbmZUX3RvNXgyZUdzVlZ0dklGSjFpLTlJWF9jMzhLSTVOcDZVUUktNUZxeHpYR1k0RzdieFFEYi1iLUtwX0RMTzVfaFdKN29BUkFXc1k1MXFtNGhTQ21heHg1V2NuQ25SZDdSamZXbW9PTEN0anZzRzdFa3RXYWNQemJMVGRvOExTWjBnSDRNcDFTRXAyN1Myd2x6R3VUT01VdHFwT3Flc2pYR3R6dXNmZzhGWjBuU0JDSTN1eVpMUC1RUlczRg?oc=5",
+          "source": "العربي الجديد",
+          "publisher_key": "العربي الجديد",
+          "provider": "عربي · قطر",
+          "published_at": "2026-12-19T19:41:51Z",
           "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-19T21:55:08.474829Z",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
           "collected_at": null,
-          "language": "en",
+          "language": "ar",
           "country": ""
         }
       ],
       "coverage_stage": "recent-coverage",
-      "coverage_first_published_at": "2026-12-19T19:47:32Z",
-      "coverage_last_published_at": "2026-12-19T19:47:32Z",
+      "coverage_first_published_at": "2026-12-19T19:41:51Z",
+      "coverage_last_published_at": "2026-12-19T19:41:51Z",
       "current_reporting": false,
       "recent_publisher_count": 0,
       "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "8d73dd5de0f4e8834dde",
+      "digest": "ac70a94abc19ba175e9c",
       "revision": 1,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-A9BA76A6825F20",
@@ -787,6 +1125,62 @@
       "updated_at": "2026-12-19T21:55:16.760287Z"
     },
     {
+      "id": "GF-73BEA30B794CF3",
+      "title": "إيران: انفجار ناقلتي نفط شرقي مضيق هرمز - Anadolu Ajansı",
+      "category": "security",
+      "topic": "maritime",
+      "countries": [
+        "Iran"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "ar"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T17:50:13Z",
+      "last_published": "2026-12-19T17:50:13Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "46a62488abcc00f5a8465325",
+          "title": "إيران: انفجار ناقلتي نفط شرقي مضيق هرمز - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQbjNraEREallnZ1JkMV9OX0tzVlRtbUx5SjBZVk81VGFiWnNVY2JlNVpHTW9kS2YxUzAybW9SRjZIUmFUQ21wbnhwbnUzLTczN2JVaEJ4NlhFdjJ0dFV4T0pRcHZtNkFja21lMm5xQ2JrbTh5NUFQTEZfYUtZcndyZ2o4ZGYwVC14SUxtc25SWGlaX2s5UEdqY1dGdEVvS1BkYzg2VjkwZUpwT1E3MHlGcDNIbHI2RVc5WVNINmRfbHpQbU01QnFUaGxKODNHYXB4c19QcXpvcFNPTFF1R0RmakUtaDdFZENWTmsyWkxjeGJnQW1nejJvOUZScWV5RGpsUFVnRmdqSlQ4MUtvcjNkM0lUSHEtR18xVm5OMkJLU1NiNnp2NURFU1psWXExckZSa05SY1VWTU5HbzVIdWVfdEFPUmVVS1MtaDY5Ym83ZGJnU0NoZ2M1Z0JmdkRjekFxUmVOVzFPTmhCUGw2V0E?oc=5",
+          "source": "Anadolu Ajansı",
+          "publisher_key": "anadolu ajansı",
+          "provider": "عربي · مضيق هرمز",
+          "published_at": "2026-12-19T17:50:13Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-19T18:54:11.977010Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Iran"
+        }
+      ],
+      "coverage_stage": "recent-coverage",
+      "coverage_first_published_at": "2026-12-19T17:50:13Z",
+      "coverage_last_published_at": "2026-12-19T17:50:13Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "c24fc830702fe8fe84e7",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
       "id": "GF-5C3267405866BF",
       "title": "إعلام إيراني: اشتعال النيران بأربع ناقلات نفط عقب انفجارات في مضيق هرمز - بوابة الأهرام",
       "category": "security",
@@ -969,62 +1363,6 @@
       "updated_at": "2026-12-19T21:55:16.760287Z"
     },
     {
-      "id": "GF-73BEA30B794CF3",
-      "title": "إيران: انفجار ناقلتي نفط شرقي مضيق هرمز - Anadolu Ajansı",
-      "category": "security",
-      "topic": "maritime",
-      "countries": [
-        "Iran"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "ar"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-19T17:35:26Z",
-      "last_published": "2026-12-19T17:35:26Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "46a62488abcc00f5a8465325",
-          "title": "إيران: انفجار ناقلتي نفط شرقي مضيق هرمز - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQbjNraEREallnZ1JkMV9OX0tzVlRtbUx5SjBZVk81VGFiWnNVY2JlNVpHTW9kS2YxUzAybW9SRjZIUmFUQ21wbnhwbnUzLTczN2JVaEJ4NlhFdjJ0dFV4T0pRcHZtNkFja21lMm5xQ2JrbTh5NUFQTEZfYUtZcndyZ2o4ZGYwVC14SUxtc25SWGlaX2s5UEdqY1dGdEVvS1BkYzg2VjkwZUpwT1E3MHlGcDNIbHI2RVc5WVNINmRfbHpQbU01QnFUaGxKODNHYXB4c19QcXpvcFNPTFF1R0RmakUtaDdFZENWTmsyWkxjeGJnQW1nejJvOUZScWV5RGpsUFVnRmdqSlQ4MUtvcjNkM0lUSHEtR18xVm5OMkJLU1NiNnp2NURFU1psWXExckZSa05SY1VWTU5HbzVIdWVfdEFPUmVVS1MtaDY5Ym83ZGJnU0NoZ2M1Z0JmdkRjekFxUmVOVzFPTmhCUGw2V0E?oc=5",
-          "source": "Anadolu Ajansı",
-          "publisher_key": "anadolu ajansı",
-          "provider": "عربي · مضيق هرمز",
-          "published_at": "2026-12-19T17:35:26Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-19T18:54:11.977010Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Iran"
-        }
-      ],
-      "coverage_stage": "recent-coverage",
-      "coverage_first_published_at": "2026-12-19T17:35:26Z",
-      "coverage_last_published_at": "2026-12-19T17:35:26Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "ef3a7d589afe8249630f",
-      "revision": 2,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
-    },
-    {
       "id": "GF-CE4B72AC2EF328",
       "title": "الحرس الثوري: اشتعال 4 ناقلات نفط إثر انفجارات في هرمز - صحيفة درة الالكترونية - Howl.link",
       "category": "security",
@@ -1135,62 +1473,6 @@
       "updated_at": "2026-12-19T21:55:16.760287Z"
     },
     {
-      "id": "GF-C6FA04CA07C29F",
-      "title": "إيران تحظر حركة السفن فى مضيق هرمز حتى صباح الغد بسبب ارتفاع الأمواج - قناة النيل للأخبار",
-      "category": "transport",
-      "topic": "maritime",
-      "countries": [
-        "Iran"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "ar"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-19T17:26:19Z",
-      "last_published": "2026-12-19T17:26:19Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "50233f9978cf81335caf9e04",
-          "title": "إيران تحظر حركة السفن فى مضيق هرمز حتى صباح الغد بسبب ارتفاع الأمواج - قناة النيل للأخبار",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPbFNlZEhtV0t2eGJBS0dkM3dtTnZtbWxLRGZfbGtUQ0lkNkhsYUhoSVZOblhEUEd3X2xuOUNIdWxSejdkVWxxbjBxUFYyUDFNSTVSQXNrTGFZcnJveWd2eENSUXNTeHY1Q1lBMEVlN2pYVWdOaXZJLXhCeVQ1U2hVZktGTVRzRjFJUnAtSzdyQ3lCWnhPZzRfalFvTXRBTUc1ek0zd2VyMUdlOGJZcE94VU9BdWZXR3QyZ0t6eUg2MXU3aVQwaWEwWjFqc243YjRibHhVNzhyOW9pMk1WdlFXRnYxRHJkbVBnQ0twUjBINGFNdlBLZEV4WUVvWXMxbUNZTy1BVUFjdWhoMVBrMHBaajhGSHB4QUI3QUFnMEpYMk9qbUpISXRTS1VydDZ0R2lEcHFfRDJXRHZ5RHpwN0FtSlVn?oc=5",
-          "source": "قناة النيل للأخبار",
-          "publisher_key": "قناة النيل للأخبار",
-          "provider": "عربي · مضيق هرمز",
-          "published_at": "2026-12-19T17:26:19Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-19T18:54:11.977010Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Iran"
-        }
-      ],
-      "coverage_stage": "recent-coverage",
-      "coverage_first_published_at": "2026-12-19T17:26:19Z",
-      "coverage_last_published_at": "2026-12-19T17:26:19Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "216060345074781be5f7",
-      "revision": 2,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
-    },
-    {
       "id": "GF-C2CDBB9C22B551",
       "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
       "category": "security",
@@ -1249,7 +1531,7 @@
     },
     {
       "id": "GF-F51EEBA1C63A58",
-      "title": "إيران تعلن اشتعال النيران في 4 ناقلات نفط بمضيق هرمز - قناة الغد",
+      "title": "إيران تعلن اشتعال 4 ناقلات نفط.. والطقس يقيّد الملاحة في هرمز - قناة الغد",
       "category": "transport",
       "topic": "maritime",
       "countries": [
@@ -1277,7 +1559,7 @@
       "sources": [
         {
           "id": "5fd6b89ee7cb24730e72a386",
-          "title": "إيران تعلن اشتعال النيران في 4 ناقلات نفط بمضيق هرمز - قناة الغد",
+          "title": "إيران تعلن اشتعال 4 ناقلات نفط.. والطقس يقيّد الملاحة في هرمز - قناة الغد",
           "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNR0h1dkhEYk5fbnRkcmFlYU1raFZSM2ZfcW5pWWRpUDUyT1NpUEpEcW1oRDl5SVAyUmxVSEdSd2NUUkY1MEh6a1BFT0pocjdxc2swTW1JSkNlQ2Z4djd1d19YWk5Gejc2M1lWRE5xUWV2YXNHM0N0NTlNUnRtS1R3Q0ExSkFvU0tJMTVDcGRPNWFEU05WanJnU3ZKbEpub3hQSjB2UVFWZkFBUGZOZi1UNXB4OVpkRGNGdkplOVdGME5VclM0dTRtczBJYng4VkJsVWNJanp4TkFJSWJlY1ZxMEFzWVhsZ0x3dG5GeHlCSnJ2Qzl0dXZGeFkxOU94S3pOVks3VElaSGhCbjNWVzAtSUlSWGMwejhlQklSWXFOUWdjX2h4QUJjbVR0Vy1nRklMdzhoTFlFZWNEeGRORnRLdXd5NWc2Y2FxaW9CRm95V3RIQlRxRzhQR2IySlZyR1ExXzB3QzN6WTZlZktOT3dIRlN0V2hBS2RwT1VPamkzQ1NsbTFhTnlLY1BqYWl6V09RaEZjRDc3T1MwV0QxSGhUMmZ2dnY2b0JqLWlOOWt3LXRlM3VNbUZLQUZISUJ2cVZHVDltRWJNSlQ4b0o3XzJkTWtqYVBKbHAtS2R3ZnlmSUEtNERWMjZFSHJicUtZRmJDUHFsdDBn?oc=5",
           "source": "قناة الغد",
           "publisher_key": "قناة الغد",
@@ -1299,9 +1581,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "28697f9e0a7da6f23b1b",
-      "revision": 2,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "digest": "54a7f39674e47e7c907f",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-30EEEBE7C05343",
@@ -2070,6 +2352,63 @@
       "updated_at": "2026-12-19T18:54:20.130622Z"
     },
     {
+      "id": "GF-B31BF8C4375FF7",
+      "title": "Yemen's Houthis claim second attack on power station, strikes on military camps in Saudi Arabia's Jazan - Xinhua",
+      "category": "security",
+      "topic": "regional",
+      "countries": [
+        "Saudi",
+        "Yemen"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T15:45:15Z",
+      "last_published": "2026-12-19T15:45:15Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "7d0e485ce251b95eae8c94a0",
+          "title": "Yemen's Houthis claim second attack on power station, strikes on military camps in Saudi Arabia's Jazan - Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IaDQxd1hvczRGV3M0b3VONzdFV1RzUU5wYnE0RUNWQVAxTjlYdlNBc3o2cUtJSUlFMlpVQXE1ODhuUDFBcklHZXIxQTVXaVhYTURBcUJNTWxRRTJvRGZ4TVpsMkdLc1dMaVVQeXYyV3dkaWVjZ1RhdWR2UHQ?oc=5",
+          "source": "Xinhua",
+          "publisher_key": "xinhua",
+          "provider": "Google News · security",
+          "published_at": "2026-12-19T15:45:15Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        }
+      ],
+      "coverage_stage": "recent-coverage",
+      "coverage_first_published_at": "2026-12-19T15:45:15Z",
+      "coverage_last_published_at": "2026-12-19T15:45:15Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "f2968b21d45a4c1e132b",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
       "id": "GF-618DD952DFFED6",
       "title": "حتى صباح الغد.. إيران تعلن حظر حركة السفن بمضيق هرمز لهذا السبب - المصري اليوم",
       "category": "transport",
@@ -2439,6 +2778,62 @@
       "updated_at": "2026-12-19T18:54:20.130622Z"
     },
     {
+      "id": "GF-48FA4150BDBCB7",
+      "title": "الخطوط القطرية تربط مطار غرب سيدني بشبكة وجهاتها العالمية - جريدة الشرق",
+      "category": "transport",
+      "topic": "aviation",
+      "countries": [
+        "Qatar"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "ar"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-19T14:37:44Z",
+      "last_published": "2026-12-19T14:37:44Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "d47274913d4035026ada53aa",
+          "title": "الخطوط القطرية تربط مطار غرب سيدني بشبكة وجهاتها العالمية - جريدة الشرق",
+          "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNdFFLUWJORXF0dEVBaXV2dEJrOEh6YWRBQXA3Vm85S3lqbFBPRFpraF80bVBJWDdMN3AtZUtpR1NSVWx1UWRzaGhGZmRNUXdmdWxHNkVtbzVVY203MXJYWlRIeDFYMi1wVnQ5Si1abU12UjhqZkt0Y3hOcGN3OWVnd1JXY09rZDBrUVlKcjV4SzZfTlNjRXBrZGJyeVZvd2dLQjU1Zkl6ZGdrc3JwM2ljZ1ZkeFJPVHBBS0JWWFc0VjJVUjdfYTIyUlVwQjRSbDNzMDc3ZWJHc1kzazlkSDU5UHBzM1ZQS3pUN3E2bkx0S0pRYldoY3JnUC1HUmp4Nkxib3VXUjZhTUxQWXZMbFg0WTFoOFBCcTctTTRTaHdfX2w1TDVwQzRVWktlTVltcWVydUtiU2QtUTZpWGViZ2NjQUxfVjl0bXlZeGVhVWdxS2VMMGRUMFM5aTBYSFE1QURpb2hKRDZSczVjanpId0FIbldtVlc0RGlFaGtxT1QteXV3RGFHNnpPU3JBNmZjS0d6QzdXcTdSZHZpWllBUFZQXy03VGIyQ0hEWFBqaFVlekh3SWZRNUJnMG9wN3MzcmJwaE9EUE9TSjNiMGhEME1EQlQ5WE1jdl8xdUllS1ZZMUV1Q3c?oc=5",
+          "source": "جريدة الشرق",
+          "publisher_key": "جريدة الشرق",
+          "provider": "عربي · قطر",
+          "published_at": "2026-12-19T14:37:44Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Qatar"
+        }
+      ],
+      "coverage_stage": "recent-coverage",
+      "coverage_first_published_at": "2026-12-19T14:37:44Z",
+      "coverage_last_published_at": "2026-12-19T14:37:44Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "0cc33ca938f650a7d304",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
       "id": "GF-06FC42C1B507A9",
       "title": "ألغام أم ضربات مباشرة؟.. تحقيق يشكك في رواية إيران بشأن انفجارات السفن في هرمز - الجزيرة نت",
       "category": "security",
@@ -2743,8 +3138,8 @@
       ],
       "publisher_count": 1,
       "report_count": 1,
-      "first_published": "2026-12-19T14:07:48Z",
-      "last_published": "2026-12-19T14:07:48Z",
+      "first_published": "2026-12-19T14:09:47Z",
+      "last_published": "2026-12-19T14:09:47Z",
       "event_occurred_at": null,
       "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
       "sources": [
@@ -2755,7 +3150,7 @@
           "source": "وكالة الأنباء السعودية",
           "publisher_key": "وكالة الأنباء السعودية",
           "provider": "عربي · وكالات الخليج",
-          "published_at": "2026-12-19T14:07:48Z",
+          "published_at": "2026-12-19T14:09:47Z",
           "date_quality": "publisher-time",
           "first_seen_at": "2026-12-19T14:42:24.816474Z",
           "collected_at": null,
@@ -2764,17 +3159,17 @@
         }
       ],
       "coverage_stage": "recent-coverage",
-      "coverage_first_published_at": "2026-12-19T14:07:48Z",
-      "coverage_last_published_at": "2026-12-19T14:07:48Z",
+      "coverage_first_published_at": "2026-12-19T14:09:47Z",
+      "coverage_last_published_at": "2026-12-19T14:09:47Z",
       "current_reporting": false,
       "recent_publisher_count": 0,
       "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "f4683234eb9f644b8d34",
-      "revision": 2,
-      "updated_at": "2026-12-19T18:54:20.130622Z"
+      "digest": "365d7e82302d4fa9658b",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-BF08F71062007E",
@@ -5676,7 +6071,7 @@
           "country": "Saudi"
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T23:45:57Z",
       "coverage_last_published_at": "2026-12-18T23:45:57Z",
       "current_reporting": false,
@@ -5685,9 +6080,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "e8a2efc6bf61ec623b2a",
-      "revision": 1,
-      "updated_at": "2026-12-19T02:42:13.244008Z"
+      "digest": "9bec863849b40a546127",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-9D9141FCB4B5D2",
@@ -5730,7 +6125,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T23:32:05Z",
       "coverage_last_published_at": "2026-12-18T23:32:05Z",
       "current_reporting": false,
@@ -5739,9 +6134,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "7edbd5c973b0a0b35d0c",
-      "revision": 1,
-      "updated_at": "2026-12-19T14:42:35.856967Z"
+      "digest": "e33eab72b45fad8b1756",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-0E00665613AC97",
@@ -5784,7 +6179,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T22:56:36Z",
       "coverage_last_published_at": "2026-12-18T22:56:36Z",
       "current_reporting": false,
@@ -5793,9 +6188,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "ee320cc9f771819182e6",
-      "revision": 2,
-      "updated_at": "2026-12-19T02:42:13.244008Z"
+      "digest": "d380d7dc347d7791d0e8",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-A9FFFB9580C52A",
@@ -5838,7 +6233,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T22:42:01Z",
       "coverage_last_published_at": "2026-12-18T22:42:01Z",
       "current_reporting": false,
@@ -5847,9 +6242,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "812a0597379047c1c0f4",
-      "revision": 3,
-      "updated_at": "2026-12-19T02:42:13.244008Z"
+      "digest": "ed8bd67fa82aea586f95",
+      "revision": 4,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-3E7016357651E1",
@@ -5892,7 +6287,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T22:34:44Z",
       "coverage_last_published_at": "2026-12-18T22:34:44Z",
       "current_reporting": false,
@@ -5901,9 +6296,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "9d5dbfd53a2045a1a822",
-      "revision": 2,
-      "updated_at": "2026-12-19T02:42:13.244008Z"
+      "digest": "33178e13dc59a436224d",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-A4C6A741AC35DD",
@@ -5948,7 +6343,7 @@
           "country": "Iran"
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T22:06:25Z",
       "coverage_last_published_at": "2026-12-18T22:06:25Z",
       "current_reporting": false,
@@ -5957,9 +6352,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "ed70017666057d61778c",
-      "revision": 1,
-      "updated_at": "2026-12-19T14:42:35.856967Z"
+      "digest": "b2e27babe059c389a72a",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-89192508336D33",
@@ -6004,7 +6399,7 @@
           "country": "Saudi"
         }
       ],
-      "coverage_stage": "recent-coverage",
+      "coverage_stage": "quiet-coverage",
       "coverage_first_published_at": "2026-12-18T22:01:15Z",
       "coverage_last_published_at": "2026-12-18T22:01:15Z",
       "current_reporting": false,
@@ -6013,9 +6408,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "18ff5b7ae1a85879669d",
-      "revision": 1,
-      "updated_at": "2026-12-19T08:40:40.911909Z"
+      "digest": "c40c776ff963e2f2c056",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-19656AC34A7777",
@@ -7246,7 +7641,7 @@
     },
     {
       "id": "GF-75EE47170E352D",
-      "title": "إحصاء يرصد 200 هجوم على الأقل ضد السفن التجارية في مضيق هرمز منذ بدء الحرب - Euronews",
+      "title": "إحصاء يرصد 200 هجوم على الأقل ضد السفن التجارية في مضيق هرمز منذ بدء الحرب - Euronews.com",
       "category": "security",
       "topic": "maritime",
       "countries": [],
@@ -7272,10 +7667,10 @@
       "sources": [
         {
           "id": "26063e340db64d0177a162ad",
-          "title": "إحصاء يرصد 200 هجوم على الأقل ضد السفن التجارية في مضيق هرمز منذ بدء الحرب - Euronews",
+          "title": "إحصاء يرصد 200 هجوم على الأقل ضد السفن التجارية في مضيق هرمز منذ بدء الحرب - Euronews.com",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yc05vb0htWmxJT3hBazZzckFreE9jRVEzWllCbzNfRFluaU1sSEx1bXhRVV94ZGxtdW04UDhJZXhCOEtXOXQ2WVI4M1Z4Wm01bDY4RlNNUE1GamRwUUFyb0ptTV82bzBuRS1peXJzWmtMODQ4WjVyalRtbw?oc=5",
-          "source": "Euronews",
-          "publisher_key": "euronews",
+          "source": "Euronews.com",
+          "publisher_key": "euronews com",
           "provider": "عربي · مضيق هرمز",
           "published_at": "2026-12-18T19:02:48Z",
           "date_quality": "publisher-time",
@@ -7294,9 +7689,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "440a032cf5f0438fa181",
-      "revision": 6,
-      "updated_at": "2026-12-19T21:55:16.760287Z"
+      "digest": "489540f31979579dcc08",
+      "revision": 7,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-E102D8E8CBF378",
@@ -31415,7 +31810,7 @@
     },
     {
       "id": "GF-595A1C2FBAFE68",
-      "title": "إيران تتوعد \"المشاركين\" في الحصار الأمريكي.. وتعلن \"مرحلة جديدة\" من إدارة الملاحة في هرمز - Euronews",
+      "title": "إيران تتوعد \"المشاركين\" في الحصار الأمريكي.. وتعلن \"مرحلة جديدة\" من إدارة الملاحة في هرمز - Euronews.com",
       "category": "transport",
       "topic": "maritime",
       "countries": [
@@ -31443,10 +31838,10 @@
       "sources": [
         {
           "id": "c53eb072c7c7aac4baa1834a",
-          "title": "إيران تتوعد \"المشاركين\" في الحصار الأمريكي.. وتعلن \"مرحلة جديدة\" من إدارة الملاحة في هرمز - Euronews",
+          "title": "إيران تتوعد \"المشاركين\" في الحصار الأمريكي.. وتعلن \"مرحلة جديدة\" من إدارة الملاحة في هرمز - Euronews.com",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0VSUG5yMDNCZTVidnB1VUQzVEdZN2VaMzRvckVzTHRZRXJkY2ZpSWQ4UnI1akpaVFQwSjMzSzdEQjRkZmhvR2kyUzFsVnF5Rk5Zc0NaLURyS3NZWkx0NEdYejFpTnppQll3SjF2ZVBNUGktcWZpc0I1R29ENlh3a3VidHFVUlNPaXN0SU9Sb25ZajRBeFZV?oc=5",
-          "source": "Euronews",
-          "publisher_key": "euronews",
+          "source": "Euronews.com",
+          "publisher_key": "euronews com",
           "provider": "عربي · مضيق هرمز",
           "published_at": "2026-12-16T18:18:17Z",
           "date_quality": "publisher-time",
@@ -31465,9 +31860,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "d931072dc693dfee58e4",
-      "revision": 4,
-      "updated_at": "2026-12-18T23:39:44.164330Z"
+      "digest": "308608c0a964ad5f27e9",
+      "revision": 5,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-B1FF370520852D",
@@ -33822,6 +34217,62 @@
       "digest": "0d2d81774a9b503bd306",
       "revision": 1,
       "updated_at": "2026-12-18T08:54:02.288835Z"
+    },
+    {
+      "id": "GF-28D25A82947E65",
+      "title": "Drones Hit Two More Tankers Off Iraq’s Basra Oil Port - The Defense Post",
+      "category": "security",
+      "topic": "drone",
+      "countries": [
+        "Iraq"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-16T14:57:39Z",
+      "last_published": "2026-12-16T14:57:39Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "9f94f5765b0f05fa0f2eed44",
+          "title": "Drones Hit Two More Tankers Off Iraq’s Basra Oil Port - The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVdEx2SGpzZXZuM0t3QkhFMTR4cDNQaTNCMFp3clc2LWJQYmt2SHlWb1l1a1dwZkhOdHYzZEdmblJkR3l2R0hKTlc5cU1XekV4dXE1ZEJFZC1IUk1MUnphSGNReG1DaGVLT2pZMlRpMFE?oc=5",
+          "source": "The Defense Post",
+          "publisher_key": "the defense post",
+          "provider": "Google News · security",
+          "published_at": "2026-12-16T14:57:39Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iraq"
+        }
+      ],
+      "coverage_stage": "quiet-coverage",
+      "coverage_first_published_at": "2026-12-16T14:57:39Z",
+      "coverage_last_published_at": "2026-12-16T14:57:39Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "c987e9d2d9997eed9798",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-73B50DAA3171B2",
@@ -50980,7 +51431,7 @@
       "updated_at": "2026-12-16T15:16:27.767306Z"
     },
     {
-      "id": "GF-F6B791AC51CEE8",
+      "id": "GF-5164C00DEF6D0C",
       "title": "Iran claims drone attack on air base in Kuwait - TelegraphHerald.com",
       "category": "security",
       "topic": "drone",
@@ -51003,7 +51454,7 @@
       ],
       "publisher_count": 23,
       "report_count": 24,
-      "first_published": "2026-12-14T14:59:55Z",
+      "first_published": "2026-12-14T14:59:58Z",
       "last_published": "2026-12-15T06:30:00Z",
       "event_occurred_at": null,
       "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
@@ -51102,6 +51553,20 @@
           "published_at": "2026-12-14T22:54:34Z",
           "date_quality": "publisher-time",
           "first_seen_at": "2026-12-16T03:56:40.885497Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        },
+        {
+          "id": "812b182030722f51985def35",
+          "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - New Castle News",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORFNteHBBM3o2TnNfaFc2QW4wa29qRU5TQXVQeV9WTmJ1aWtqWVRhZEliTGV3OUZ2ZkRYNmRMUUhTeWFybWhoTERCb2E1ajlBT0ZKcjZ6aUkzLVlETjd6QU9jeDdKUTRCUlR5ZlpVa2gwNTZoSHU4WVVxZWlZVV9MdHUxUEFZa1VkbTdXeDVvU2VMcVctMF9wbENkUVdZWGRxN1NQMUhJSnNnOVotYkNtZE5raTNDc1F1NEpuN2F4blMzU2RycjREVFJXaDN5Vk5aaU1vUFVib2hyZzdQMjhLbnlfU2pwUWxDSmRkaXMtcWtGVlE?oc=5",
+          "source": "New Castle News",
+          "publisher_key": "new castle news",
+          "provider": "Google News · missiles/drones",
+          "published_at": "2026-12-14T22:54:34Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
           "collected_at": null,
           "language": "en",
           "country": ""
@@ -51329,24 +51794,10 @@
           "collected_at": null,
           "language": "en",
           "country": ""
-        },
-        {
-          "id": "7a6ada134e4a4c6cc6397597",
-          "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Oneida Dispatch",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdmdZbTlrSW92Zk1aMEJuWi1JNHo5cEpsRTdya1lkcTZFVlo1X3FlSDhFejVCRTRPRkFCNnpqSUJITXppcmVkRzFGRE9SSk9PbXYzVUExTU5pdy1wd3d3Y2xYdUtJeDJfRE4yMmN1TGt6aVFWdkVGNjJuMU9iZDNhUzBWVEFfTFFPdlhtZnVfOGd6LXc?oc=5",
-          "source": "Oneida Dispatch",
-          "publisher_key": "oneida dispatch",
-          "provider": "Google News · regional",
-          "published_at": "2026-12-14T14:59:55Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-15T08:35:28.301979Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
         }
       ],
       "coverage_stage": "quiet-coverage",
-      "coverage_first_published_at": "2026-12-14T14:59:55Z",
+      "coverage_first_published_at": "2026-12-14T14:59:58Z",
       "coverage_last_published_at": "2026-12-15T06:30:00Z",
       "current_reporting": false,
       "recent_publisher_count": 0,
@@ -51354,9 +51805,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "17813c80ba951f76b748",
+      "digest": "751e94bff1067e8ab2d3",
       "revision": 1,
-      "updated_at": "2026-12-18T23:39:44.164330Z"
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-C795809A4C090C",
@@ -51500,7 +51951,7 @@
     },
     {
       "id": "GF-53BCE5160F11A5",
-      "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz - Bloomberg",
+      "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz - Bloomberg.com",
       "category": "security",
       "topic": "maritime",
       "countries": [],
@@ -51526,10 +51977,10 @@
       "sources": [
         {
           "id": "fe1c0d19a1c31c38c90b936b",
-          "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz - Bloomberg",
+          "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakpsUU5ESlZMWmlUa2tqSTR2dEViLWROWHZEbU8ydjZDcmJ2eENZWU5yWVJITjY5d0VDOXpVd3l1Rm45SS1penpRZ3c2VDMtY1d4Tm9GYm1JaFNiQ0I3dWI4bFNHNHQxVUZ0S0xhaFBHYnk3UVlwNjhGdzJRRW5LdE5jN3EwSXRtdEtLcHdaTnF4R0c2NXJkYXNwWUNMWXNqVS02QWFDRE5GUQ?oc=5",
-          "source": "Bloomberg",
-          "publisher_key": "bloomberg",
+          "source": "Bloomberg.com",
+          "publisher_key": "bloomberg com",
           "provider": "Google News · shipping",
           "published_at": "2026-12-15T06:10:00Z",
           "date_quality": "publisher-time",
@@ -51548,9 +51999,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "1f5ab35aed67d0e95547",
-      "revision": 5,
-      "updated_at": "2026-12-18T20:05:15.452462Z"
+      "digest": "74bbf3eaf131ad908682",
+      "revision": 6,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-675A50F9579C7E",
@@ -57684,6 +58135,62 @@
       "updated_at": "2026-12-16T03:56:51.454026Z"
     },
     {
+      "id": "GF-F98620FC303879",
+      "title": "Any Base Used to Launch an Attack on Iran Will Be Targeted - WANA News Agency",
+      "category": "security",
+      "topic": "regional",
+      "countries": [
+        "Iran"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "single-source",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 1,
+      "report_count": 1,
+      "first_published": "2026-12-14T19:48:16Z",
+      "last_published": "2026-12-14T19:48:16Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "9fb34d856c48f1509e00c1c0",
+          "title": "Any Base Used to Launch an Attack on Iran Will Be Targeted - WANA News Agency",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGk4TGtOblpPcEpONWxhMmxwNnVFWEZpRzRUWUZCZG1ZNVBiWUFFdHdBTEJFLUQ0Tm0yeGZNTnluNGhKRFNqUHJNdERaNHE4eTNOVVFCZ3ViSFdBa3ItRGtrR09kaVNQZ3JSUkxNdkk0NFlOZkpLT2UwZWFWYWhVUU1fV3M?oc=5",
+          "source": "WANA News Agency",
+          "publisher_key": "wana news agency",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T19:48:16Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iran"
+        }
+      ],
+      "coverage_stage": "quiet-coverage",
+      "coverage_first_published_at": "2026-12-14T19:48:16Z",
+      "coverage_last_published_at": "2026-12-14T19:48:16Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "26d5cf9faeaeed7b5d6d",
+      "revision": 1,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
       "id": "GF-21689A2A70FB9A",
       "title": "الدفاعات الكويتية تتصدى لمسيّرات إيرانية.. والإمارات تدين الهجوم العدواني - صحيفة الخليج",
       "category": "security",
@@ -62405,8 +62912,8 @@
       "updated_at": "2026-12-16T03:56:51.454026Z"
     },
     {
-      "id": "GF-F83E8FC8385A71",
-      "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Daily Bulletin",
+      "id": "GF-8110F211ED31C8",
+      "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Oneida Dispatch",
       "category": "security",
       "topic": "drone",
       "countries": [
@@ -62428,11 +62935,25 @@
       ],
       "publisher_count": 24,
       "report_count": 24,
-      "first_published": "2026-12-14T03:11:32Z",
-      "last_published": "2026-12-14T14:59:48Z",
+      "first_published": "2026-12-14T04:29:33Z",
+      "last_published": "2026-12-14T14:59:55Z",
       "event_occurred_at": null,
       "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
       "sources": [
+        {
+          "id": "7a6ada134e4a4c6cc6397597",
+          "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Oneida Dispatch",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdmdZbTlrSW92Zk1aMEJuWi1JNHo5cEpsRTdya1lkcTZFVlo1X3FlSDhFejVCRTRPRkFCNnpqSUJITXppcmVkRzFGRE9SSk9PbXYzVUExTU5pdy1wd3d3Y2xYdUtJeDJfRE4yMmN1TGt6aVFWdkVGNjJuMU9iZDNhUzBWVEFfTFFPdlhtZnVfOGd6LXc?oc=5",
+          "source": "Oneida Dispatch",
+          "publisher_key": "oneida dispatch",
+          "provider": "Google News · regional",
+          "published_at": "2026-12-14T14:59:55Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-15T08:35:28.301979Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        },
         {
           "id": "50d6089a3ecd9ad2b587e92d",
           "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news - Daily Bulletin",
@@ -62754,34 +63275,20 @@
           "collected_at": null,
           "language": "en",
           "country": ""
-        },
-        {
-          "id": "f332d1a87b41d22b931d78c0",
-          "title": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news - KELOLAND.com",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTzJaUU5XY1pCVnFXQ1pKS0VoVF8tTzA3SUdLT19udnkyamZJTGhienB1Rk1JcmlSTHdoQTJfRkNrWDg4bUZ0WlJwQy1Oc2lLWkN4NjE5RVkzX3JfTFRjMjBBaVZsaklWQmRicV9CMWdBSHk0Y1JmeEhvS3VlSnJXZkJUSS1RbElvU2xZMGpVcVd0TS0yRThSTktnWjdFWl8yQzd0UnZCejRXenhBOEtQTTN1ZFJ6VnlUOFFoenFNVEFwOFlCRHc0R3ZtRmVZbHYyNVl2SnNHX1M0RnFPZElSVC1HbGxXRWPSAecBQVVfeXFMT08yWlFOV2NaQlZxV0NaSktFaFRfLU8wN0lHS09fbnZ5MmpmSUxoYnpwdUZNSXJpUkx3aEEyX0ZDa1g4OG1GdFpScEMtTnNpS1pDeDYxOUVZM19yX0xUYzIwQWlWbGpJVkJkYnFfQjFnQUh5NGNSZnhIb0t1ZUpyV2ZCVEktUWxJb1NsWTBqVXFXdE0tMkU4Uk5LZ1o3RVpfMkM3dFJ2Qno0V3p4QThLUE0zdWRSelZ5VDhRaHpxTVRBcDhZQkR3NEd2bUZlWWx2MjVZdkpzR19TNEZxT2RJUlQtR2xsV0Vj?oc=5",
-          "source": "KELOLAND.com",
-          "publisher_key": "keloland com",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T03:11:32Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-14T11:04:23.194627Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
         }
       ],
       "coverage_stage": "quiet-coverage",
-      "coverage_first_published_at": "2026-12-14T03:11:32Z",
-      "coverage_last_published_at": "2026-12-14T14:59:48Z",
+      "coverage_first_published_at": "2026-12-14T04:29:33Z",
+      "coverage_last_published_at": "2026-12-14T14:59:55Z",
       "current_reporting": false,
       "recent_publisher_count": 0,
       "recent_article_count": 0,
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "27650c50517b850d38dd",
+      "digest": "2c3a4f3aa4719806c2f5",
       "revision": 1,
-      "updated_at": "2026-12-18T23:39:44.164330Z"
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-B8E53F925A7AF4",
@@ -73672,7 +74179,7 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
           "source": "Reuters",
           "publisher_key": "reuters",
-          "provider": "Reuters · indexed Gulf reporting",
+          "provider": "Google News · security",
           "published_at": "2026-12-14T03:42:00Z",
           "date_quality": "publisher-time",
           "first_seen_at": "2026-12-15T08:35:28.301979Z",
@@ -73690,9 +74197,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "dca1c9ecac2224993d16",
-      "revision": 3,
-      "updated_at": "2026-12-18T15:38:13.094823Z"
+      "digest": "5468cab4d95fe8e7c89c",
+      "revision": 4,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-D56B8706A5A430",
@@ -78197,7 +78704,7 @@
     },
     {
       "id": "GF-48C6D1BB45651B",
-      "title": "اجتماع خليجي أوروبي.. وتحذيرات من تداعيات هجمات إيران والحوثيين على أمن المنطقة - الشرق",
+      "title": "اجتماع خليجي أوروبي.. تحذير من أثر هجمات إيران والحوثيين على المنطقة - الشرق",
       "category": "security",
       "topic": "regional",
       "countries": [
@@ -78225,7 +78732,7 @@
       "sources": [
         {
           "id": "6080e96fff796c923250b7d1",
-          "title": "اجتماع خليجي أوروبي.. وتحذيرات من تداعيات هجمات إيران والحوثيين على أمن المنطقة - الشرق",
+          "title": "اجتماع خليجي أوروبي.. تحذير من أثر هجمات إيران والحوثيين على المنطقة - الشرق",
           "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNQ3ZEbUs4ZEFHMHNMS0kxaENyVHVZSWlKbzBMMmN5S2NUS19ZTGVUWmtKeUhYb1RXZXBwM0V6MU52ODNVZkVlZmRmZnV5SFlrWk9BR2pDU2NONkI5eERVM1lyT0plOEhuX2JLbUJhVWRWTk5QX2pmR0sxRlR4bnhjaVpJQkRFeG12NFphVmFva0hfYUNLX2FxR0piTzQ2a1R6MXh5MnVJNjlPWWZSWEMwSTRBaTN0ZGw5MHhCbHZKdmFYck1JbkN0amlZTTZOQ2NPOVY3dHNpOGE1OG9IcHpKQzZDOUVQSXVYdkJ4eEphN0ZUYmdNaXYtOWFjTjJETjVDTHQ2RmFlUkxHVWo1eGk4SGxMaEJMcFBrRnFxOHE5TzhTbVhOemJDVjYzMlVraGdtM3I5UmtsWmZWZ1ZWUWY5YjNKZUpqZnlmODZ4a19mcXc5SFlHaHYzVDRUa1p1RkVoMHptR2w1U0NyOG1OWlRIWFJnY1dVV1BGVlVnR2FHSmJfU25JOFBnTXRvX2xTdVZwQVg3bTlhMDJjdlo3bmNOQXA5YklYU21NbEhxengyZ1JVOUtNbm4taWdGaG5xT3ptMzRoa3EwWGw4XzJOeVZWS0MtNU52TXVxbVdDQ2VjVERyWGpRd3d3WEY0OWRUNVk?oc=5",
           "source": "الشرق",
           "publisher_key": "الشرق",
@@ -78247,9 +78754,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "6fea2300192fa71c8b71",
-      "revision": 8,
-      "updated_at": "2026-12-19T08:40:40.911909Z"
+      "digest": "a85748b7eb7cb2804d9f",
+      "revision": 9,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-835C04FCD8C1AC",
@@ -80241,6 +80748,175 @@
       "updated_at": "2026-12-15T08:35:35.177940Z"
     },
     {
+      "id": "GF-54DA6D51A1A4A7",
+      "title": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news - KELOLAND.com",
+      "category": "security",
+      "topic": "drone",
+      "countries": [
+        "Iran",
+        "Kuwait"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "multi-publisher-unverified",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "en"
+      ],
+      "publisher_count": 7,
+      "report_count": 9,
+      "first_published": "2026-12-13T23:46:56Z",
+      "last_published": "2026-12-14T03:11:32Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "f332d1a87b41d22b931d78c0",
+          "title": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news - KELOLAND.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTzJaUU5XY1pCVnFXQ1pKS0VoVF8tTzA3SUdLT19udnkyamZJTGhienB1Rk1JcmlSTHdoQTJfRkNrWDg4bUZ0WlJwQy1Oc2lLWkN4NjE5RVkzX3JfTFRjMjBBaVZsaklWQmRicV9CMWdBSHk0Y1JmeEhvS3VlSnJXZkJUSS1RbElvU2xZMGpVcVd0TS0yRThSTktnWjdFWl8yQzd0UnZCejRXenhBOEtQTTN1ZFJ6VnlUOFFoenFNVEFwOFlCRHc0R3ZtRmVZbHYyNVl2SnNHX1M0RnFPZElSVC1HbGxXRWPSAecBQVVfeXFMT08yWlFOV2NaQlZxV0NaSktFaFRfLU8wN0lHS09fbnZ5MmpmSUxoYnpwdUZNSXJpUkx3aEEyX0ZDa1g4OG1GdFpScEMtTnNpS1pDeDYxOUVZM19yX0xUYzIwQWlWbGpJVkJkYnFfQjFnQUh5NGNSZnhIb0t1ZUpyV2ZCVEktUWxJb1NsWTBqVXFXdE0tMkU4Uk5LZ1o3RVpfMkM3dFJ2Qno0V3p4QThLUE0zdWRSelZ5VDhRaHpxTVRBcDhZQkR3NEd2bUZlWWx2MjVZdkpzR19TNEZxT2RJUlQtR2xsV0Vj?oc=5",
+          "source": "KELOLAND.com",
+          "publisher_key": "keloland com",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T03:11:32Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-14T11:04:23.194627Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        },
+        {
+          "id": "c70b64b0fa48b03848096ef6",
+          "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - WOWK 13 News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMNIB1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMA?oc=5",
+          "source": "WOWK 13 News",
+          "publisher_key": "wowk 13 news",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T02:40:07Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-15T08:35:28.301979Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        },
+        {
+          "id": "daec0af96b65ecddfc2e649b",
+          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - FOX 2",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3lvTXRBTkllVHhieVY4emhfUzlqUHh5SWdhWWtIUThGbFhjLXhzM2dSV0xfSUtNY3pFZzhsc2FYdHBpV3FVajBRaDJrRkp0blVFT1BQSnBkbG8xRkx2U2JPdThZQjBwZmdjbmpGOXpOOEU0U1ZhZUZQcnptQzkwX1ZwektoTjVFMnhySnJ2d2JpM1E5aV9NbFlSdEpqVzlrZ1RTcEQ1aV84SlBiWDVtaU5wRHN1ZVd1SnJVaURSZTBJbF9DT3ZLXy1TakPSAcwBQVVfeXFMTlN5b010QU5JZVR4YnlWOHpoX1M5alB4eUlnYVlrSFE4RmxYYy14czNnUldMX0lLTWN6RWc4bHNhWHRwaVdxVWowUWgya0ZKdG5VRU9QUEpwZGxvMUZMdlNiT3U4WUIwcGZnY25qRjl6TjhFNFNWYWVGUHJ6bUM5MF9WcHpLaE41RTJ4ckpydndiaTNROWlfTWxZUnRKalc5a2dUU3BENWlfOEpQYlg1bWlOcERzdWVXdUpyVWlEUmUwSWxfQ092S18tU2pD?oc=5",
+          "source": "FOX 2",
+          "publisher_key": "fox 2",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T01:46:56Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-14T11:04:23.194627Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iran"
+        },
+        {
+          "id": "1286c838dfde89fdccea5dbc",
+          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - ValleyCentral.com",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa1J0U242MkoyWHRkMHJnSUF3aV9SRDlCOHVqY24yMm13TTJ4N09rZS1UT2I4NUR1MTBEQTBLX0VxdHpKamlOdUVxdkpnR3pVbTlQU2xRY3gzWTJ3cnY0YmhaaHhPazZBUnhyaUpaQ3J3OERESUw3bmZLdUVmeFd1Zm5QcWRNWDhjYXpQSEVrY2QzOE1RS0pST2hXR3BHWDZnTmlubU9pSERJSy13UUtxcVpsUWs5NlRGbDhCQXZ1OU9XZl9rMUszaE05MDhNd1Q0b2NKNDZFeFJObDBBTWZjWGF4OXFxQ1d2U0NmWGNqZU5kZ9IB8gFBVV95cUxNa1J0U242MkoyWHRkMHJnSUF3aV9SRDlCOHVqY24yMm13TTJ4N09rZS1UT2I4NUR1MTBEQTBLX0VxdHpKamlOdUVxdkpnR3pVbTlQU2xRY3gzWTJ3cnY0YmhaaHhPazZBUnhyaUpaQ3J3OERESUw3bmZLdUVmeFd1Zm5QcWRNWDhjYXpQSEVrY2QzOE1RS0pST2hXR3BHWDZnTmlubU9pSERJSy13UUtxcVpsUWs5NlRGbDhCQXZ1OU9XZl9rMUszaE05MDhNd1Q0b2NKNDZFeFJObDBBTWZjWGF4OXFxQ1d2U0NmWGNqZU5kZw?oc=5",
+          "source": "ValleyCentral.com",
+          "publisher_key": "valleycentral com",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T01:46:56Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-17T02:51:58.987077Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iran"
+        },
+        {
+          "id": "857f0e75f061ddd5225eecce",
+          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - FOX4KC.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMjI2MEZMUHJqdkxXMmVGbENfX3M0ZkozNUo0cFQ1VDNySHduZmU2UlBkMGpQcmpxQ0MwNVFnV0VyRlpHU1FGTG5zUlJGOEF1OWFNdDhJV084bDZmVHA1ZlN4SFdsU1FNU09SS3JIZDUzVlJQajBIajV1Qk10eHJuMzljcVNNb3NZcm1GeEhDWU5xdWJDU2stWjJMNWRiT0xXREhyLWFRRlVsQUhVbFJuYXhKaTQ1SjlETmNkcVFnS3VyUjRURDZNODNtWlJKbXljQXljbUhaWdIB1wFBVV95cUxOMjI2MEZMUHJqdkxXMmVGbENfX3M0ZkozNUo0cFQ1VDNySHduZmU2UlBkMGpQcmpxQ0MwNVFnV0VyRlpHU1FGTG5zUlJGOEF1OWFNdDhJV084bDZmVHA1ZlN4SFdsU1FNU09SS3JIZDUzVlJQajBIajV1Qk10eHJuMzljcVNNb3NZcm1GeEhDWU5xdWJDU2stWjJMNWRiT0xXREhyLWFRRlVsQUhVbFJuYXhKaTQ1SjlETmNkcVFnS3VyUjRURDZNODNtWlJKbXljQXljbUhaWQ?oc=5",
+          "source": "FOX4KC.com",
+          "publisher_key": "fox4kc com",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T01:46:56Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-17T23:40:57.372549Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iran"
+        },
+        {
+          "id": "2902b62b2aa2d5420c727aac",
+          "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - FOX 2",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMnVYQWd6VUp2eFpfM1QyZnllVHNsMWhfaWNnMjlqWFNYWVk0YUZvV2dGQWVNWkVtelFsc0JWdFNBQ3U4WlV3TGt2eEZNd0swZVJVV2QteXNxNnZzblhCeUMwTWdUV0tZakZ0eE5yaDJ4aW9QU2NsT3NQcHdUQS1zbEVNNFZGZ0VTMDFqODBNQ1MxZ0F3WkRWektBdzBfaXRNM1I1UzNCbUxGR2xJM3NvTVlIR19KN3p2ZGN3bDZyM09yTFg2RE9ZVmVJNUc3aVRBckpQT2RBRzlQMjlyRDZOdlIyU0NBQldpQmJrWk82SnZxWEEzS3fSAfYBQVVfeXFMTTJ1WEFnelVKdnhaXzNUMmZ5ZVRzbDFoX2ljZzI5alhTWFlZNGFGb1dnRkFlTVpFbXpRbHNCVnRTQUN1OFpVd0xrdnhGTXdLMGVSVVdkLXlzcTZ2c25YQnlDME1nVFdLWWpGdHhOcmgyeGlvUFNjbE9zUHB3VEEtc2xFTTRWRmdFUzAxajgwTUNTMWdBd1pEVnpLQXcwX2l0TTNSNVMzQm1MRkdsSTNzb01ZSEdfSjd6dmRjd2w2cjNPckxYNkRPWVZlSTVHN2lUQXJKUE9kQUc5UDI5ckQ2TnZSMlNDQUJXaUJia1pPNkp2cVhBM0t3?oc=5",
+          "source": "FOX 2",
+          "publisher_key": "fox 2",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T01:40:07Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-14T11:04:23.194627Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        },
+        {
+          "id": "df2badd3a926d5b97e2fa606",
+          "title": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news - FOX 5 San Diego & KUSI News",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUW4ybnctR0I2NzBRU2dEZTZ3a1FzdGRvS3ZlXzFYMWpJcS1vdUFJWWxTbk1OX0xSdUdVRkxDUjNrOHFpWC1kYTZtUnVxaXY1NzZNajhrZGNjc3FucU1XSVoxNjJTM0lBYWV6a1JPODNyeXlPNXZVSFhaWHlON18zWFpRYXhlYlg4Q2plODJhaXJtdS1XVWlOVzktOXRlMFpxRjlocEtzX2F1dEEwdDFsRFJ5aUdvR1lFaVVOWXdjSHpOaF9ITzN3MWZESndaanJxYTNOcEVmencxazhNSVpWWUY0WElseW5ST1JvSTN6QURXZ9IB8gFBVV95cUxPUW4ybnctR0I2NzBRU2dEZTZ3a1FzdGRvS3ZlXzFYMWpJcS1vdUFJWWxTbk1OX0xSdUdVRkxDUjNrOHFpWC1kYTZtUnVxaXY1NzZNajhrZGNjc3FucU1XSVoxNjJTM0lBYWV6a1JPODNyeXlPNXZVSFhaWHlON18zWFpRYXhlYlg4Q2plODJhaXJtdS1XVWlOVzktOXRlMFpxRjlocEtzX2F1dEEwdDFsRFJ5aUdvR1lFaVVOWXdjSHpOaF9ITzN3MWZESndaanJxYTNOcEVmencxazhNSVpWWUY0WElseW5ST1JvSTN6QURXZw?oc=5",
+          "source": "FOX 5 San Diego & KUSI News",
+          "publisher_key": "fox 5 san diego kusi news",
+          "provider": "Google News · security",
+          "published_at": "2026-12-14T01:11:32Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-15T08:35:28.301979Z",
+          "collected_at": null,
+          "language": "en",
+          "country": ""
+        },
+        {
+          "id": "3e40223eb6ac3b69a8aee32e",
+          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - FOX 5 San Diego & KUSI News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFN4bkFCT19ZU3RpRENkVXRJTkJkVzhuOXhncTF4UXloZE5CNVBXWks2S3Q2cHFtYTlOV2VSQkFCQ0gyMUUzXy1nbm1BSEJiLXRFeE5TWklycXpCV3d4TVBQbWhGY3hQeGJpcTY3QVdnZExoRlBzdkxZbEJQMEs4cFZwQ0dNQ0tBZXJBRE5QeFFTZzdRVDk1VjBuTE9nZS14Sy11eXRUX194UzFvNlRZbjB3WndxVjZxV2V2OGZPTkFtZmt1eTBNSU5iNmw3NEV5ZTY40gHTAUFVX3lxTE40U3huQUJPX1lTdGlEQ2RVdElOQmRXOG45eGdxMXhReWhkTkI1UFdaSzZLdDZwcW1hOU5XZVJCQUJDSDIxRTNfLWdubUFIQmItdEV4TlNaSXJxekJXd3hNUFBtaEZjeFB4YmlxNjdBV2dkTGhGUHN2TFlsQlAwSzhwVnBDR01DS0FlckFETlB4UVNnN1FUOTVWMG5MT2dlLXhLLXV5dFRfX3hTMW82VFluMHdad3FWNnFXZXY4Zk9OQW1ma3V5ME1JTmI2bDc0RXllNjg?oc=5",
+          "source": "FOX 5 San Diego & KUSI News",
+          "publisher_key": "fox 5 san diego kusi news",
+          "provider": "Google News · security",
+          "published_at": "2026-12-13T23:46:56Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-15T08:35:28.301979Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iran"
+        },
+        {
+          "id": "69e71f63c9719f40b55d88f9",
+          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - KRON4",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZkRQVVJUa2tSY2JwMVR4eGctSklwUmdQRmdzWW5uX0hWSmpyalV2Y0xyYkR4dC1STjlkTS1BR21QcEl1OFg2Um4xa21ETmQwVXJiTEZqNWJUMGFMa25PY09VY0xZc1ZNczczTmRpaUlyZTJ4ZXVaREc3SmxIU28xdHZST05xX1NmVXdzV1JVT0pqZ2d5NldmNGxCQnVkQTZnZm5PMVFOUlpvM2ZUWjhZR19pNDM4UVF2TEFUVnVqMnRFcFR0V3JOOTA0Wm1hcWQwNmdFcHNXZGPSAdgBQVVfeXFMT2ZEUFVSVGtrUmNicDFUeHhnLUpJcFJnUEZnc1lubl9IVkpqcmpVdmNMcmJEeHQtUk45ZE0tQUdtUHBJdThYNlJuMWttRE5kMFVyYkxGajViVDBhTGtuT2NPVWNMWXNWTXM3M05kaWlJcmUyeGV1WkRHN0psSFNvMXR2Uk9OcV9TZlV3c1dSVU9KamdneTZXZjRsQkJ1ZEE2Z2ZuTzFRTlJabzNmVFo4WUdfaTQzOFFRdkxBVFZ1ajJ0RXBUdFdyTjkwNFptYXFkMDZnRXBzV2Rj?oc=5",
+          "source": "KRON4",
+          "publisher_key": "kron4",
+          "provider": "Google News · security",
+          "published_at": "2026-12-13T23:46:56Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-17T20:14:25.648537Z",
+          "collected_at": null,
+          "language": "en",
+          "country": "Iran"
+        }
+      ],
+      "coverage_stage": "quiet-coverage",
+      "coverage_first_published_at": "2026-12-13T23:46:56Z",
+      "coverage_last_published_at": "2026-12-14T03:11:32Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "7f9d2983f58e3d34a574",
+      "revision": 9,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
       "id": "GF-F69E82E59503E8",
       "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes - Fox News",
       "category": "security",
@@ -80592,161 +81268,6 @@
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
       "digest": "cd43d37a7103a8d51194",
       "revision": 1,
-      "updated_at": "2026-12-18T23:39:44.164330Z"
-    },
-    {
-      "id": "GF-54DA6D51A1A4A7",
-      "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - WOWK 13 News",
-      "category": "security",
-      "topic": "drone",
-      "countries": [
-        "Iran",
-        "Kuwait"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "multi-publisher-unverified",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 6,
-      "report_count": 8,
-      "first_published": "2026-12-13T23:46:56Z",
-      "last_published": "2026-12-14T02:40:07Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "c70b64b0fa48b03848096ef6",
-          "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - WOWK 13 News",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMNIB1wFBVV95cUxPXzFyNWxuTVNPejl5VWs1QWQ3S0Jyb3A0NzR1bmJrUloxUW5BZzJRTGQtbjlXcUlvRHdOQUZ6MUd2OExoYndYUXBXSDVBbHB1d1Q0bGJSdEE1SllBYlJTa0xSQUxnbW5wdDVrSnlYVFFrSFhLVmtXaG0yRUVhN2F4ZUpxUmdpSHZPY2k5dWh2ZE5YVlFKLXloQXoyQ242RGVBYjhDdzJEZUJQbFFTa3RJeV9icU5nRkEySHBwd1IySFJwcW5RdDFJa3lQTFdYZDZ2bUVici1oMA?oc=5",
-          "source": "WOWK 13 News",
-          "publisher_key": "wowk 13 news",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T02:40:07Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-15T08:35:28.301979Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        },
-        {
-          "id": "daec0af96b65ecddfc2e649b",
-          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - FOX 2",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3lvTXRBTkllVHhieVY4emhfUzlqUHh5SWdhWWtIUThGbFhjLXhzM2dSV0xfSUtNY3pFZzhsc2FYdHBpV3FVajBRaDJrRkp0blVFT1BQSnBkbG8xRkx2U2JPdThZQjBwZmdjbmpGOXpOOEU0U1ZhZUZQcnptQzkwX1ZwektoTjVFMnhySnJ2d2JpM1E5aV9NbFlSdEpqVzlrZ1RTcEQ1aV84SlBiWDVtaU5wRHN1ZVd1SnJVaURSZTBJbF9DT3ZLXy1TakPSAcwBQVVfeXFMTlN5b010QU5JZVR4YnlWOHpoX1M5alB4eUlnYVlrSFE4RmxYYy14czNnUldMX0lLTWN6RWc4bHNhWHRwaVdxVWowUWgya0ZKdG5VRU9QUEpwZGxvMUZMdlNiT3U4WUIwcGZnY25qRjl6TjhFNFNWYWVGUHJ6bUM5MF9WcHpLaE41RTJ4ckpydndiaTNROWlfTWxZUnRKalc5a2dUU3BENWlfOEpQYlg1bWlOcERzdWVXdUpyVWlEUmUwSWxfQ092S18tU2pD?oc=5",
-          "source": "FOX 2",
-          "publisher_key": "fox 2",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T01:46:56Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-14T11:04:23.194627Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        },
-        {
-          "id": "1286c838dfde89fdccea5dbc",
-          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - ValleyCentral.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa1J0U242MkoyWHRkMHJnSUF3aV9SRDlCOHVqY24yMm13TTJ4N09rZS1UT2I4NUR1MTBEQTBLX0VxdHpKamlOdUVxdkpnR3pVbTlQU2xRY3gzWTJ3cnY0YmhaaHhPazZBUnhyaUpaQ3J3OERESUw3bmZLdUVmeFd1Zm5QcWRNWDhjYXpQSEVrY2QzOE1RS0pST2hXR3BHWDZnTmlubU9pSERJSy13UUtxcVpsUWs5NlRGbDhCQXZ1OU9XZl9rMUszaE05MDhNd1Q0b2NKNDZFeFJObDBBTWZjWGF4OXFxQ1d2U0NmWGNqZU5kZ9IB8gFBVV95cUxNa1J0U242MkoyWHRkMHJnSUF3aV9SRDlCOHVqY24yMm13TTJ4N09rZS1UT2I4NUR1MTBEQTBLX0VxdHpKamlOdUVxdkpnR3pVbTlQU2xRY3gzWTJ3cnY0YmhaaHhPazZBUnhyaUpaQ3J3OERESUw3bmZLdUVmeFd1Zm5QcWRNWDhjYXpQSEVrY2QzOE1RS0pST2hXR3BHWDZnTmlubU9pSERJSy13UUtxcVpsUWs5NlRGbDhCQXZ1OU9XZl9rMUszaE05MDhNd1Q0b2NKNDZFeFJObDBBTWZjWGF4OXFxQ1d2U0NmWGNqZU5kZw?oc=5",
-          "source": "ValleyCentral.com",
-          "publisher_key": "valleycentral com",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T01:46:56Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-17T02:51:58.987077Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        },
-        {
-          "id": "857f0e75f061ddd5225eecce",
-          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - FOX4KC.com",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMjI2MEZMUHJqdkxXMmVGbENfX3M0ZkozNUo0cFQ1VDNySHduZmU2UlBkMGpQcmpxQ0MwNVFnV0VyRlpHU1FGTG5zUlJGOEF1OWFNdDhJV084bDZmVHA1ZlN4SFdsU1FNU09SS3JIZDUzVlJQajBIajV1Qk10eHJuMzljcVNNb3NZcm1GeEhDWU5xdWJDU2stWjJMNWRiT0xXREhyLWFRRlVsQUhVbFJuYXhKaTQ1SjlETmNkcVFnS3VyUjRURDZNODNtWlJKbXljQXljbUhaWdIB1wFBVV95cUxOMjI2MEZMUHJqdkxXMmVGbENfX3M0ZkozNUo0cFQ1VDNySHduZmU2UlBkMGpQcmpxQ0MwNVFnV0VyRlpHU1FGTG5zUlJGOEF1OWFNdDhJV084bDZmVHA1ZlN4SFdsU1FNU09SS3JIZDUzVlJQajBIajV1Qk10eHJuMzljcVNNb3NZcm1GeEhDWU5xdWJDU2stWjJMNWRiT0xXREhyLWFRRlVsQUhVbFJuYXhKaTQ1SjlETmNkcVFnS3VyUjRURDZNODNtWlJKbXljQXljbUhaWQ?oc=5",
-          "source": "FOX4KC.com",
-          "publisher_key": "fox4kc com",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T01:46:56Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-17T23:40:57.372549Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        },
-        {
-          "id": "2902b62b2aa2d5420c727aac",
-          "title": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news - FOX 2",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMnVYQWd6VUp2eFpfM1QyZnllVHNsMWhfaWNnMjlqWFNYWVk0YUZvV2dGQWVNWkVtelFsc0JWdFNBQ3U4WlV3TGt2eEZNd0swZVJVV2QteXNxNnZzblhCeUMwTWdUV0tZakZ0eE5yaDJ4aW9QU2NsT3NQcHdUQS1zbEVNNFZGZ0VTMDFqODBNQ1MxZ0F3WkRWektBdzBfaXRNM1I1UzNCbUxGR2xJM3NvTVlIR19KN3p2ZGN3bDZyM09yTFg2RE9ZVmVJNUc3aVRBckpQT2RBRzlQMjlyRDZOdlIyU0NBQldpQmJrWk82SnZxWEEzS3fSAfYBQVVfeXFMTTJ1WEFnelVKdnhaXzNUMmZ5ZVRzbDFoX2ljZzI5alhTWFlZNGFGb1dnRkFlTVpFbXpRbHNCVnRTQUN1OFpVd0xrdnhGTXdLMGVSVVdkLXlzcTZ2c25YQnlDME1nVFdLWWpGdHhOcmgyeGlvUFNjbE9zUHB3VEEtc2xFTTRWRmdFUzAxajgwTUNTMWdBd1pEVnpLQXcwX2l0TTNSNVMzQm1MRkdsSTNzb01ZSEdfSjd6dmRjd2w2cjNPckxYNkRPWVZlSTVHN2lUQXJKUE9kQUc5UDI5ckQ2TnZSMlNDQUJXaUJia1pPNkp2cVhBM0t3?oc=5",
-          "source": "FOX 2",
-          "publisher_key": "fox 2",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T01:40:07Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-14T11:04:23.194627Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        },
-        {
-          "id": "df2badd3a926d5b97e2fa606",
-          "title": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news - FOX 5 San Diego & KUSI News",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUW4ybnctR0I2NzBRU2dEZTZ3a1FzdGRvS3ZlXzFYMWpJcS1vdUFJWWxTbk1OX0xSdUdVRkxDUjNrOHFpWC1kYTZtUnVxaXY1NzZNajhrZGNjc3FucU1XSVoxNjJTM0lBYWV6a1JPODNyeXlPNXZVSFhaWHlON18zWFpRYXhlYlg4Q2plODJhaXJtdS1XVWlOVzktOXRlMFpxRjlocEtzX2F1dEEwdDFsRFJ5aUdvR1lFaVVOWXdjSHpOaF9ITzN3MWZESndaanJxYTNOcEVmencxazhNSVpWWUY0WElseW5ST1JvSTN6QURXZ9IB8gFBVV95cUxPUW4ybnctR0I2NzBRU2dEZTZ3a1FzdGRvS3ZlXzFYMWpJcS1vdUFJWWxTbk1OX0xSdUdVRkxDUjNrOHFpWC1kYTZtUnVxaXY1NzZNajhrZGNjc3FucU1XSVoxNjJTM0lBYWV6a1JPODNyeXlPNXZVSFhaWHlON18zWFpRYXhlYlg4Q2plODJhaXJtdS1XVWlOVzktOXRlMFpxRjlocEtzX2F1dEEwdDFsRFJ5aUdvR1lFaVVOWXdjSHpOaF9ITzN3MWZESndaanJxYTNOcEVmencxazhNSVpWWUY0WElseW5ST1JvSTN6QURXZw?oc=5",
-          "source": "FOX 5 San Diego & KUSI News",
-          "publisher_key": "fox 5 san diego kusi news",
-          "provider": "Google News · security",
-          "published_at": "2026-12-14T01:11:32Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-15T08:35:28.301979Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        },
-        {
-          "id": "3e40223eb6ac3b69a8aee32e",
-          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - FOX 5 San Diego & KUSI News",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFN4bkFCT19ZU3RpRENkVXRJTkJkVzhuOXhncTF4UXloZE5CNVBXWks2S3Q2cHFtYTlOV2VSQkFCQ0gyMUUzXy1nbm1BSEJiLXRFeE5TWklycXpCV3d4TVBQbWhGY3hQeGJpcTY3QVdnZExoRlBzdkxZbEJQMEs4cFZwQ0dNQ0tBZXJBRE5QeFFTZzdRVDk1VjBuTE9nZS14Sy11eXRUX194UzFvNlRZbjB3WndxVjZxV2V2OGZPTkFtZmt1eTBNSU5iNmw3NEV5ZTY40gHTAUFVX3lxTE40U3huQUJPX1lTdGlEQ2RVdElOQmRXOG45eGdxMXhReWhkTkI1UFdaSzZLdDZwcW1hOU5XZVJCQUJDSDIxRTNfLWdubUFIQmItdEV4TlNaSXJxekJXd3hNUFBtaEZjeFB4YmlxNjdBV2dkTGhGUHN2TFlsQlAwSzhwVnBDR01DS0FlckFETlB4UVNnN1FUOTVWMG5MT2dlLXhLLXV5dFRfX3hTMW82VFluMHdad3FWNnFXZXY4Zk9OQW1ma3V5ME1JTmI2bDc0RXllNjg?oc=5",
-          "source": "FOX 5 San Diego & KUSI News",
-          "publisher_key": "fox 5 san diego kusi news",
-          "provider": "Google News · security",
-          "published_at": "2026-12-13T23:46:56Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-15T08:35:28.301979Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        },
-        {
-          "id": "69e71f63c9719f40b55d88f9",
-          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - KRON4",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZkRQVVJUa2tSY2JwMVR4eGctSklwUmdQRmdzWW5uX0hWSmpyalV2Y0xyYkR4dC1STjlkTS1BR21QcEl1OFg2Um4xa21ETmQwVXJiTEZqNWJUMGFMa25PY09VY0xZc1ZNczczTmRpaUlyZTJ4ZXVaREc3SmxIU28xdHZST05xX1NmVXdzV1JVT0pqZ2d5NldmNGxCQnVkQTZnZm5PMVFOUlpvM2ZUWjhZR19pNDM4UVF2TEFUVnVqMnRFcFR0V3JOOTA0Wm1hcWQwNmdFcHNXZGPSAdgBQVVfeXFMT2ZEUFVSVGtrUmNicDFUeHhnLUpJcFJnUEZnc1lubl9IVkpqcmpVdmNMcmJEeHQtUk45ZE0tQUdtUHBJdThYNlJuMWttRE5kMFVyYkxGajViVDBhTGtuT2NPVWNMWXNWTXM3M05kaWlJcmUyeGV1WkRHN0psSFNvMXR2Uk9OcV9TZlV3c1dSVU9KamdneTZXZjRsQkJ1ZEE2Z2ZuTzFRTlJabzNmVFo4WUdfaTQzOFFRdkxBVFZ1ajJ0RXBUdFdyTjkwNFptYXFkMDZnRXBzV2Rj?oc=5",
-          "source": "KRON4",
-          "publisher_key": "kron4",
-          "provider": "Google News · security",
-          "published_at": "2026-12-13T23:46:56Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-17T20:14:25.648537Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        }
-      ],
-      "coverage_stage": "quiet-coverage",
-      "coverage_first_published_at": "2026-12-13T23:46:56Z",
-      "coverage_last_published_at": "2026-12-14T02:40:07Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "12f9e377969fd3756a4f",
-      "revision": 8,
       "updated_at": "2026-12-18T23:39:44.164330Z"
     },
     {
@@ -87776,6 +88297,118 @@
       "updated_at": "2026-12-18T08:54:02.288835Z"
     },
     {
+      "id": "GF-9F4CB9FE206E33",
+      "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - أضواء الوطن",
+      "category": "security",
+      "topic": "drone",
+      "countries": [
+        "Saudi"
+      ],
+      "location_quality": "country-mention",
+      "confidence": null,
+      "claim_status": "not-independently-verified",
+      "corroboration": "multi-publisher-unverified",
+      "cross_language_candidate": false,
+      "wording_review": {
+        "potentially_divergent_wording": false,
+        "review_required": false,
+        "note": "No obvious opposing wording cues detected; absence is not corroboration."
+      },
+      "languages": [
+        "ar"
+      ],
+      "publisher_count": 5,
+      "report_count": 5,
+      "first_published": "2026-12-13T06:28:50Z",
+      "last_published": "2026-12-13T11:10:38Z",
+      "event_occurred_at": null,
+      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
+      "sources": [
+        {
+          "id": "8147b2eeb48ac4b6598529b8",
+          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - أضواء الوطن",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPVk5KelM5OUFyeVU0d2JUOFVaRUZwaGF0Vy1iQzBsTlhkU0pjU2JEeHdkS0lISGxaWjdXNUZuTXYzM2JBTkZJ?oc=5",
+          "source": "أضواء الوطن",
+          "publisher_key": "أضواء الوطن",
+          "provider": "عربي · السعودية",
+          "published_at": "2026-12-13T11:10:38Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-20T00:34:40.187642Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Saudi"
+        },
+        {
+          "id": "acc3fedcab02cc478fa2dee0",
+          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - جريدة الرياض",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rUElKTnZpMlJ1QjQ0MmFXYmZwRExWdjc5MDFaNTF5dVRncFV0cGt5WnE5SzJGOVR1YmhMZ0M2TUFSNXRBNmVj?oc=5",
+          "source": "جريدة الرياض",
+          "publisher_key": "جريدة الرياض",
+          "provider": "عربي · السعودية",
+          "published_at": "2026-12-13T08:10:42Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-13T23:48:10.699708Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Saudi"
+        },
+        {
+          "id": "33542fd85668dcec751304f9",
+          "title": "الدفاع الجوي يعترض ويدمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - صحيفة البيان الالكترونية -",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNZ0V5dWljbnZyYnQtbXNxUUhIR2w3QXlJTWFiby0wQzEtZ3VSLU5IOFdtd0c2Ukd6TVdhT2lCVHZlZ3VEeUhueEpFUlRnTm1ZM0ZWLWRvcWxwaWlWb0RwS2ZJM1ducE1iQTkyM2I0NDYwdnRRVGJGUnJBTUhDY0c0MjhYV0FUYnFmYlJrWGc2d1JwM2FLSXh5RHpJeUNHWDA5TGI2R2RGbWN0NE9vNzEzaHJqYjJqMUtxUlBoclJncjd4SGdQT1ljMXowRjI1Rm41MUdYemdOVXk0NERTTkxlbXMtYk1raXVONnhqdmhmNFJkcUxxc3p4bFJ2Y29yTHo0ZTl6RUZQUEtsY2JKUFZnOC1OVmE2V2VBT0ROTWFkNUpjRXl4cmY5bFF3MFFXUjkxNWFKS1BnX2xabVZ6VlJGdHR5SlAxT1BDWlhPWUE2TUFFejhU?oc=5",
+          "source": "صحيفة البيان الالكترونية -",
+          "publisher_key": "صحيفة البيان الالكترونية",
+          "provider": "عربي · السعودية",
+          "published_at": "2026-12-13T07:33:52Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-13T23:48:10.699708Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Saudi"
+        },
+        {
+          "id": "08b1efd704811cfc79d1e510",
+          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - صحيفة درة الالكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IQ0FqR2h6WEtwWlUtV0hGOWdza21uSTJwZmhMbjk2ODk5TzRrd3RId1dJRUZvNjJKcjc4?oc=5",
+          "source": "صحيفة درة الالكترونية",
+          "publisher_key": "صحيفة درة الالكترونية",
+          "provider": "عربي · السعودية",
+          "published_at": "2026-12-13T07:05:06Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-14T11:04:23.194627Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Saudi"
+        },
+        {
+          "id": "1e0313d5f2c7c0bba2418d0e",
+          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vYVZJOFRqQXhocEZuSWlTaTRDQVhNYTB0OFpDeV9Ic2U1akpjWndBTTNPOEVFd2QtZnRB?oc=5",
+          "source": "Howl.Link",
+          "publisher_key": "howl link",
+          "provider": "عربي · السعودية",
+          "published_at": "2026-12-13T06:28:50Z",
+          "date_quality": "publisher-time",
+          "first_seen_at": "2026-12-13T08:08:46.919121Z",
+          "collected_at": null,
+          "language": "ar",
+          "country": "Saudi"
+        }
+      ],
+      "coverage_stage": "quiet-coverage",
+      "coverage_first_published_at": "2026-12-13T06:28:50Z",
+      "coverage_last_published_at": "2026-12-13T11:10:38Z",
+      "current_reporting": false,
+      "recent_publisher_count": 0,
+      "recent_article_count": 0,
+      "incident_status": "unknown",
+      "event_occurrence_verified": false,
+      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
+      "digest": "608b59a9e4bde7a2ebe4",
+      "revision": 2,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
+    },
+    {
       "id": "GF-A2163DE65D1B1A",
       "title": "Houthis say Saudi strike killed 6 children, and other Mideast news - ABC News - Breaking News, Latest News and Videos",
       "category": "security",
@@ -89678,104 +90311,6 @@
       "digest": "8f60ad6a90bb74f8664f",
       "revision": 2,
       "updated_at": "2026-12-14T11:04:44.857271Z"
-    },
-    {
-      "id": "GF-9F4CB9FE206E33",
-      "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - جريدة الرياض",
-      "category": "security",
-      "topic": "drone",
-      "countries": [
-        "Saudi"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "multi-publisher-unverified",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "ar"
-      ],
-      "publisher_count": 4,
-      "report_count": 4,
-      "first_published": "2026-12-13T06:28:50Z",
-      "last_published": "2026-12-13T08:10:42Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "acc3fedcab02cc478fa2dee0",
-          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - جريدة الرياض",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rUElKTnZpMlJ1QjQ0MmFXYmZwRExWdjc5MDFaNTF5dVRncFV0cGt5WnE5SzJGOVR1YmhMZ0M2TUFSNXRBNmVj?oc=5",
-          "source": "جريدة الرياض",
-          "publisher_key": "جريدة الرياض",
-          "provider": "عربي · السعودية",
-          "published_at": "2026-12-13T08:10:42Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-13T23:48:10.699708Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Saudi"
-        },
-        {
-          "id": "33542fd85668dcec751304f9",
-          "title": "الدفاع الجوي يعترض ويدمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - صحيفة البيان الالكترونية -",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNZ0V5dWljbnZyYnQtbXNxUUhIR2w3QXlJTWFiby0wQzEtZ3VSLU5IOFdtd0c2Ukd6TVdhT2lCVHZlZ3VEeUhueEpFUlRnTm1ZM0ZWLWRvcWxwaWlWb0RwS2ZJM1ducE1iQTkyM2I0NDYwdnRRVGJGUnJBTUhDY0c0MjhYV0FUYnFmYlJrWGc2d1JwM2FLSXh5RHpJeUNHWDA5TGI2R2RGbWN0NE9vNzEzaHJqYjJqMUtxUlBoclJncjd4SGdQT1ljMXowRjI1Rm41MUdYemdOVXk0NERTTkxlbXMtYk1raXVONnhqdmhmNFJkcUxxc3p4bFJ2Y29yTHo0ZTl6RUZQUEtsY2JKUFZnOC1OVmE2V2VBT0ROTWFkNUpjRXl4cmY5bFF3MFFXUjkxNWFKS1BnX2xabVZ6VlJGdHR5SlAxT1BDWlhPWUE2TUFFejhU?oc=5",
-          "source": "صحيفة البيان الالكترونية -",
-          "publisher_key": "صحيفة البيان الالكترونية",
-          "provider": "عربي · السعودية",
-          "published_at": "2026-12-13T07:33:52Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-13T23:48:10.699708Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Saudi"
-        },
-        {
-          "id": "08b1efd704811cfc79d1e510",
-          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - صحيفة درة الالكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IQ0FqR2h6WEtwWlUtV0hGOWdza21uSTJwZmhMbjk2ODk5TzRrd3RId1dJRUZvNjJKcjc4?oc=5",
-          "source": "صحيفة درة الالكترونية",
-          "publisher_key": "صحيفة درة الالكترونية",
-          "provider": "عربي · السعودية",
-          "published_at": "2026-12-13T07:05:06Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-14T11:04:23.194627Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Saudi"
-        },
-        {
-          "id": "1e0313d5f2c7c0bba2418d0e",
-          "title": "التحالف: ‏الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vYVZJOFRqQXhocEZuSWlTaTRDQVhNYTB0OFpDeV9Ic2U1akpjWndBTTNPOEVFd2QtZnRB?oc=5",
-          "source": "Howl.Link",
-          "publisher_key": "howl link",
-          "provider": "عربي · السعودية",
-          "published_at": "2026-12-13T06:28:50Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-13T08:08:46.919121Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Saudi"
-        }
-      ],
-      "coverage_stage": "quiet-coverage",
-      "coverage_first_published_at": "2026-12-13T06:28:50Z",
-      "coverage_last_published_at": "2026-12-13T08:10:42Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "5035aeb6e9f0767c67cd",
-      "revision": 1,
-      "updated_at": "2026-12-18T20:05:15.452462Z"
     },
     {
       "id": "GF-2CFF5BEED8C138",
@@ -92395,7 +92930,7 @@
           "country": "Iran"
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-13T00:22:42Z",
       "coverage_last_published_at": "2026-12-13T00:22:42Z",
       "current_reporting": false,
@@ -92404,9 +92939,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "b1c9400f9c4bfeb52552",
-      "revision": 2,
-      "updated_at": "2026-12-14T11:04:44.857271Z"
+      "digest": "8c4b1c3be52437952386",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-0C313587210E03",
@@ -92453,7 +92988,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-13T00:20:26Z",
       "coverage_last_published_at": "2026-12-13T00:20:26Z",
       "current_reporting": false,
@@ -92462,9 +92997,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "9fdea390aabb63c38c57",
-      "revision": 2,
-      "updated_at": "2026-12-14T11:04:44.857271Z"
+      "digest": "3dd10c95b036b50a4c65",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-B4465DB3FE0008",
@@ -92509,7 +93044,7 @@
           "country": "Iran"
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-13T00:11:00Z",
       "coverage_last_published_at": "2026-12-13T00:11:00Z",
       "current_reporting": false,
@@ -92518,9 +93053,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "ce28fe0e57389c53f281",
-      "revision": 2,
-      "updated_at": "2026-12-14T11:04:44.857271Z"
+      "digest": "cd1cc623be6a85116834",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-0059A605A2A803",
@@ -92565,7 +93100,7 @@
           "country": "Saudi"
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-13T00:03:01Z",
       "coverage_last_published_at": "2026-12-13T00:03:01Z",
       "current_reporting": false,
@@ -92574,9 +93109,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "05f940dbdd0164510af6",
-      "revision": 2,
-      "updated_at": "2026-12-14T11:04:44.857271Z"
+      "digest": "917070add3e7e58621bf",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-D15DECC9A3A537",
@@ -92623,7 +93158,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-13T00:00:00Z",
       "coverage_last_published_at": "2026-12-13T00:00:00Z",
       "current_reporting": false,
@@ -92632,9 +93167,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "fe0c3219831aa1484272",
-      "revision": 2,
-      "updated_at": "2026-12-14T11:04:44.857271Z"
+      "digest": "b9ecc6dbcd03d69bb5af",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-3C7059D30B2DBE",
@@ -92679,7 +93214,7 @@
           "country": "Saudi"
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-12T23:32:05Z",
       "coverage_last_published_at": "2026-12-12T23:32:05Z",
       "current_reporting": false,
@@ -92688,9 +93223,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "87ab79a200a04608692e",
-      "revision": 3,
-      "updated_at": "2026-12-13T23:48:19.657684Z"
+      "digest": "4f8eef7edd69b007e0b1",
+      "revision": 4,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-06BB76B907586A",
@@ -92733,7 +93268,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-12T22:01:30Z",
       "coverage_last_published_at": "2026-12-12T22:01:30Z",
       "current_reporting": false,
@@ -92742,9 +93277,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "993297ee4deb83995e68",
-      "revision": 2,
-      "updated_at": "2026-12-13T23:48:19.657684Z"
+      "digest": "ddf3c49471d02f91497f",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-04836D0C34D6FC",
@@ -92790,7 +93325,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-12T21:59:37Z",
       "coverage_last_published_at": "2026-12-12T21:59:37Z",
       "current_reporting": false,
@@ -92799,9 +93334,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "f68d21ce4b68610a8a9d",
-      "revision": 2,
-      "updated_at": "2026-12-13T23:48:19.657684Z"
+      "digest": "867c46872d8ad44e85c8",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-98B85A15CE985F",
@@ -92847,7 +93382,7 @@
           "country": ""
         }
       ],
-      "coverage_stage": "quiet-coverage",
+      "coverage_stage": "archived-coverage",
       "coverage_first_published_at": "2026-12-12T21:55:41Z",
       "coverage_last_published_at": "2026-12-12T21:55:41Z",
       "current_reporting": false,
@@ -92856,9 +93391,9 @@
       "incident_status": "unknown",
       "event_occurrence_verified": false,
       "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "c0ca8f30845fc3806888",
-      "revision": 2,
-      "updated_at": "2026-12-13T23:48:19.657684Z"
+      "digest": "00b272b064a7211de44d",
+      "revision": 3,
+      "updated_at": "2026-12-20T00:35:00.786484Z"
     },
     {
       "id": "GF-19C3CCF1DD6FB3",
@@ -126639,644 +127174,34 @@
       "digest": "b3055a69bf249d64dde4",
       "revision": 2,
       "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-E56F3F24B1BCE2",
-      "title": "IndiGo Extends Riyadh And Dammam Flight Suspension To December 31 - https://houseofsaud.com/",
-      "category": "transport",
-      "topic": "aviation",
-      "countries": [
-        "Saudi"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T14:04:00Z",
-      "last_published": "2026-12-09T14:04:00Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "d4f0eb00eb9a7f86ca54945e",
-          "title": "IndiGo Extends Riyadh And Dammam Flight Suspension To December 31 - https://houseofsaud.com/",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MS0xISml0X21ZaEpIbEtjTjRMOU10ZEJrZWNoc09VTDZFWXNGbzRiNmJUWnc2TGphcDlFWkNqOURVWjJCR1RsU3FKNjk3dDVyTExwV0JDRmhsOVBYUnZVMWtGUUtXczdV?oc=5",
-          "source": "https://houseofsaud.com/",
-          "publisher_key": "houseofsaud com",
-          "provider": "Google News · aviation",
-          "published_at": "2026-12-09T14:04:00Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-09T14:50:41.669855Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Saudi"
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T14:04:00Z",
-      "coverage_last_published_at": "2026-12-09T14:04:00Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "68e6b630645201c0f688",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-5C1A3137A63B1A",
-      "title": "مضيق هرمز: تصاعد الهجمات.. وشكوك حول وقود السفن في 2027 - بوابة أخبار اليوم الإلكترونية",
-      "category": "security",
-      "topic": "maritime",
-      "countries": [],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "ar"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T14:03:57Z",
-      "last_published": "2026-12-09T14:03:57Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "3b7fb115863525ac0413adda",
-          "title": "مضيق هرمز: تصاعد الهجمات.. وشكوك حول وقود السفن في 2027 - بوابة أخبار اليوم الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPR3B6V1pWZFVTRmtkLUQ1WDZHam5teDdsZWZrODcwX0Y1bmh6OVdKZjlCUTVqZVV2MGMtWXRBYVJBVzctU2pvSDBhRzM2RW5OS1c3cV9UMW12V3VWSDFpeTRXWFhfUXlqOEs4QllBYk5jQkhIb3h0TTBkTVExbHhqZi1KMXBjdFREZ1c1ZDBqRmQ0WlNOQWU4c3ZmQ1JRWTd4UFZtSUc4anJ4ZjZING5QemV5R3FOVmItaHRBemNqRGRwd3lTRlh0b053OFEzU29LamRaTEhNZl9KUVZraTJUOThzc2hhQWVNMWlBX1pIWFdBMEhrbHNDR3JjNnNUX3VoZ0hCTkhCUV83ODFrQm1vUTBtZkNMeDhKSGdfeUVxU0lTdngzWXRFZEsyTmNTWTM1NWpzNEZzMWEzb2VpTkRGQkd1ajhxV0ZuNGxoTVpTVGpOZS1Ld0xHUEcwVThPYnNBMW5TeW1uSFFVSlFKQmU1Ng?oc=5",
-          "source": "بوابة أخبار اليوم الإلكترونية",
-          "publisher_key": "بوابة أخبار اليوم الإلكترونية",
-          "provider": "عربي · مضيق هرمز",
-          "published_at": "2026-12-09T14:03:57Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-09T14:50:41.669855Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": ""
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T14:03:57Z",
-      "coverage_last_published_at": "2026-12-09T14:03:57Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "30beb75a92e469851e44",
-      "revision": 5,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-7ECA4A791CC7B2",
-      "title": "Fresh Tanker Attacks Threaten LNG Supply Recovery Through Strait of Hormuz - Natural Gas Intelligence",
-      "category": "security",
-      "topic": "maritime",
-      "countries": [],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T14:02:05Z",
-      "last_published": "2026-12-09T14:02:05Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "2751725ecd8e66fdbe2828b0",
-          "title": "Fresh Tanker Attacks Threaten LNG Supply Recovery Through Strait of Hormuz - Natural Gas Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUlMc1p6TU42UEtiSGJuNUpUZEpyTTlLNnJ4clJqWFVLSzFzOGFNZ0hpU3Y3dDRxdktRbkZETmM4c241V2M4NjFmMHBFbDVKWVRXYVgxTzdROUlnbGwzLWU1SnpwbGVmN2F4UElYMF9pVkQyMzd5U1lZWUU3Y0N1ZnpZeEk5ZmFFZlhwSzFPUmxfdmhxZTVsZXNFMUMzT1lpUVJkZS1Gb0JpZ182?oc=5",
-          "source": "Natural Gas Intelligence",
-          "publisher_key": "natural gas intelligence",
-          "provider": "Google News · shipping",
-          "published_at": "2026-12-09T14:02:05Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-10T05:22:59.003277Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T14:02:05Z",
-      "coverage_last_published_at": "2026-12-09T14:02:05Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "154c049c313f51c416a2",
-      "revision": 3,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-7A00A3DCA031F0",
-      "title": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
-      "category": "transport",
-      "topic": "maritime",
-      "countries": [
-        "Iran"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:53:30Z",
-      "last_published": "2026-12-09T13:53:30Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "659faab7f17628e24a4e8324",
-          "title": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnpBN0l6S0RRTTFaTjQwNmFNUnlBSHZxM295YmExR3ItM255SnJQb2UyZUdITFBqX2stZXo0a3E0emdMSVIwUHNHd0VfRm00allCQ0Nud2xMR0J2d3hxZlAwTGZMY21reWlxOTBFQ2lBU283clBicXJkSHlLOGdOSmtKSThROW00dFJYSnlkVW5zV0FfdnZOZnpKYkp6Q0VTajNOYzFEZUFWaXp1ZWNGR3pjN2w1c2s?oc=5",
-          "source": "Anadolu Ajansı",
-          "publisher_key": "anadolu ajansı",
-          "provider": "Google News · shipping",
-          "published_at": "2026-12-09T13:53:30Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-09T14:50:41.669855Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:53:30Z",
-      "coverage_last_published_at": "2026-12-09T13:53:30Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "e42a7b97bbe2ad1234dd",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-E58DD91BE0A07C",
-      "title": "إصابات في الرياض إثر استهداف برج بمقذوف حوثي - NOW الشرق",
-      "category": "security",
-      "topic": "regional",
-      "countries": [
-        "Saudi"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "ar"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:53:19Z",
-      "last_published": "2026-12-09T13:53:19Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "b7a560b8b4a2ce93408ffa54",
-          "title": "إصابات في الرياض إثر استهداف برج بمقذوف حوثي - NOW الشرق",
-          "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOYkVMN1NVZHpSbUpaY3ZDaGU1WDNaZG5jX1VTQ2h5QWxpbERybzJ6Z0Jiei10eDdMN3VxbTZLQS1rSHdMdW1VU2Z6d0pwVndVcjF5OW96NTY0VXg5VWVmRXZkZWp1dW5nNDdGM3FkOTAyODI3NU13QWZtZlRwaGVKeWtOWi1PT3FIQnlVRWVDaUpuZFFMOUFmNHVKYmNxZFloNU1ZMXJ6d0JodWVqdFRzTDNXZ1pKYXZuRk1JM0ZLWXdBR1Y2VVNlRmV5T3djSklwM05nTkktLWVCTXZXd0RfclpWSzdxUjcxMkpET3BFNV92clZBUWlidnRNZFFuc0owWUhpeEpCSVQ3cGUzYV9PeC1xVkNpWHdPUVhhSFdXTm1oTVFhZlpmTFNzVWU2ck5XRERPX213ZGtOSkFPYzdPZnh1SkJhdTJ1UEZxMkZsaS11UVg3SW4zNlU4aUUxYURXa2ZVRVVzT2wzbVhQUG1zN0VYSXdsY2QxR3VQb0VWVmdDdkFkZ2xaQklJMFpBN3pTUjJ2V0lSOUZiRzFVZUR3dWlXRzQ5eEYyRTRBcVJscTNhS3JLWWQ3X0pveHpVR0Z4UEFySG93c19kWFRQa3JmTlQ1UW4yaE9aR1IwVkpxX2JGSGVCNjBfTm5VR1lHeEk?oc=5",
-          "source": "NOW الشرق",
-          "publisher_key": "now الشرق",
-          "provider": "عربي · الشرق",
-          "published_at": "2026-12-09T13:53:19Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-10T05:22:59.003277Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": "Saudi"
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:53:19Z",
-      "coverage_last_published_at": "2026-12-09T13:53:19Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "3cb8d2969627ffbc5aa8",
-      "revision": 3,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-120861283B9C5D",
-      "title": "الحرس الثوري: انفجار ناقلة نفط إثر اصطدامها بلغم في هرمز - العربية",
-      "category": "security",
-      "topic": "maritime",
-      "countries": [],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "ar"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:45:00Z",
-      "last_published": "2026-12-09T13:45:00Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "088c6912e71c0fe5eddd787f",
-          "title": "الحرس الثوري: انفجار ناقلة نفط إثر اصطدامها بلغم في هرمز - العربية",
-          "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxOYk9YSFZQODkyYmNvRWtaZF9zSnRIRTl5akkzejBjczlNOUJ2TlNJb1ZZNG9FUkdGcHlxQVg5OUZGbGYtektqUGx5TEpVVkpCOXF6VDkwR05XNEF6TFNoZ0t5ajVoTUttTkpCUHRHRG44RkZCYTFYUC00a3lXUHlKaFpfOEFNYkJtelBDQlZWVzVPRHZWM3pjR01ZaU9aTDltMG1KUU5ZbWpLSVBJdDZKS2JHUzQxa0xxSERsbFJFZ3F3Y1k0Z05XOHllLWpGS296djdjLTZFSUF1MzdGZGtlcnJyTDBUVjc5T0xNME9QbDcyZ0xqci1LY1Y1MmVGSXlMLUdMQlA0VHFLMHVjNF9DX19mZ3NzVERJcWc3dGpyV1lIcG9wYzFmSFZvUVV3RlNBWDFJY1RGWC1VTFAtOGJJSjQ0ekJvRUdZWWY0N0VOOTAwN04xSnN0b3RPWGcyVEJHVW52WEtKdWVzUHpqRXZQRHRDeHVGaXBmTjNjV0l3U25XajJVWGgwak5IT3UzWnRHbU1hQXMwYkhfVjZuQTBJUWFWdGVFVklpS3RxLVlGUVJBd3ktM0lOUmQtV2s3YjNoOXdVc3JrSzV0dW5TU3c3QdIB1gNBVV95cUxPQTBVckV5czJNdzVQckFvQWJzcy1WalQzQUI1T3k1bGxidFV4YzRvZm8wc3p1bDVzWXAzV2p1Sy1raGVneENiOUNtOW1vWE5nZm90bXgxT0FsdWFvZHZVV2JDLTcyM0h3VWlJTmJjVUNNY0tBelpLY29uZmtCVzRxOVpwVGNaQVNxMFhDWHhDR2lPdlp0bEJsNi1vYjdxSk81SHp6ZWpjSHZoRDhGN0QxbnhscXozblpoU0dySi15Y3JCWl9aRTg0MUN2VUtUc2pwUTdaeFpnTUkzbXN2T21ZUlhfQS1DSEwtNnRXZWdGZzNZQlVTUURZdmVFUHN6dWpzQjItTlJXTG1sSGVVY2RURDJieDV1WFdxN05zU0J2UWhpNFlweHhkX1RqMHRySmt4TFR0SDFtWTRRQ3JYWllnYlJTUHFzOWxNSlBPRHh2OTV1REdFYmtTM1F2VFBWN2FPMDVwWDExNzN4TXdXVXZabC0waWRDMUFGTUh3T1g3R3RFdWhyLU1RZXBNOG55bVpidTlEMVFRXzVlc0t2SWJ6SUJCQ1UybmhkNGxvSUpwOWx6dnVienBvTUtaVGFHbFo3MnJzSUpJWTBvY1h0cXRPUGdqN29Wdw?oc=5",
-          "source": "العربية",
-          "publisher_key": "العربية",
-          "provider": "عربي · مضيق هرمز",
-          "published_at": "2026-12-09T13:45:00Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-10T05:22:59.003277Z",
-          "collected_at": null,
-          "language": "ar",
-          "country": ""
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:45:00Z",
-      "coverage_last_published_at": "2026-12-09T13:45:00Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "5af23afaeb9e5f1e367e",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-301B13BDB8B283",
-      "title": "Saudi Arabia Says Houthi Strike on Riyadh’s Kingdom Tower Injured 13 - The Defense Post",
-      "category": "security",
-      "topic": "regional",
-      "countries": [
-        "Saudi",
-        "Yemen"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:42:08Z",
-      "last_published": "2026-12-09T13:42:08Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "fd37f8fe64101485779a3916",
-          "title": "Saudi Arabia Says Houthi Strike on Riyadh’s Kingdom Tower Injured 13 - The Defense Post",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85MFJCTXdlWW1JZmZkV2s0clRqMDNScEJRc3Z2SWtqSmllRWRzUXJyLUV5WmZpakgySTdIdEZWYl85ZnJ0T3k0MlphNW9fRmRtdF9QRVNsd1FKWlBvZEMxbUNrRW9OcmVNNTdJYnByRjRDNVE?oc=5",
-          "source": "The Defense Post",
-          "publisher_key": "the defense post",
-          "provider": "Google News · security",
-          "published_at": "2026-12-09T13:42:08Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-09T14:50:41.669855Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:42:08Z",
-      "coverage_last_published_at": "2026-12-09T13:42:08Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "757bff7593b29dc17759",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-5FB854D98F5937",
-      "title": "Iran: Tanker hits sea mine in east Hormuz strait - Breakingthenews.net",
-      "category": "transport",
-      "topic": "maritime",
-      "countries": [
-        "Iran"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:38:00Z",
-      "last_published": "2026-12-09T13:38:00Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "9317aabacc2877fb0e7150bf",
-          "title": "Iran: Tanker hits sea mine in east Hormuz strait - Breakingthenews.net",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMnREWkRKbmV0N3dtWU16Tm1ObEtYLWxJTzBJQ1dQLVRLVWRqYUg3X3FDWDRLSHdMX1FGcjY0R0Nub2x3ZVdzVUxsai0zM3V3VDFyNFdTSEZ1YmQyS2VwbWRueVFsaFptWGx6NjVJTmRRQ2J0Y2dSdDhTcHhGVEd3a3JSTlR1NEFnMGpMZG9JZHlfZHhNUDNmeg?oc=5",
-          "source": "Breakingthenews.net",
-          "publisher_key": "breakingthenews net",
-          "provider": "Google News · shipping",
-          "published_at": "2026-12-09T13:38:00Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-10T05:22:59.003277Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:38:00Z",
-      "coverage_last_published_at": "2026-12-09T13:38:00Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "1e20990336dc3687d09e",
-      "revision": 3,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-95BF42070E04EA",
-      "title": "Pakistan Worries About Being Drawn Into US-Iran Conflict After Houthis Attack Saudi Arabia - EnergyNow.com",
-      "category": "security",
-      "topic": "regional",
-      "countries": [
-        "Iran",
-        "Saudi"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:37:20Z",
-      "last_published": "2026-12-09T13:37:20Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "6f2aeb121b595c6da935009e",
-          "title": "Pakistan Worries About Being Drawn Into US-Iran Conflict After Houthis Attack Saudi Arabia - EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTJHS2hXV0doNGMtQjkxWnYzNWhNeXF0NGJwQ2U0Vm1FRkFsRk5iTlp3MDlXc0pOdEVaTm1JemNobFRxVVVnanBOM2dMVXh5eWF4SXdqWVFEVzlqTW5VUThoNmdsZDR0bGloRzMwRkkybnVRUkY0blFtRXBSMWFfOFg1bkpFalJaV095Z0FVYWFBWVBfVHlLNmdmcUJGYnZZVDJLejk3NnlFeHlGSEV6TWNfbUJmZ0hpZWQ5cHhB?oc=5",
-          "source": "EnergyNow.com",
-          "publisher_key": "energynow com",
-          "provider": "Google News · regional",
-          "published_at": "2026-12-09T13:37:20Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-05T01:52:53.039628Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:37:20Z",
-      "coverage_last_published_at": "2026-12-09T13:37:20Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "495b785b0f53a6877c66",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-DC6333F0E699D5",
-      "title": "Iran Says Hormuz Shipping Limits Could Ease if Washington Honors Islamabad Agreement - Latin Times",
-      "category": "transport",
-      "topic": "maritime",
-      "countries": [
-        "Iran"
-      ],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:26:08Z",
-      "last_published": "2026-12-09T13:26:08Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "cd27b80ab5e0233c87db28ed",
-          "title": "Iran Says Hormuz Shipping Limits Could Ease if Washington Honors Islamabad Agreement - Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMU9SdFlGTThtOF9JLXBGWkhGaVhsOGFJRGluZkVka0xpOVlpOGxyeTVyMHpPY1htdjV0M3NJaHphenBDcE5JQk1FaTFZN3lzMFFLU0FMOUExcXlJcGFFS3RoNTYySGU4VUtMTjU0TDAxWTNFS0hpV3psWkVjelFielVjQlNXRi14ZkNr?oc=5",
-          "source": "Latin Times",
-          "publisher_key": "latin times",
-          "provider": "Google News · shipping",
-          "published_at": "2026-12-09T13:26:08Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-09T14:50:41.669855Z",
-          "collected_at": null,
-          "language": "en",
-          "country": "Iran"
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:26:08Z",
-      "coverage_last_published_at": "2026-12-09T13:26:08Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "ada20730785353fd398d",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
-    },
-    {
-      "id": "GF-9F2C32E2015E31",
-      "title": "Oil little changed as US stock builds offset Hormuz shipping risks - Reuters",
-      "category": "transport",
-      "topic": "maritime",
-      "countries": [],
-      "location_quality": "country-mention",
-      "confidence": null,
-      "claim_status": "not-independently-verified",
-      "corroboration": "single-source",
-      "cross_language_candidate": false,
-      "wording_review": {
-        "potentially_divergent_wording": false,
-        "review_required": false,
-        "note": "No obvious opposing wording cues detected; absence is not corroboration."
-      },
-      "languages": [
-        "en"
-      ],
-      "publisher_count": 1,
-      "report_count": 1,
-      "first_published": "2026-12-09T13:19:29Z",
-      "last_published": "2026-12-09T13:19:29Z",
-      "event_occurred_at": null,
-      "verification_notes": "Related published headlines; editorial independence and underlying events not confirmed.",
-      "sources": [
-        {
-          "id": "da5cc7d120945bbb58f6bc30",
-          "title": "Oil little changed as US stock builds offset Hormuz shipping risks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-          "source": "Reuters",
-          "publisher_key": "reuters",
-          "provider": "Reuters · indexed Gulf reporting",
-          "published_at": "2026-12-09T13:19:29Z",
-          "date_quality": "publisher-time",
-          "first_seen_at": "2026-12-09T14:50:41.669855Z",
-          "collected_at": null,
-          "language": "en",
-          "country": ""
-        }
-      ],
-      "coverage_stage": "archived-coverage",
-      "coverage_first_published_at": "2026-12-09T13:19:29Z",
-      "coverage_last_published_at": "2026-12-09T13:19:29Z",
-      "current_reporting": false,
-      "recent_publisher_count": 0,
-      "recent_article_count": 0,
-      "incident_status": "unknown",
-      "event_occurrence_verified": false,
-      "lifecycle_note": "Stage describes article-publication activity only. Incident existence, current operational status and resolution remain unverified.",
-      "digest": "5fce662adf9a1fd02944",
-      "revision": 4,
-      "updated_at": "2026-12-16T15:16:27.767306Z"
     }
   ],
   "country_stats": {
     "Iran": {
-      "events": 906,
-      "reports": 1133,
-      "security_coverage": 592,
-      "transport_coverage": 208,
-      "sources": 440
+      "events": 904,
+      "reports": 1132,
+      "security_coverage": 593,
+      "transport_coverage": 205,
+      "sources": 437
     },
     "Saudi": {
-      "events": 386,
+      "events": 385,
       "reports": 508,
       "security_coverage": 325,
-      "transport_coverage": 44,
-      "sources": 233
+      "transport_coverage": 43,
+      "sources": 234
     },
     "Qatar": {
-      "events": 79,
-      "reports": 97,
+      "events": 80,
+      "reports": 98,
       "security_coverage": 28,
-      "transport_coverage": 36,
+      "transport_coverage": 37,
       "sources": 48
     },
     "UAE": {
-      "events": 123,
-      "reports": 162,
-      "security_coverage": 87,
+      "events": 124,
+      "reports": 163,
+      "security_coverage": 88,
       "transport_coverage": 36,
       "sources": 101
     },
@@ -127289,15 +127214,15 @@
     },
     "Kuwait": {
       "events": 271,
-      "reports": 444,
+      "reports": 445,
       "security_coverage": 265,
       "transport_coverage": 6,
       "sources": 296
     },
     "Iraq": {
-      "events": 87,
-      "reports": 104,
-      "security_coverage": 71,
+      "events": 88,
+      "reports": 105,
+      "security_coverage": 72,
       "transport_coverage": 5,
       "sources": 73
     },
@@ -127309,545 +127234,289 @@
       "sources": 17
     },
     "Yemen": {
-      "events": 157,
-      "reports": 230,
-      "security_coverage": 145,
-      "transport_coverage": 12,
+      "events": 159,
+      "reports": 232,
+      "security_coverage": 146,
+      "transport_coverage": 13,
       "sources": 135
     },
     "Israel": {
-      "events": 106,
-      "reports": 111,
-      "security_coverage": 67,
+      "events": 107,
+      "reports": 112,
+      "security_coverage": 68,
       "transport_coverage": 12,
       "sources": 65
     }
   },
   "daily_coverage": {
-    "2026-12-09": 118,
+    "2026-12-09": 107,
     "2026-12-10": 163,
     "2026-12-11": 175,
     "2026-12-12": 157,
     "2026-12-13": 182,
-    "2026-12-14": 439,
+    "2026-12-14": 440,
     "2026-12-15": 236,
-    "2026-12-16": 221,
+    "2026-12-16": 222,
     "2026-12-17": 247,
     "2026-12-18": 141,
-    "2026-12-19": 95
+    "2026-12-19": 102
   },
   "revisions": [
     {
-      "id": "GF-48E10A9A414DC9",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "id": "GF-C6FA04CA07C29F",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-6A929E9F5AED82",
+      "id": "GF-447D61FE5FD1EE",
       "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-6881DC4BB58A3A",
+      "id": "GF-BA04B1F8B03801",
       "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-D6BFC7D62740F4",
-      "revision": 5,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "id": "GF-E5FA1D993286F2",
+      "revision": 2,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-5C3267405866BF",
+      "id": "GF-C9CBA5410CF566",
       "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 4,
-      "new_source_count": 5
-    },
-    {
-      "id": "GF-09C2DEF5FFDD74",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
-      "new_source_count": 2
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-900927F97A2CDF",
+      "revision": 2,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
     },
     {
       "id": "GF-73BEA30B794CF3",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-CE4B72AC2EF328",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-C6FA04CA07C29F",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-C2CDBB9C22B551",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
       "id": "GF-F51EEBA1C63A58",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-30EEEBE7C05343",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-65CAA0EB9CB8AE",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-BDAB2A60ECA28E",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-F6D888917D66A4",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 7
-    },
-    {
-      "id": "GF-06FC42C1B507A9",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-4D27548DC8F092",
+      "id": "GF-CB852176F2EF05",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-6D7C7D55B8FEDE",
+      "revision": 2,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-9D9141FCB4B5D2",
+      "revision": 2,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-0E00665613AC97",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-A9FFFB9580C52A",
       "revision": 4,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
-      "previous_source_count": 2,
-      "new_source_count": 2
+      "previous_source_count": 1,
+      "new_source_count": 1
     },
     {
-      "id": "GF-19656AC34A7777",
+      "id": "GF-3E7016357651E1",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-F6E61C487E4B06",
+      "id": "GF-A4C6A741AC35DD",
       "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-EB512A21F2032B",
+      "id": "GF-89192508336D33",
       "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D27F318D09D4CE",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-E5DA3505C38321",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FC6BD4A877D60B",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-449573AAFD9FA0",
-      "revision": 4,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D2D02513BFF46F",
-      "revision": 4,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-8C5C62C3254D83",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-8690D2CECB0F10",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-24B455345B0A6B",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-94DA24D0B183B1",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-79A51880CB026A",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-1F221E33C74A71",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-501A121468E49B",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-1F8CA6BB98CC6C",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-99FDED0948D56D",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-5BEBFE33837636",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-3D82453E6FD293",
-      "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-7D1253DCCA83A3",
-      "revision": 4,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-84067BFE15CB95",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-C1353C4FF87306",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
       "id": "GF-75EE47170E352D",
-      "revision": 6,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-E102D8E8CBF378",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-27119EA9C27031",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-17FE57B5431D63",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-B684FD0F27ED45",
-      "revision": 5,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-98F9A97F22EDC6",
-      "revision": 5,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-4DCF1DC1798AE6",
-      "revision": 5,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 2,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-8630A899D0BB58",
       "revision": 7,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-40830B8FFF92FD",
-      "revision": 7,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "id": "GF-595A1C2FBAFE68",
+      "revision": 5,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-84A6EE54513820",
-      "revision": 9,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-636842E53A7C19",
+      "id": "GF-53BCE5160F11A5",
       "revision": 6,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-FC4A348F5A7056",
-      "revision": 6,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "id": "GF-93623664CAD6BF",
+      "revision": 4,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
+      "previous_source_count": 4,
+      "new_source_count": 4
     },
     {
-      "id": "GF-B62FBD924DF90F",
-      "revision": 10,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 15,
-      "new_source_count": 15
-    },
-    {
-      "id": "GF-EAE838ED76BC65",
+      "id": "GF-48C6D1BB45651B",
       "revision": 9,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
-      "previous_source_count": 9,
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-54DA6D51A1A4A7",
+      "revision": 9,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 8,
       "new_source_count": 9
     },
     {
-      "id": "GF-BE17F1F36C6144",
-      "revision": 12,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-19C3CCF1DD6FB3",
-      "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-7756A7307C341E",
+      "id": "GF-9F4CB9FE206E33",
       "revision": 2,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
+      "previous_source_count": 4,
+      "new_source_count": 5
     },
     {
-      "id": "GF-7F31BDDBC18A7C",
+      "id": "GF-CB6F9323FA805E",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-25D9D64D361372",
+      "id": "GF-0C313587210E03",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-13115199B6510F",
+      "id": "GF-B4465DB3FE0008",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-1A6064F7F90E5D",
+      "id": "GF-0059A605A2A803",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-FC47B0DD30D263",
-      "revision": 6,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "id": "GF-D15DECC9A3A537",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-7EEF9C76BB22CD",
+      "id": "GF-3C7059D30B2DBE",
       "revision": 4,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-46057EDB0C9C12",
+      "id": "GF-06BB76B907586A",
       "revision": 3,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
     },
     {
-      "id": "GF-0CA9C9B7C4152E",
-      "revision": 4,
-      "at": "2026-12-19T21:55:16.760287Z",
+      "id": "GF-04836D0C34D6FC",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
       "change": "published-source-set-updated",
-      "previous_source_count": 2,
-      "new_source_count": 2
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-98B85A15CE985F",
+      "revision": 3,
+      "at": "2026-12-20T00:35:00.786484Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
     }
   ]
 }
