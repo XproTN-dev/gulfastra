@@ -1,7 +1,105 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T23:32:36.458288Z",
-  "alerts": [],
+  "generated_at": "2026-12-21T02:37:08.936923Z",
+  "alerts": [
+    {
+      "id": "GF-03BDE21F0B5E1A",
+      "level": "review",
+      "title": "Bulker and tanker hit within 90 minutes in Strait of Hormuz - TradeWinds News",
+      "published_at": "2026-12-21T01:45:01Z",
+      "countries": [],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "TradeWinds News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFc2UmVnS2NRbUh0eDIxNk1seDFNMUNLNHZnQWJ6dUdUUVFXRV9TcjNhTmhYUDRiRThZbWhzVXdlaWZFY2ZiSU40ZTFYQi1fYTJKWE1XS2RCOUJQVzBtT0ExWi03V0dxMzRTWjl1RW9pM2N6SVVrajA5aFRjeFVVdTZ4UlFpc1I3NVlISFlUNzQ5TkpKZkFtRHUyakJFZ1JTNm1HVGNFWEdnalVVRzUyY3JKaw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-C9A4E76CE0D4C4",
+      "level": "review",
+      "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - Anadolu Ajansı",
+      "published_at": "2026-12-21T01:33:03Z",
+      "countries": [],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMURvVi1kMHppbG1JQ01oU0IyWEhpbk9wdWNxNV9kSzFoUkxaMm9ROFJlSnNWZU4ySXUyWFpVV2pJZldfbXl0TXRwQWxaN3lJTFo4SmlnQnR2NDFCRnFRaTBjTEJLMFVtdDY1bGZwa3Rva0dHdUtVVW5PalI1RUVGQVpNTFc0QU9EcmZtN2U0eXowSkR3SVhOWGtMamNVdFlpNlZWRVNSX2NOQ3QySVZ1OEdMZ0swNEc3RnF4LQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-708499138D4E77",
+      "level": "review",
+      "title": "Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO - The Jerusalem Post",
+      "published_at": "2026-12-21T01:27:50Z",
+      "countries": [],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-DE83AF5EC4EDFC",
+      "level": "review",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
+      "published_at": "2026-12-21T01:06:03Z",
+      "countries": [],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-E7B0F5403D27D8",
+      "level": "review",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "published_at": "2026-12-21T00:51:23Z",
+      "countries": [
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
