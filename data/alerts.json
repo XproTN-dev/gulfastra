@@ -1,42 +1,261 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T09:41:05.597947Z",
+  "generated_at": "2026-12-21T19:29:32.929286Z",
   "alerts": [
     {
-      "id": "GF-D5091BE9FB67E0",
+      "id": "GF-811DAE2FC58695",
       "level": "review",
-      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-      "published_at": "2026-12-21T08:37:50Z",
+      "title": "مسؤول أميركي: واشنطن نفذت هجوماً في العراق استهدف عناصر إيرانية - صحيفة سبق الإلكترونية",
+      "published_at": "2026-12-21T19:10:00Z",
       "countries": [
-        "Iran"
+        "Iran",
+        "Iraq"
       ],
       "category": "security",
-      "topic": "maritime",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Al Jazeera RSS",
-          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+          "name": "صحيفة سبق الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXSGFoM1pMOFJoQmlYSVh2SmFHTDNJdktYcm5wM3JNNEMzeER2S2NJWThfSnljTXd5X045a1QwRlZpX0ExdWVv?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-03BDE21F0B5E1A",
+      "id": "GF-3209908AD1EEDE",
       "level": "review",
-      "title": "Bulker and tanker hit within 90 minutes in Strait of Hormuz - TradeWinds News",
-      "published_at": "2026-12-21T08:10:28Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
+      "title": "4 قتلى أغلبهم إيرانيون في هجوم جنوبي العراق.. وحديث عن ضربة أميركية - العربي الجديد",
+      "published_at": "2026-12-21T19:05:41Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "TradeWinds News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFc2UmVnS2NRbUh0eDIxNk1seDFNMUNLNHZnQWJ6dUdUUVFXRV9TcjNhTmhYUDRiRThZbWhzVXdlaWZFY2ZiSU40ZTFYQi1fYTJKWE1XS2RCOUJQVzBtT0ExWi03V0dxMzRTWjl1RW9pM2N6SVVrajA5aFRjeFVVdTZ4UlFpc1I3NVlISFlUNzQ5TkpKZkFtRHUyakJFZ1JTNm1HVGNFWEdnalVVRzUyY3JKaw?oc=5"
+          "name": "العربي الجديد",
+          "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPa2lzQ3NKRFlEVTlwYVRCWmFZcnl1RFIwXzF4aF9XQ1ZsRlQzdzZDWVc0d2U0ekFqd3pTUXhYcTJxWGN2aGQ5SGplLUh5Tmo2bVBfdGRDX1BHUVc3dHF1RXd5TXRZejV5Vktubml5aExMd1NLM3BPajlCWHEtSjZLVWdIZUFlNGQtSkZjMldnNGNrVkVkRFFiMk1PWXVWbDRodWZPMzBTNUpDSy1JaWMwSktOczBoRHZtaFRWblQxYzY0S1VSYVVpcmhreGN6eUttVW90WUg5NWNCdUw2aXVFZGpGR1NLc2VEYlNYcV80NnBVMGtia014dDZsOXowcldXbHp1eHhnYlpQOHFfc09sVUtwOVlyZ3dJcUY3X1I1STR4ZjFlNV9zazZ3S1cxY0p1S29KV1lMQVppVGo4VG9NclNXMXpTRWtLdXI3T3FYd0tvWEpGSzFMNmFCa1FZTkRLa0NhaUVkUmd6WGJydFNiZnkzWVExWjFKSDlZLVRZOGh5aHhjazd3YVVzVm9oUWFPMVJOZXotV1FfRWZ5SVE5eHVLVlY4c05hV0J5X3A2eXRicGh5V0dKVkVwZWxfYkRkZTctanEyZnZRYzFVcjcxcV9VM1ZKR2FEaDRIZHhxOG43RGxFTXZoM1FkcTdNalYyWjVEVjBHb1BsRFZ5azF3NEp5d9IBiARBVV95cUxQWGpnR0cxcjlKQVdqbUp1a0VNSzFsc25ULWJfSEp6ZEdDM09OSnk0LTdkcFhSZHNwejVVaVRULVBpQXRQRGxKT0NmZDQ5LW1TWTV6QWlfdy1xY0tXVzlPZVAtVnZ4RDl6ZkRWVkU3VGJpaFdSMXViQ1BKNGVnLUhocGFMQWRTUWlXOFZ6RlZDRl9RaHpYdDFhdTRCTXpXOTZqUmprRFMtQlJQNnZmMWtBQzVWQTlmaktweElyNk1XWkVmd1RiTnNSNTBXZUNmOHpIb0pSMjI1TDRIWjRuOUNxTEVlQUQ0MXhFSkN2VWtWUWRBOUlHREhfaHN0NnhNLWp4XzNoVVJvSnBScU8tcU1Pay1NZWhDNFk2aDFKdGdreHBweWlTR1FFNl9VU0JOeU1YX09sYzVvU0pWeExpaDhQbFNaM0xDbnpZVDhpRldROXE1emk0bUpUaFR6d0ctd3RKSEl6b1c2NVRhOUhJdkYzT0JOcDZiaWRUUUQ5eVBoYTktZFE1THZyT0NnQk11YVd3T2dTUWVMc19JQnNUc1VKZUdPcWY1Vjk2MFJ0Q08yVWxsNUpNT3JSb18xd3pKMFJnaGd2V00wX0Z1Y2V6amszeEV0dksxMTEwb2F1bG5obTljc2NhN05YYjhSX1k3dFdfT05Sa1lIbjB0RnlLQTBrMWtSWXFwaUpO?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-7F04BC8A3283C2",
+      "level": "review",
+      "title": "أكسيوس: الجيش الأمريكي نفذ الهجوم على سيارة في جنوب العراق واستهدف عناصر إيرانية - البوابة نيوز",
+      "published_at": "2026-12-21T18:40:00Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fSnhSMS1TZFUyMjdsUmZoMG12QjIyRnloWWdRZkFyVjVNM1RiTFRhaDhxWHVZeEZ3ejA5cTZyZ0J3WWJpR19xQm8xSDY?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-E76821149C9042",
+      "level": "review",
+      "title": "أنباء عن مقتل إيرانيين بهجوم مسيرة جنوب العراق - الشرق الأوسط",
+      "published_at": "2026-12-21T18:17:44Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "drone",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "الشرق الأوسط",
+          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNOGQ4YWZ4Uk9jNDVsMk83ZXdqMHpZSG5qaVdrWGVjWVpXM3dTU2xPWVVHX3VIUkQydmxfNjZ0cDF4TUVtemthSVFfV1A1dnlKWEdXbEEyQzM0MnFYd1pjR3hnU29MWnlxTTk2Q2E0N1l3NFpPamhHb1dNV1drRUZUbHlRVk5YMTlPZGQ5WG1WQ29ZSGtwTmhubTBEM3FWZm5vVDJNdVVsYlRSZ2RvN2RCaGtrSmJpUW5tOEMzZGJaZHo3dUpfVkNwdkhSVm1sbVRtanh4ZERRdTB0X3duNjlrTnd0MlVJeGdhMHl4UE5VckFEbE9vYkIzYWRRSTFrQ2xKb3NBcFpITjJ0QklZMWcyWWdBeUlsbTVzbEp2dFZ5LWduejhhQVE4ck1nUnVKc3poLWVVaERXUkhDOFQ0R29oQW5tLUNkakRJUFF1VV9sNlVjRVJSTTN6Q0R0Wm9HMXh1Q3FrTWh6aTQtMl8tNTNLZzFCVmFtVk5mdU1jWnJWMDlkeWRIM0V5b3h5Smd2V1NTZ05TUWtoMDRTQzByaXNNVmJpelNCZ0M2YzExbkp4a0hZR0RZajZyc2FBV1dISVRETGNqbHpaWnlUV1hWd3JhQkpGeXQxTXBteVBRbWY1cEpibkJvVDlYOHYtZ2wzOFJBM1JGV05vb1pXUWt4bzk0TzBqdzdyWS03NlhKYUhwZ3FGeC1SMUhtOVFoVDltNUhYR0taeWpfRUJfRzBtU3RfM2VRajBvenl1ekNrc0ctVDJfSTVNOS1J?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-7A2030F0CA62CC",
+      "level": "review",
+      "title": "مسؤول أميركي: واشنطن وراء انفجار العراق ومقتل 4 أشخاص بينهم إيرانيان - Iran International",
+      "published_at": "2026-12-21T18:11:46Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iM3dxNGVNcFJ4a1VNRmlNeWlXeURiRHREN3J6UjFhZnh3M1A1VFFnRVpqZ0tjWUI5MkM1QzJ6amFvT2NqV3JTYWZTTFVMVnB6blE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-EDA4C247F2F3EF",
+      "level": "review",
+      "title": "«أكسيوس»: أمريكا نفذت هجوماً في العراق استهدف «عناصر إيرانية» - صحيفة الخليج",
+      "published_at": "2026-12-21T18:06:04Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "صحيفة الخليج",
+          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNYXZQU2ZUNmFUM0dENmJkd0QwTUVMcV95WUJIUmM0VmNIZEFBUjVpME5pbWlFeGtGSFpsczFjYlRTVnU1eUlEa1NkampvdlRRNmpla1NuVTBKaWNxVFBoSkdVQW5mQ0ZPY0NFZXVSSFpkNmktUXdIVUI3Skx5bWJDSVRHeUIxNkdlWno4U2wxbHRNeGZsLWRvem5yeGR3ejdWdFNZZ3lPbnZtSHhMS3dIWElVci1yVEFfeWxoank2NGZzdUhnRFBMc2NldzVZNGRlMnVfVDlUSEFTSi10a1BGaWFPRTdpZWl1N0NCSWlXdGhLZ3B1dGxXbzZXOHhlcDhyWXVvN1hVd3NtYXI1SkFtcXFCLWlRbW5LYnhvUWtaejUwRF92R2gyMWVDWG0xS2J3ejJfZTYtTVZzaE9jQUJDZVVsWmRXa0pOcmI5M29yd2Q1X0RpRTk0N3NDMkpKdVp6S2EzZDhpLThOU1QxZmZzUzB2T0Fnc2pkS2tOZTFGTkFLWXN4LUFqWktDTVhQYUZiT0R2SmVlZmxrX3lJTXVOWHJGM3hXSWpZd0FUUUtta0dRQjVDbjFqeDhwZXpGOVRIc2dpT2pNUlJGeDVXM1YtWlJNSlN3Q19HaVVoQnZYS1VxeXRfdER2TnFhYm4xeWhpN3NaRjNFdHVXRThXVE1CSmJiR2syYVR0UktNb3pOMm41Wmp2ZUhxZ0xoMlJicnRGT3BfTHhucFBPUXQ4VEczTC02eFNoWlYwVUt3?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-B5272D8AE6A5B5",
+      "level": "review",
+      "title": "عاجل| أكسيوس: أمريكا نفذت هجوما في العراق استهدف عناصر إيرانية - إرم نيوز",
+      "published_at": "2026-12-21T18:01:47Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "إرم نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16clU4eWF2enkwMmpOd2RkWFhySWt6Y2w0T1NhNnpZX2gtcDRON3RwTXJQZm9yRDZFR0xKZGp4TC1KRms5aGNBbnZGVTRLTTJRODhzZ3E0VWpYR3Fh?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-D182E47BAC1E2C",
+      "level": "review",
+      "title": "أربعة قتلى ومصاب في انفجار سيارة جنوبي العراق - العربي الجديد",
+      "published_at": "2026-12-21T18:00:08Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "العربي الجديد",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNbFhrOG9ZRzJtaUR4RTktSlczeVVRSDRtR21kYmhIS3ZZY2pjTXhmUTJHSENJM2VVUFVKSnZfVlVCWTR3dXFWNjZrU1MxNGlVdVE4RXF2cV9hcVR3b1NVR0NMQ3BzWHlYazdlWG1tR0lMaUlSMDJ3WF93cWwwWm9CVzA0RzZYYVVFZjExTklfRUtib2FUR09wWTlURVpSbXlFX3dIdXVHWHhrQnplSjVsTnJYR21fSjZCMF9xSU1pZTNDeUNBbXVuelZ2LXpzTzJ2SktPTE13dXFuYkVmRzlvalhLRlhpaG1WTWlsWDgyMUkxbFJmZ2ZHUzg4RC16dzhCUmRtU2NnREhJUkRLRV9BSHpoUGlPTkoyVGFoMGQtOUtVU0doTFMzTzdWd2t0QXFlX3Ezd2k5LXN4LW5WUmF3S0JjSlFWYjVhSF9MSXJ4V29ZOXF6ZGsxTmJwNkhDcmprRzRFNFVOLVJ6WURmTldKZTlGZ0FBVUNVZDV0RG5LNWtfSkg20gGKA0FVX3lxTE90MEJIcGdTRXZTamJXRTFHODVlSFA4VDQzZzFfQkFlRFZ2QlVQenF6SGVTVkszMTJ0akpBVVJfR2F6NGNMZ25uVW8zbXNpR0h3MDY2bmNnWXFyUjVYX0RPNkxtR1d2d3FYYzJvYjRvOEdHZVRPeHFmUWFRM2FlSXJzaXVxanlXV1pnZXNOdzRrOHBLelh6SUpTNk9fTkozZDhlSXpEVzZDUklQdFVxZUQ3bmtEaU1oZWt5c0syM2g2MEp2enV0YmZsT19UNTBPYUFNM1Z1emRqeTYyS2tMQWkwWnQ4cExSd2twX1BNbXZ6VVU3UEYxMG9vSFUyemt4NHhOZHlIMzN2VUMzRDAzUDFtQktaVG9SaTdWSWVxRS11clRSWjgtUzNGRDh1aFphd1lkcnl1WGptcGNHcFo4WUtvNUJnLWYtd3lVOW5xellXa0JUZENRV2JVcG5DbkhjRjJQT3FucmFpYVU5VFlxZjRRd3hqT2x5cmZrR2pHSkxFSFQ2VlU4VnhzckE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-1665632DEDFB6B",
+      "level": "review",
+      "title": "أكسيوس: أمريكا نفذت هجوما في العراق استهدف عناصر إيرانية - Reuters",
+      "published_at": "2026-12-21T17:57:01Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1INnhEeUhaNkJpUFgzZEdyWl9YNDhTc0lOTUdsWDdTalBIenptYzAwZDhaWDhjQW1zMTFBOXN0dmp1MXZfbGFwTDE1cF92M1ZfV3plbDJkNFFsZTgzSkRYOFZ2STNrQlY3WWFRVDIzcTZoc3lGa0F0Z0xqbw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-B661E8003165A6",
+      "level": "review",
+      "title": "أكسيوس: أميركا نفذت هجوما في العراق استهدف عناصر إيرانية - Elnashra",
+      "published_at": "2026-12-21T17:51:09Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Elnashra",
+          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNbmRXNXBiYXZzdTRJaGpXV1RhZWtnMkw3dFdkUms1RjU5Y0JJZGFFc0RzUHkxRHpMTXFfWUFZQ1p0SnBndTlrRTRDeGQ3OXY5eTRhbUtMQTBNbDl0SFNrQzU3dmh4WU0xa09UUnRsZFhQRnpVYmx6MDBsSnl0djBnU2R1aDJWdG5lZ01NNS1sc2dqQ0FvWC1Db1JUT0N4aXZWb3ZzY2NzVG5YNlh4OGdIMGthMS14azFCcVoxMlhxZGZNV0ZGeERWTTJ2bzN2MVhIV2NRSTU3YXVjR1l3a19sT1FUcFpnVl9IVGNrMWl5ank3enh3TndJR21mbDVMbjNlOVB0aXdka0dqSVhjanFoU1hUckhTcElZRjFtOExrNGtheW5oa1BjeHMtVHJNeTEyVFJCS3FKUjhDYWtLd1pZcVF6R3lTUFIyVkM4aVNibEZ4MWtXMDZtSXNieWtYRjRCaVdyZEQtaUVwLWNtN1luU3ZLWGNrYlN6bGxIYndtV29lWHU3RVI2ME5YU0NvVExCNkxzYmlxMmNjeWNTT3VvMWVDXzRaX3NhQ2xMRVdJcmpDVEc4d0RZ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-68FDC0AFC7393C",
+      "level": "review",
+      "title": "مقتل إيرانيين في العراق جراء هجوم بطائرة مسيرة استهدف مركبتهما - النجاح الإخباري",
+      "published_at": "2026-12-21T17:38:07Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "drone",
+      "outlet_count": 1,
+      "article_count": 2,
+      "source_urls": [
+        {
+          "name": "النجاح الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50RkEzU1BaR3E5U1RJT2JleVBuLWFuZEpybGd6ZE1CNXJ4OVdreDNjLWFWMlppUkpFQTZ1M0dhbEZaS3FuVGg4MjhaeWcydks2RVo1azFjU0ZXOUk0c09BYjhXUjRpS2luS1E?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-F48BD373CBFAAC",
+      "level": "review",
+      "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
+      "published_at": "2026-12-21T17:36:31Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
