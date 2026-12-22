@@ -1,57 +1,86 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T08:06:47.278587Z",
+  "generated_at": "2026-12-22T15:51:19.040197Z",
   "alerts": [
     {
-      "id": "GF-31529D0DC7D9AD",
+      "id": "GF-7C4EAC659D218B",
       "level": "review",
-      "title": "هجوم جازان يقتل عاملاً ويصيب اثنين ويضع السعودية أمام رد معلن - تركيا عاجل",
-      "published_at": "2026-12-22T07:35:26Z",
+      "title": "إيران: انفجارات في 4 ناقلات نفط بمضيق هرمز - بوابة الشروق",
+      "published_at": "2026-12-22T15:41:23Z",
       "countries": [
-        "Saudi"
+        "Iran"
       ],
       "category": "security",
-      "topic": "regional",
+      "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "تركيا عاجل",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbmNVczBmczl0TDlEX3hzUGZQTW5VWl9PdlJaSDBJQnNyRFJTSVVGaFFLZW1BOUUwSXp5NmhCX2dBVE1yMUg2N082T3Z3UWtNZi1nOFJKY1hBVnRXNGJNUGI1T0pDRTVZZ2VRMXNOTEpZMU4wQWRhX3VTMkJfZC1sdXVtX3dyQTl2eFNRcGhHQkdob19hdkJRS2pueHdKVmtnT1gyM0tCWHB0NHQ4ajYyNzE4ZlJpUmZRYVlVS1FwbHZRdk1fZ2lNUERQbG50dElyZWJMME9MR1pSb2VCTlVOelRIaFZhV29YMHgwS0x1cjhIZ1hWU0FEOGhaMzlBMExNZFhiUzc4NnJFNmxO?oc=5"
+          "name": "بوابة الشروق",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3BKNTFBYmJ2MVM2Mkc2RUljWl95RExwRUZ6T2E5YWo5aXZsYVlDXzRuNlNXSFJQQm9XY0NZdGVsZjlOaDFFX25NZnYyLWFGUlBMMXhIQnRDZE1SQ3pCVzZBS3EyTVpRVUxlWTJPTWRkd3BoemJLUGhsNi1lbVA1Ti01UXZYVzU4Y1NIdHVkbTM5UDF5cnpDc2VlcHFOV3c4aEt4aktnMA?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-1BADDD4E8ED8E0",
+      "id": "GF-00CD9FB117F8B0",
       "level": "review",
-      "title": "Kuwait News Today: Iran Claims Missile Strike on US Patriot Defenses at Ali Al Salem Air Base - Around Prague",
-      "published_at": "2026-12-22T07:31:15Z",
+      "title": "إيران تعلن تعرض 4 ناقلات نفط لانفجارات وحرائق في مضيق هرمز - CNN Arabic",
+      "published_at": "2026-12-22T14:56:49Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "CNN Arabic",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeHVabk9ORDdhQWVoYVM5QzdTcWdETnFmWmRNbmlZZ05qRG5BWjd6TjhQemZza1c0M3cwRHduYkVoZm5DNG5aZGRSQVRjVU9KQnp4ejJxaDBRMHpwQzdaZTh0LTZ5MU9mc0Z2TnFKV2xXOTN5MWlZZnlOU1k3Yk9yTU1NM3IxVElWdXdVQ1p0UU5zTUVRZTdzQmZGYmo0bDlraU5JNGFyVHBVVFpKZ01EMERkQTQ4VU9YQ1hGU0g2VVJyZkJISGNNbFNDOA?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-5E2FE04AC23E49",
+      "level": "critical-reporting",
+      "title": "الحرس الثوري الإيراني يعلن انفجار 4 ناقلات نفط بألغام في مضيق هرمز - Masrawy",
+      "published_at": "2026-12-22T14:52:53Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 3,
+      "article_count": 3,
+      "source_urls": [
+        {
+          "name": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxNWXhIUUN0MVJFVldVX1F1Y3puWk1wSUdqREF4LXlsUEloV1UzYl92a0dPNXgwZER4RTJ6bmVGSG80MjFEUUwtTGdMcFZUVnZ0bEx6U1dLRUtOd2FrRi1NeWU1anBic0RUZVVhdmFMZ05qNEQzRDgyUUZoOWdHWDZJR0gtZXl6NnRKZWZ3aG9pVTBrZlQyT0ctLUsybVZfZWhrZ0Z1cktNa1oyYzhqWVlkMG1tUG1pSEtwd0pWWXo2bHhIbEExblF2S2VSU0ZPVTRIZ2NaS2dCbXpSaEJUVW43YWRjd0Y5dUxnSDNldmszb2FFODlQdm0xd0pyQlBIcEdrWmJwakZRMGdyUU81akZXQVhtd3E1V2J3dUcwNTQxQXh3NkZwekpwdEtGLWp0ZFlwSDVzeG50QjMtYVhpelBBNU9mMWtxZC1yWlktT0k5aWc2R0FVN2NCako3cWV5THFyYWpGUUN5eWt0RmdJTDZwNVpMSjkxcENjVUY2bVZIU3hNNDRDeHBLRVdBem9Sb0lDV2dBaEhhTml0M0dqeUkzWVdYVW9vbzdvemdleEtiU1NNWUdnUkJPU2dFS0RhNzBCSEJNMXVpREw2TEV3U3JUVUtDV205bTdYb3lFOGhpWm0xX3J1SFRicVQ5VnExemJKZF8tWnFUa2I2SndHTWVxS09mY0RQU2lxUmVfVi1iWEVDYk1oUXlNSmU0c0JtenNWNFZsY0RDYXNzRHQxU0E4QmVBZzFhLTZaY2dqaVgxWljSAcYEQVVfeXFMUFRocm9DamdHRmZwVVBuZnkzQ2dwMHN1b01IU2dxTUlLWHp2b2JIVzN3b0w4Y2hWMlVpOTNWUkd4TTlMVVRpbi02Z2JKbkE3RHluR0daa01SeW9pbUMwN3FRanExTDZlZl9tZU9Ma09QLUppMjlCZ0ZmVDJ0Mk9pSGpYRHlGMVgxN2thbXBfZExwZEd0N1VGYWFUaXZvTTAxQ0RlT1lERmdiYWd0WHA0THhtdHYtY2RpT3RnVTRVdXMzSG9qQ01mbGRXTWtoZGRwZ192Q0UxbmdTbWwtVnhQY0hYM1RHVW5zV2JXNV80aUIwb1Q1VXktT1RWSVBDaGcwdzZXQlBycm5PdE0yUkk1ZDFTZnNTdVc5WG1TTEEzWC1NYVg5aGd5TmY1a0hBQ3ZTcVZkUkhkbU51ZVlnT3A1Xy0weFJzaEd2eUZzWkpIN1BsQzk3eVVUZFRLbE9Tamw4dHoyVldDa3VCeXhlcEY5QU5uRjRraG9IVThUY3RtcnAteGhSZFRURV9rUU1fRlpZYlRxV25GLXk3eEE4RWFZaGJ0eHl0VUE3RUw1bXY5SUxUb1lwUG9CVHhqMllZZEFGR2p2cUtUR3lMM3h4ekJxbjJ0MFpnVl9LQ0JGREw4Tm9wWWh4dlZHeW5rcWRCUmV5RDVpQ0NkX2JWa18zMDdOZmEzSjFSdUNsckpxWGREVGo5NnZNbFUwbjlaTHhhaW1RNFV1emR4Q0hSMXVKUEFnbWFrTkhSTVNNa21tUUNEdDBKVDF1dTNB?oc=5"
+        },
+        {
+          "name": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwNks4WHJISkpja0lTRzdGWFE3dWZHLXZoOE5DUV9qSmdKSUx1Rkh4bG9PRzM2dUpHdUdScDJhbndseWtNNUFj?oc=5"
+        },
+        {
+          "name": "المتداول العربي",
+          "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNVWI2eW1lMkRqaDl5RGYwVUdOcldWSWRsVnhHOVpGU1Jrb1JiNVdrazN6UlFLWEE2RVpFdnAxUkMwbS1OT0E5TlZvVlJqX1NwbHBhbV9MZlJXekRzWVFQWThUeTY3ak85MmZxSWpwQzVobmR1Vm9peU8zNmtTQ0FaNy1neFNtLUlvU3ROVWZ3NDFZTGhnU254QjJBb3VWZGtEdUNLaTVPakpZV0NFRUJFV2QxcEF3QnJtMVdYV1UxcTZRQmw5eER6QzJPaFBQcC1aYVFJZzljb1lONnBIZ0tJMV9kRWpLNFNRZnh5dGE2WGNBZnhvRXI1T0NRLXRCZmg0aVJDTkNwckhZaTlNTW5jUUhfM1cxNlVRcWZMaUR3Q21KUnZBT2ZRb2d6U3VkZ0JXZVhEeHp2NU8waVNrOFhiTUlWcURLVVZUaTZIRWlVeGxWZWxuU1pKNTFrYjBIX2R2cUJfZDdSMVdfV252Vll6ZDNURF9BNVZaSFc0NDJsdTRHbXBkWG5XUkRPaGFGTU10S0g2YnpMLUl0RG9hTGhzMUg0R0QwXzNjM05sd1FxVWd2RGZXMkEtQmRrTGM2RTRBTDhpWFVqaTVnVTlOVTl6ZFJDS090YVlGOHRjNXF0SkIyR29fUkllUHNEYkNnc0NKYlJRUlNXbGs3OEExdVFacGo4TDZHYWgxZWxnaXg1MG5mSjFZaEI2ZTlRdDdQSURmMjFuU1ROcVRqSHdubGpxS3BCZ2tkQmh6LUx3Vm82MXB6eU9MVG1xR2RoVQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-E10CC10944CEDD",
+      "level": "review",
+      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+      "published_at": "2026-12-22T14:38:51Z",
       "countries": [
         "Iran",
-        "Kuwait"
-      ],
-      "category": "security",
-      "topic": "missile",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHhQcjJuZi1vVlg2M0F3R1AxWlV2UHBHcmpfX1dseGdCX01jdk1KRWtaV2xFZ3lzTEtRY2xjaDdDWEM2Z2dsUUhwX1plZ0o5TzVUb2pQN0lOemxyWVlTOTRSRFFFV2dwdUgtSHpjMThOcklwR1ptSXFrbElVYWNaZDY4Z3A4LVRNeDRhSk55VTJmYTNhWF9ITzdNcnB2TV9BemtiYzQyalpscWE2aFIyeFd3WUVVZw?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-E85C3871C5DF15",
-      "level": "review",
-      "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-      "published_at": "2026-12-22T07:02:18Z",
-      "countries": [
-        "Israel"
+        "Iraq"
       ],
       "category": "security",
       "topic": "regional",
@@ -59,15 +88,17 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Al Jazeera RSS",
-          "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [],
-  "critical_count": 0,
+  "new_alert_ids": [
+    "GF-5E2FE04AC23E49"
+  ],
+  "critical_count": 1,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
