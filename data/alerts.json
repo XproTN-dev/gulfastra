@@ -1,101 +1,124 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T19:29:32.929286Z",
+  "generated_at": "2026-12-22T01:49:34.682515Z",
   "alerts": [
     {
-      "id": "GF-811DAE2FC58695",
+      "id": "GF-D20294E792CBDD",
       "level": "review",
-      "title": "مسؤول أميركي: واشنطن نفذت هجوماً في العراق استهدف عناصر إيرانية - صحيفة سبق الإلكترونية",
-      "published_at": "2026-12-21T19:10:00Z",
+      "title": "Iran claims missile strike on US-linked Patriot defence system at Kuwait air base - The Times of India",
+      "published_at": "2026-12-22T01:45:00Z",
       "countries": [
         "Iran",
-        "Iraq"
+        "Kuwait"
       ],
       "category": "security",
-      "topic": "regional",
+      "topic": "missile",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "صحيفة سبق الإلكترونية",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXSGFoM1pMOFJoQmlYSVh2SmFHTDNJdktYcm5wM3JNNEMzeER2S2NJWThfSnljTXd5X045a1QwRlZpX0ExdWVv?oc=5"
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNa2Z5Zmh4bC1Rc0Jobi1yU2w1azAzMjJYdXZXZlZpT1VSeWdfUmxqNmNvN0pMOUlzdzFZWWhlbFMzMUFoZVdENXg1cVZESm9kUFhxaHVzQUNFV1lIOXlJMmxuYUQ3bEtSQVFCWmdhdTVYV0tCcU5fR1hxeFhKdDhsSzdVMTJzVGRkSFItaFhneHdjUDYzdHVJa0pCX0JWZ1JCTEhIZUlOSnZmQmJiM2wyMy1GOUQyZFlsbDdUeTZ2aW1qZkxZV2hYTndnSVBJRjhUcVdoaGI5X0ltNFdpbHZPUGZaRXlBanBDWHRMeFF4MEVYUEViMGQxOGhXeXFsbXJvckV5YTdBNnVpOTVaSVhaZ0k0YVJRVll3VUtuaW9vYTNuamdoa3JJX1VvdG9Db0s0eGVnWnR5UUVkQldtVy1VZl9fSQ?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-3209908AD1EEDE",
+      "id": "GF-A4C44B7A02E6C4",
       "level": "review",
-      "title": "4 قتلى أغلبهم إيرانيون في هجوم جنوبي العراق.. وحديث عن ضربة أميركية - العربي الجديد",
-      "published_at": "2026-12-21T19:05:41Z",
-      "countries": [
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "العربي الجديد",
-          "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPa2lzQ3NKRFlEVTlwYVRCWmFZcnl1RFIwXzF4aF9XQ1ZsRlQzdzZDWVc0d2U0ekFqd3pTUXhYcTJxWGN2aGQ5SGplLUh5Tmo2bVBfdGRDX1BHUVc3dHF1RXd5TXRZejV5Vktubml5aExMd1NLM3BPajlCWHEtSjZLVWdIZUFlNGQtSkZjMldnNGNrVkVkRFFiMk1PWXVWbDRodWZPMzBTNUpDSy1JaWMwSktOczBoRHZtaFRWblQxYzY0S1VSYVVpcmhreGN6eUttVW90WUg5NWNCdUw2aXVFZGpGR1NLc2VEYlNYcV80NnBVMGtia014dDZsOXowcldXbHp1eHhnYlpQOHFfc09sVUtwOVlyZ3dJcUY3X1I1STR4ZjFlNV9zazZ3S1cxY0p1S29KV1lMQVppVGo4VG9NclNXMXpTRWtLdXI3T3FYd0tvWEpGSzFMNmFCa1FZTkRLa0NhaUVkUmd6WGJydFNiZnkzWVExWjFKSDlZLVRZOGh5aHhjazd3YVVzVm9oUWFPMVJOZXotV1FfRWZ5SVE5eHVLVlY4c05hV0J5X3A2eXRicGh5V0dKVkVwZWxfYkRkZTctanEyZnZRYzFVcjcxcV9VM1ZKR2FEaDRIZHhxOG43RGxFTXZoM1FkcTdNalYyWjVEVjBHb1BsRFZ5azF3NEp5d9IBiARBVV95cUxQWGpnR0cxcjlKQVdqbUp1a0VNSzFsc25ULWJfSEp6ZEdDM09OSnk0LTdkcFhSZHNwejVVaVRULVBpQXRQRGxKT0NmZDQ5LW1TWTV6QWlfdy1xY0tXVzlPZVAtVnZ4RDl6ZkRWVkU3VGJpaFdSMXViQ1BKNGVnLUhocGFMQWRTUWlXOFZ6RlZDRl9RaHpYdDFhdTRCTXpXOTZqUmprRFMtQlJQNnZmMWtBQzVWQTlmaktweElyNk1XWkVmd1RiTnNSNTBXZUNmOHpIb0pSMjI1TDRIWjRuOUNxTEVlQUQ0MXhFSkN2VWtWUWRBOUlHREhfaHN0NnhNLWp4XzNoVVJvSnBScU8tcU1Pay1NZWhDNFk2aDFKdGdreHBweWlTR1FFNl9VU0JOeU1YX09sYzVvU0pWeExpaDhQbFNaM0xDbnpZVDhpRldROXE1emk0bUpUaFR6d0ctd3RKSEl6b1c2NVRhOUhJdkYzT0JOcDZiaWRUUUQ5eVBoYTktZFE1THZyT0NnQk11YVd3T2dTUWVMc19JQnNUc1VKZUdPcWY1Vjk2MFJ0Q08yVWxsNUpNT3JSb18xd3pKMFJnaGd2V00wX0Z1Y2V6amszeEV0dksxMTEwb2F1bG5obTljc2NhN05YYjhSX1k3dFdfT05Sa1lIbjB0RnlLQTBrMWtSWXFwaUpO?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-7F04BC8A3283C2",
-      "level": "review",
-      "title": "أكسيوس: الجيش الأمريكي نفذ الهجوم على سيارة في جنوب العراق واستهدف عناصر إيرانية - البوابة نيوز",
-      "published_at": "2026-12-21T18:40:00Z",
+      "title": "Iran Claims Missile Strike On US Military Base In Kuwait - Outlook India",
+      "published_at": "2026-12-22T01:30:57Z",
       "countries": [
         "Iran",
-        "Iraq"
+        "Kuwait"
       ],
       "category": "security",
-      "topic": "regional",
+      "topic": "missile",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "البوابة نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fSnhSMS1TZFUyMjdsUmZoMG12QjIyRnloWWdRZkFyVjVNM1RiTFRhaDhxWHVZeEZ3ejA5cTZyZ0J3WWJpR19xQm8xSDY?oc=5"
+          "name": "Outlook India",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0c2UmhpdE52SXNtZ0pLN0lWM1JJejRUZFZDWm95dHM4bTFTdWJfREIzN2pyT2tERjJYd2pnXzNxWHNqVVl1ZnlHQmNwM2lqZmhqc2gzRmhCR0Q0SlNhVTdzSlVCWXNSb1VxVXVZN2RPc21UdTRRSk5YdmdoajUxdU9ZY1JhNDRWSm8wT1V4dVFmOXpDaXR3SGZHZTBEVDh60gGuAUFVX3lxTE93SnZsaXVhYVVNcUhYQzN6YmpCY0VrQUxSN2pwTDV1OE5kT00xZ0pYT0N4Y2hmd0ZmY0ExazdEOHRuNkRmTGpkYlktLUt5cVhmdVE2RmxXYXE3OXJDbFhFN2pyVFotQ2ZjTzFyZlZIV0dnNTdDMjlqQWdnOGJRMXY5Y3lxRU1jU0lrNWtNNGlrRTNvSTFIU2ZpMllKQU5EdUpRQjduS0FfaWFpQm1ydw?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-E76821149C9042",
+      "id": "GF-4E825F23C2ED79",
       "level": "review",
-      "title": "أنباء عن مقتل إيرانيين بهجوم مسيرة جنوب العراق - الشرق الأوسط",
-      "published_at": "2026-12-21T18:17:44Z",
+      "title": "الحرس الثوري الإيراني: انفجار هائل في ناقلتي نفط مخالفتين قرب مضيق هرمز - المصري اليوم",
+      "published_at": "2026-12-22T01:20:00Z",
       "countries": [
-        "Iraq"
+        "Iran"
       ],
       "category": "security",
-      "topic": "drone",
+      "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "الشرق الأوسط",
-          "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxNOGQ4YWZ4Uk9jNDVsMk83ZXdqMHpZSG5qaVdrWGVjWVpXM3dTU2xPWVVHX3VIUkQydmxfNjZ0cDF4TUVtemthSVFfV1A1dnlKWEdXbEEyQzM0MnFYd1pjR3hnU29MWnlxTTk2Q2E0N1l3NFpPamhHb1dNV1drRUZUbHlRVk5YMTlPZGQ5WG1WQ29ZSGtwTmhubTBEM3FWZm5vVDJNdVVsYlRSZ2RvN2RCaGtrSmJpUW5tOEMzZGJaZHo3dUpfVkNwdkhSVm1sbVRtanh4ZERRdTB0X3duNjlrTnd0MlVJeGdhMHl4UE5VckFEbE9vYkIzYWRRSTFrQ2xKb3NBcFpITjJ0QklZMWcyWWdBeUlsbTVzbEp2dFZ5LWduejhhQVE4ck1nUnVKc3poLWVVaERXUkhDOFQ0R29oQW5tLUNkakRJUFF1VV9sNlVjRVJSTTN6Q0R0Wm9HMXh1Q3FrTWh6aTQtMl8tNTNLZzFCVmFtVk5mdU1jWnJWMDlkeWRIM0V5b3h5Smd2V1NTZ05TUWtoMDRTQzByaXNNVmJpelNCZ0M2YzExbkp4a0hZR0RZajZyc2FBV1dISVRETGNqbHpaWnlUV1hWd3JhQkpGeXQxTXBteVBRbWY1cEpibkJvVDlYOHYtZ2wzOFJBM1JGV05vb1pXUWt4bzk0TzBqdzdyWS03NlhKYUhwZ3FGeC1SMUhtOVFoVDltNUhYR0taeWpfRUJfRzBtU3RfM2VRajBvenl1ekNrc0ctVDJfSTVNOS1J?oc=5"
+          "name": "المصري اليوم",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80RWE1WS1aV25ySFg3d01vb0lCaVpfWVVlNlF4TXctR0JRWTUzYzkyLUFVaExUSUJOeVdKaG03alhjZjY1VDQyemxET2hmZXY2Qnpmek9GcnZoM3RCR3B3?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-7A2030F0CA62CC",
+      "id": "GF-895889214C2CF5",
       "level": "review",
-      "title": "مسؤول أميركي: واشنطن وراء انفجار العراق ومقتل 4 أشخاص بينهم إيرانيان - Iran International",
-      "published_at": "2026-12-21T18:11:46Z",
+      "title": "Iran’s IRGC claims strike on US Patriot missile defence system at Kuwait military base | Hindustan Times - Hindustan Times",
+      "published_at": "2026-12-22T00:23:49Z",
       "countries": [
         "Iran",
-        "Iraq"
+        "Kuwait"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1kwdUtmNzc3NXo4a1YtVWJUNkxZdWZnRTNCQjdWaWt6bVdkNDVYR1FYdlJXYUR3MlVuM2JwMzhSS2RBYUdHajZPUkItWS14R2ctSkxWWmZKaFQtZXlRSDJ1Y1hLbzJBWlp1MXVZeDBNUXp3YU1IQ2dTUkRHRDdxY3NqM1hSbkZDRVlJQmVpVkFhNm9HY0dxc2VXYWduWGhFUFhqaC1DeUJzSUJ5U0sxaXk5aF9aOC0yOGFfc09QREhjelBBZklRLUdCSXcxRjVxTF9LMlhYakpqQk1lNy1FRjF1cUpiMEI5azF2b9IB8gFBVV95cUxQdXhiVk5SMHpHNjJyRENFakRFWEFpZEU4bzFIOXpFbGdVZUE1bWpvR2xvWl9BejRkUnhlTGZYdTk2c2gwWlk2VW5Xbzc2eTc5eVZmY3ViWkg4S2ZVY3BsSllOTVN0dVhsaHIxSURPZnBadDRDbkJ4dnlvTzkwLTFKcmVZcVhZT1ZzdG9YdmdwUkxoSzQ2ajBJX3Z2T3BaTnhRN3RUT0t1SkhacTJIQWNPMi1OVmpObFk1bE9yUnhVbWxzempVeGlPZXRTeUw4Y0E0MDdmMThEVG8ybDNyaVBpVHpndGVCT2VqUms0cXNod0Vjdw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-4C322361FB3978",
+      "level": "review",
+      "title": "Iran claims it struck US missile defence site at Kuwait's Ali Al Salem base - India Today",
+      "published_at": "2026-12-22T00:11:09Z",
+      "countries": [
+        "Iran",
+        "Kuwait"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckthcnpkWGIzRC13ckdhXzJaNFp0ajJjU3M0YURyTWk3RkUwVktNWHlZYmdWeGlVdTctNTUyTHdlWEdTUzZaVzNCd09oeFJPRER1QWdfQWk1NG9ERldjU1U4NFhkY05JQm9kOHNwZk9zcThsRUtub09EOXREV2k1VFZsZUFnY3gxMWtpNFhVdExGX1pMT3NCMERqZFBOMkNSSTY2VTVkV3daQkVlQTI1T1hHUGhQdVFYTWRqaUxNakY3QkJjT2xtWjVfbkFHY0VfOVR6VXZvZVliWktEOHI2M0ZHWdIB6AFBVV95cUxPVW1FY0pIcGJHeTNRSHpfZ2JVME9ndWY2dEs1N1R1LXFpOVRVckcwTnZESDJTYzc2UGpNeHRlMndEUHBxcklHMmo0a0t4aFF5bVp6cGVyU2huaXFuVDV5MHlUYTY3bTcySVFXeHJnbGI2cksyZC1RLWRKQXRTcHI1dHZEcy1CVlR1SU1Va1I4SjRXa3FlR1ZKVkZkbUtNNk9aSnVOU2JYc2pYZkNoeFBGRmlmekRzUENYd09GeHhabVYwbml1aTFmWW9PdG9pRkg3c0xYNmRXcFNuQjZjRGVmRncyUndwRDRB?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-84061400E5ADBB",
+      "level": "review",
+      "title": "الحرس الثوري: استهدفنا قاعدة علي السالم في الكويت رداً على الهجوم الأمريكي على جاسك - Iran International",
+      "published_at": "2026-12-22T00:06:40Z",
+      "countries": [
+        "Iran",
+        "Kuwait"
       ],
       "category": "security",
       "topic": "regional",
@@ -104,158 +127,72 @@
       "source_urls": [
         {
           "name": "Iran International",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iM3dxNGVNcFJ4a1VNRmlNeWlXeURiRHREN3J6UjFhZnh3M1A1VFFnRVpqZ0tjWUI5MkM1QzJ6amFvT2NqV3JTYWZTTFVMVnB6blE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yeTdBRmlJUmVQT1ZhcktCLUNpQ1pwU0psLUJsSFBBTWlGeFVFVEZWcnNzMXVlVTVjblFzNzBqWjVMZk5SOFRrVFhYT1VBbDhOaFE?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-EDA4C247F2F3EF",
+      "id": "GF-60027A0667AE88",
       "level": "review",
-      "title": "«أكسيوس»: أمريكا نفذت هجوماً في العراق استهدف «عناصر إيرانية» - صحيفة الخليج",
-      "published_at": "2026-12-21T18:06:04Z",
-      "countries": [
-        "Iran",
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "صحيفة الخليج",
-          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNYXZQU2ZUNmFUM0dENmJkd0QwTUVMcV95WUJIUmM0VmNIZEFBUjVpME5pbWlFeGtGSFpsczFjYlRTVnU1eUlEa1NkampvdlRRNmpla1NuVTBKaWNxVFBoSkdVQW5mQ0ZPY0NFZXVSSFpkNmktUXdIVUI3Skx5bWJDSVRHeUIxNkdlWno4U2wxbHRNeGZsLWRvem5yeGR3ejdWdFNZZ3lPbnZtSHhMS3dIWElVci1yVEFfeWxoank2NGZzdUhnRFBMc2NldzVZNGRlMnVfVDlUSEFTSi10a1BGaWFPRTdpZWl1N0NCSWlXdGhLZ3B1dGxXbzZXOHhlcDhyWXVvN1hVd3NtYXI1SkFtcXFCLWlRbW5LYnhvUWtaejUwRF92R2gyMWVDWG0xS2J3ejJfZTYtTVZzaE9jQUJDZVVsWmRXa0pOcmI5M29yd2Q1X0RpRTk0N3NDMkpKdVp6S2EzZDhpLThOU1QxZmZzUzB2T0Fnc2pkS2tOZTFGTkFLWXN4LUFqWktDTVhQYUZiT0R2SmVlZmxrX3lJTXVOWHJGM3hXSWpZd0FUUUtta0dRQjVDbjFqeDhwZXpGOVRIc2dpT2pNUlJGeDVXM1YtWlJNSlN3Q19HaVVoQnZYS1VxeXRfdER2TnFhYm4xeWhpN3NaRjNFdHVXRThXVE1CSmJiR2syYVR0UktNb3pOMm41Wmp2ZUhxZ0xoMlJicnRGT3BfTHhucFBPUXQ4VEczTC02eFNoWlYwVUt3?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-B5272D8AE6A5B5",
-      "level": "review",
-      "title": "عاجل| أكسيوس: أمريكا نفذت هجوما في العراق استهدف عناصر إيرانية - إرم نيوز",
-      "published_at": "2026-12-21T18:01:47Z",
-      "countries": [
-        "Iran",
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "إرم نيوز",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16clU4eWF2enkwMmpOd2RkWFhySWt6Y2w0T1NhNnpZX2gtcDRON3RwTXJQZm9yRDZFR0xKZGp4TC1KRms5aGNBbnZGVTRLTTJRODhzZ3E0VWpYR3Fh?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-D182E47BAC1E2C",
-      "level": "review",
-      "title": "أربعة قتلى ومصاب في انفجار سيارة جنوبي العراق - العربي الجديد",
-      "published_at": "2026-12-21T18:00:08Z",
-      "countries": [
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "العربي الجديد",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNbFhrOG9ZRzJtaUR4RTktSlczeVVRSDRtR21kYmhIS3ZZY2pjTXhmUTJHSENJM2VVUFVKSnZfVlVCWTR3dXFWNjZrU1MxNGlVdVE4RXF2cV9hcVR3b1NVR0NMQ3BzWHlYazdlWG1tR0lMaUlSMDJ3WF93cWwwWm9CVzA0RzZYYVVFZjExTklfRUtib2FUR09wWTlURVpSbXlFX3dIdXVHWHhrQnplSjVsTnJYR21fSjZCMF9xSU1pZTNDeUNBbXVuelZ2LXpzTzJ2SktPTE13dXFuYkVmRzlvalhLRlhpaG1WTWlsWDgyMUkxbFJmZ2ZHUzg4RC16dzhCUmRtU2NnREhJUkRLRV9BSHpoUGlPTkoyVGFoMGQtOUtVU0doTFMzTzdWd2t0QXFlX3Ezd2k5LXN4LW5WUmF3S0JjSlFWYjVhSF9MSXJ4V29ZOXF6ZGsxTmJwNkhDcmprRzRFNFVOLVJ6WURmTldKZTlGZ0FBVUNVZDV0RG5LNWtfSkg20gGKA0FVX3lxTE90MEJIcGdTRXZTamJXRTFHODVlSFA4VDQzZzFfQkFlRFZ2QlVQenF6SGVTVkszMTJ0akpBVVJfR2F6NGNMZ25uVW8zbXNpR0h3MDY2bmNnWXFyUjVYX0RPNkxtR1d2d3FYYzJvYjRvOEdHZVRPeHFmUWFRM2FlSXJzaXVxanlXV1pnZXNOdzRrOHBLelh6SUpTNk9fTkozZDhlSXpEVzZDUklQdFVxZUQ3bmtEaU1oZWt5c0syM2g2MEp2enV0YmZsT19UNTBPYUFNM1Z1emRqeTYyS2tMQWkwWnQ4cExSd2twX1BNbXZ6VVU3UEYxMG9vSFUyemt4NHhOZHlIMzN2VUMzRDAzUDFtQktaVG9SaTdWSWVxRS11clRSWjgtUzNGRDh1aFphd1lkcnl1WGptcGNHcFo4WUtvNUJnLWYtd3lVOW5xellXa0JUZENRV2JVcG5DbkhjRjJQT3FucmFpYVU5VFlxZjRRd3hqT2x5cmZrR2pHSkxFSFQ2VlU4VnhzckE?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-1665632DEDFB6B",
-      "level": "review",
-      "title": "أكسيوس: أمريكا نفذت هجوما في العراق استهدف عناصر إيرانية - Reuters",
-      "published_at": "2026-12-21T17:57:01Z",
-      "countries": [
-        "Iran",
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1INnhEeUhaNkJpUFgzZEdyWl9YNDhTc0lOTUdsWDdTalBIenptYzAwZDhaWDhjQW1zMTFBOXN0dmp1MXZfbGFwTDE1cF92M1ZfV3plbDJkNFFsZTgzSkRYOFZ2STNrQlY3WWFRVDIzcTZoc3lGa0F0Z0xqbw?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-B661E8003165A6",
-      "level": "review",
-      "title": "أكسيوس: أميركا نفذت هجوما في العراق استهدف عناصر إيرانية - Elnashra",
-      "published_at": "2026-12-21T17:51:09Z",
-      "countries": [
-        "Iran",
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Elnashra",
-          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNbmRXNXBiYXZzdTRJaGpXV1RhZWtnMkw3dFdkUms1RjU5Y0JJZGFFc0RzUHkxRHpMTXFfWUFZQ1p0SnBndTlrRTRDeGQ3OXY5eTRhbUtMQTBNbDl0SFNrQzU3dmh4WU0xa09UUnRsZFhQRnpVYmx6MDBsSnl0djBnU2R1aDJWdG5lZ01NNS1sc2dqQ0FvWC1Db1JUT0N4aXZWb3ZzY2NzVG5YNlh4OGdIMGthMS14azFCcVoxMlhxZGZNV0ZGeERWTTJ2bzN2MVhIV2NRSTU3YXVjR1l3a19sT1FUcFpnVl9IVGNrMWl5ank3enh3TndJR21mbDVMbjNlOVB0aXdka0dqSVhjanFoU1hUckhTcElZRjFtOExrNGtheW5oa1BjeHMtVHJNeTEyVFJCS3FKUjhDYWtLd1pZcVF6R3lTUFIyVkM4aVNibEZ4MWtXMDZtSXNieWtYRjRCaVdyZEQtaUVwLWNtN1luU3ZLWGNrYlN6bGxIYndtV29lWHU3RVI2ME5YU0NvVExCNkxzYmlxMmNjeWNTT3VvMWVDXzRaX3NhQ2xMRVdJcmpDVEc4d0RZ?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-68FDC0AFC7393C",
-      "level": "review",
-      "title": "مقتل إيرانيين في العراق جراء هجوم بطائرة مسيرة استهدف مركبتهما - النجاح الإخباري",
-      "published_at": "2026-12-21T17:38:07Z",
-      "countries": [
-        "Iraq"
-      ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 2,
-      "source_urls": [
-        {
-          "name": "النجاح الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50RkEzU1BaR3E5U1RJT2JleVBuLWFuZEpybGd6ZE1CNXJ4OVdreDNjLWFWMlppUkpFQTZ1M0dhbEZaS3FuVGg4MjhaeWcydks2RVo1azFjU0ZXOUk0c09BYjhXUjRpS2luS1E?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-F48BD373CBFAAC",
-      "level": "review",
-      "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
-      "published_at": "2026-12-21T17:36:31Z",
+      "title": "الحرس الثورى الإيرانى يعلن انفجار وحريق ناقلتى نفط إثر اصطدامهما بألغام بحرية فى مضيق هرمز - اليوم السابع",
+      "published_at": "2026-12-22T00:00:00Z",
       "countries": [
         "Iran"
       ],
       "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOVExkM0lDT2FFcHlJdVBEMEExUEpVYzA1VjczOUZCbWQwcXNoSGJfd2FkRzBNdDIzM0RGV1BneFVMTE04d3FsanJBb19RMFl1MFJQZ1o2UWxaTGFRS05QM0NacWRkTzQwTExia1VKV3IzM3c0dHRHVHRHNzM5TXJXRWFYLUF0aHB0VzR3Zm92UGpFZlpyRThSb01ORTJOSjkzbWd3aEVxSVBOSzdkUlh2VkhhS2p5bHBuNGZZU2J3bW05amVwV1BzTDM1RUNrTnFCUTI2cXZiOC1iT29qTDMxcWhJT0p2NDBvbHVFc1JENkhtOG5LQzB4Wk1KcE5GYU5xS1RHMGhQZ3p6eDJqLXFYR1NDVUEzOWd5b3lSR1c0RzdQVlRpTENMMG1Fcm9PSTNRNURBUnB2SWk2bGRYdTR0Mi02VEczOE9LZmxYRHhxSEU3Sl96Y3NOdGJVVXF5cnV6VHlXQ3ZPaHF1Y1kycGFoN2JDYWdSb0NERmFDY3dTelNKWjh0eUJVV3dYekF1QThOTTNwWUtsMUVNTy1adDVZQ0ZIdkJEbnhaa1JvNVRXZGRzNHRZanpENzZzOG9iamtYaUx6alNvOTJxUTR3TVlNYXNINF9UR3NWeXFndE82Wk1sWV9rVFpaRjBMc1RzV0FkenBiVDdJbTRVdjNJU2VSM2NlcEszbEZhYXJVSVZCZGNtYmdzdVBkNkJIRzJhYmvSAZoEQVVfeXFMTWRjekd5Wk0xcVVCYUJXVGNEZ1hVeGN2S1AybHBmMFVmTTVKRE1tT05DUEFwU2pWeUZQR0dWVHh0M253azA2M0poeW5GMlZZd3lRUWNROVA4TEpoRFVKbmZIRy1qdF94Z09IUXBZTFZMV1h1dDkyTlNJMFpsMUJ5dWlCZ3luUXZ3NmRJSmpvUjM0NndXdUFaSjF6b3Z5R3YyX3F3TGVjZEdTWWFUelYzLVgtbHpKUVZRRFc1MFN1akR6cHVmUkVuQmNKSDRwQWxyRzBMS2NOTGNTNm14aFoyM0ljRFNDTERjeUFKTlduMEtkcTBsam1xeUNlckRBbEhjV0NkMm9FYnMwcW5WN18yTGJ0cnEzZWV6WU9IV3Y1ZGhsblRULXF0VW1PSVdFZnRsUXN6eVBfV3VMUkN1TTZCMUdJMk8tdFp2aDI4RzYxRlZjeXFFR0JaOEtpTGt1NWhVMkVDMjhIMEJwT2plYUt4LUFsSmJ1WG1CZlV2YzdsNlJYdTlSRmFLUFF1ODRSengxMWl2X0YwNXNXMWhCd01sd1NqaFBuNEd0ZGdZUjZJdE1pMUlBR3NDR19zMklmNTRBaWtwcFBKNmJpdUJrbU5BUUtrRGRtSUhNWk9vSVVmRE12VXl2RWh6UnIzdnBmY3lWdk9IZGxBNVgzaVA0QnQ1d2F3YkRvR3J5aUhPa3Q5RWRyYXhuYktrZTdNQQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-2859750B1D5FE0",
+      "level": "review",
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "published_at": "2026-12-22T00:00:00Z",
+      "countries": [
+        "Iran",
+        "Iraq",
+        "Kuwait"
+      ],
+      "category": "security",
       "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5"
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-507B07FA18A571",
+      "level": "review",
+      "title": "كتائب حزب الله تتهم أمريكا بمقتل 4 أشخاص في هجوم جنوب العراق - Masrawy",
+      "published_at": "2026-12-21T23:52:02Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Masrawy",
+          "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPU2RYc0lQc0ZvMEpYNkE5Vld2ZmxHNnBpc3JobXVKa0JTVXo4UE1SblRBNEJkTF9wbExYZG9VMUItM0hZTS1UZGtwTzV2MVluaVEzNExRUE5sRlMxWU9qOUpPSVNkVXpWSUN5b1A1TEdISUtxeW1BZ2VzOVZtWnpwTzY0MzlRZFlxM3RCN2sxS2FIWERsUlZwZmpJMWFfX1JxTklMUEJoaGlrRzRQX2NUaEl4MFV1YmpzbTBBM0JSbktGUEZVZXZ6bEdudDk5Y2hlQXJhSzBkM0o3T0FtblhxTS1hc2R5a3J0MG9QNG5OZnJxNWhUZ3dRZGk1VXRpdTZRZWZTY3FqdVNDM08xYWlHSEttNi1rQ2pDeXJhbnBPUnZMdVczc1FZekMtY0RBMlpzWkhUWHJpWFBtbmpLQUxXODlfR2pFUzRfdGs1cVl1S2ZtdnE2cS1xQ1UyWmZZSTVkSEVCdFFkcmg1NVNvRXdSZjlXVUNnaVVpWEplV2htUzVCeHZNekNJZm5iTVZBNU44RHVoVWhvZmZOUXFJUU1vd1BPbUtHMTdzMm1aMi15blE3VXEycFRZTlBWckw4dnNXZkZ3X2JZYmFTV3B2SWxpSWlnZ19UWndJNVpHbk0tRE5McmVFaTlLbGZrMzFHZWwxS0MyQmNZQkdtbVBDREJOb0tEeW1nWmhBaGRtQ0JlTzDSAZYEQVVfeXFMTk5xekltci1xa0psSnh0Mi1BZHFwZ3hCY3Y5STRaS3VEWHo1aEVSZ3hGcUV4amxSNWg4THpudnp0b0RyeUI5aTAtbGJsR2dmckdwYkEyVS1tZ2tkNURNLTlLaU9xOVlBR0x3S3duVS1ZMURYTURwZFpGTVN2WmNVTVgwNnYxeW9nbVNhTTNyV0dINVE3VXc5Y0JWU2hROFF3OEQwTjNoVVMwZ1FHMHhWb2JRWE9kSGRjX0tiNVlxV2IyMWlIREJYd3lBWjZzRWIzVDZCRG1YQUR5elRpcGUydjloUXFoaDVabDJ2bGVnRVpJSng5OWV5WE5CSVJfU0x4Tnd1NW1tOFJ1QWNJSHN1YXZabW5JU2RXa25PUHFZQ1E0MUFpd1Q2QTg1TkZ6S2F1bmk0dDhWUi02Y1lXNWNQNDNxOVFCbHJ2WUZNbnVuQzFMeWtVTlB4QW4xZy1yT2dkb3dCSzFVX1E4WF9OX21OclAxeGFyR1J0WnhyaFhpRnpmS2lVZWkzWGpTUzJLQl94dDNxTGNMWmZDWkxGb1JCRW5FNjVFaDZrYjgzSExELWM0MTBRTWtUUXRid2t1V2NlbHlJVjhFdFdLZkNaWFB4c0JEWGpfekxmSmxGMGZibDRPUFpZUUlEcTRlbGs4ZTJFNnljUW9fbXVqUDhPUDJ2M2x6X2Rxd19FSmJ1RmZacnhDejN6U253?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
