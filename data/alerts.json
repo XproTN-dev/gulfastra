@@ -1,23 +1,44 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T15:15:38.687854Z",
+  "generated_at": "2026-12-23T20:46:46.150467Z",
   "alerts": [
     {
-      "id": "GF-5F9E79586E650C",
+      "id": "GF-E086FE2F3E2C62",
       "level": "review",
-      "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "published_at": "2026-12-23T14:22:17Z",
+      "title": "التحالف: إحباط هجوم بـ4 طائرات مسيرة حوثية استهدفت منطقة الرياض - رؤيا الإخباري",
+      "published_at": "2026-12-23T20:09:48Z",
       "countries": [
-        "Iran"
+        "Saudi"
       ],
       "category": "security",
-      "topic": "regional",
+      "topic": "drone",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "The Guardian · Middle East",
-          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+          "name": "رؤيا الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FeHJaNVZSTDZXRDVGWHI4MFJZRU9OVGFFdkVWSjZmSHctZi1ScUVkeVdVbTJDczRERDhyVTVQdFlEUjc3ekE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-AE31A2CE2AFF83",
+      "level": "review",
+      "title": "ألغام بحرية تشعل التوتر في مضيق هرمز.. إيران تعلن انفجار 4 ناقلات نفط جديدة - صدى البلد",
+      "published_at": "2026-12-23T19:35:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 2,
+      "source_urls": [
+        {
+          "name": "صدى البلد",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIZlp6dmhZVTdSUUhzbHNIbFp3cnhHdmhKRzFSLTBKN1FpMkV5Y2prT2s1OVByVjg4U2dIRVloS1VtZ0ZDRE40?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
