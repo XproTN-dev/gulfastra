@@ -1,7 +1,117 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T21:12:37.136451Z",
-  "alerts": [],
+  "generated_at": "2026-12-23T01:27:42.875265Z",
+  "alerts": [
+    {
+      "id": "GF-4A375598B219A0",
+      "level": "review",
+      "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+      "published_at": "2026-12-23T00:39:40Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "© Nathan Howard, Reuters",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-20EE0BF1580ADC",
+      "level": "review",
+      "title": "Iran blames US for Iraq drone strike that killed 4, including 3 Iranians - fox42kptm.com",
+      "published_at": "2026-12-23T00:00:00Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "drone",
+      "outlet_count": 1,
+      "article_count": 18,
+      "source_urls": [
+        {
+          "name": "fox42kptm.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPZ0dzdWhYNGtXcjh0V284S0s1U0dJVHNiUzNyVjIxejBOaEh3Zks4Uk1OeUp0U2JLbGhXOFd0bEFyZ29zeEd0WmJ3Q0k4WjNtaTE1VFJxdHRob0lHRzlrUFNWZlRCeTRndGZzTHBlblVENnpMU19KVDRZNFVXMksxRzc5UVVId1JXckdUYzl1VE1oRFJPYzZhX084RlRkeFN5TWEwSTZRM20yU2wwcGF6cUpCajJvcmhOOG9GS3NwcWZ2TzZaLVBlSXhBMVMxNUttOHFQTFlIZ0ZJbkUwb1NlaV9UVmxYWWVtam5XNktiVGhaNVpTaW0xdUl0WXo4VTg2cWlkY1VKVWZyWkhXMWxUa3plam9XanlxZ0E5S3pjN3cwX1lKZjdaUXNKalNvV0x1eWhhc1RRLXNwS0w1anN3TERGUnFZb2hGOWxXUHRneXAtN01ZN2RvWlI2QjQyV0hIMXZsN2FZeTE0UQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-761A2D1605F225",
+      "level": "review",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "published_at": "2026-12-23T00:00:00Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-B81EE672EC5E5E",
+      "level": "review",
+      "title": "طهران تتهم واشنطن بقتل ثلاثة إيرانيين في العراق والحوثيون يعلنون استهداف منشآت للطاقة بالسعودية",
+      "published_at": "2026-12-22T23:57:43Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "© رويترز",
+          "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261222-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A3%D8%B1%D8%A7%D9%85%D9%83%D9%88-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-6725A360B70962",
+      "level": "review",
+      "title": "طهران تتهم واشنطن بقتل ثلاثة إيرانيين في العراق والحوثيون يعلنون استهداف منشآت للطاقة بالسعودية - France 24",
+      "published_at": "2026-12-22T23:57:00Z",
+      "countries": [
+        "Iran",
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxOSVE0TW5xdEoyR0NaQVZNVko4cll5bWpfNEVQOHBRUnlPOU9oVEIxa19Oc284SjQ1M1pNZHZVVWZVNlE3QUR1RkZsYUx1MFpvUVlacnN3Rmg0dHZJUUFwME1wZG5DaWlaY0VtZFE4aTluamk4VjFQVC1hZnpVYmRHX0hKaXphY0V2Tjl6OEM5dHdOX3hoNnd6ejdYakRnalM5amgtektHRVNFdHktNVRQUmk4MW5JcTIzdC05QW9uZVlPT1d3Mk9FR2p5TWZpRkdjS3ItTTVHRkFLd2p3QmItZXZwMVFiQlF5cG9URE9lZWVWOXVuMmVvTGJZQnRvQ0huYy1EcFZKdC0wZUxVT1pLdmFZWUV4WU5hWEVCajkyaXY3alhEeVZLSzA3enpYWWxKLUpMSFpPOV92alRhZnV2cUJxdjdsZHk2c2RfS19Id2ZtNVQxdFRiTFQ3MHVkM3BOT1lENWpIWDBVRkZWYkdYVU1XMVRYSWNLVHNPTHJoSk1QaW1yRy00NHA5NTRPbEdya29hQlU1dS1uWHdPMUxQQkdXdlhPN3I4a0RXejlBY0hYWUE5TWp4QjNjQmxVZm1KWE9fb0trRVBSUXJrSGN1Y1FVQVd6WDBUN0ttOXNLSWZCME0zbUprNzNhWGNkMFJXQkpoUmNHMHlvclFnazNtUTVPUWVsR1BYLXlBVHZQYzRGbVN0RlI5M0pfYmFzekgwNldpWkJRanljRnRXVGx5eDBnN0U0MXNxZ3IxNlZKZHRRLTBCaXFteldYU1VhN3Y2SjdMdlFLLXd0ZmhvenByenlVcmNkdUtQblIwdUhSbXpYNEc2S2c5d3FZeE52dVlDa3lQWW14NW9jdzRuRVRNdmwxX2R0NmdreDRfN3Z0Z3lMRWJUOTVUdEg3Vk14a2ZYWG52VEtNQ0IwbTd4UGxaZ0cySUlCNHVwSHdISlFwNkw3cU1ZWEEwdDcwVVNHTUtpRUhvS25nLWo0TmRVLW9WZ2xxOU05VzU1WXBYcTlLMUVadU0ybVZQVGZaemNNOF9MZTh1UDRqU0dGUWltUTVIYmFVSXZFZDhsTlZ1cnBqbGRxTEVsRHllR1JFcjJZOTNmMEZHRlhHM1VLYjU4YlNHQ1lBdDNFVXB3bWZUU09RWFliRE1KNkFtSXdzWkZ1Q1VpUWpmVnJMWTN0UmFybE8tYzQ5a2Y3TjF4cEJ0R1RkckRBZ2ZHLUozMDRremZTbVVpQnB1QVFDT1ZWWUptS0JBQnlla3F1LWE1R1lQSXdLSzl0VWtQNjI1OFp4bkdpcjEzaFJFbWFNNlZZOVRBNXhXcEZ4OWdYdkV3OUdUaWpNcEhiSjJBV3VkUWROZlF2aW1kNDFuT0FoQXg?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
