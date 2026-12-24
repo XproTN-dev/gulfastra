@@ -1,50 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T20:46:46.150467Z",
-  "alerts": [
-    {
-      "id": "GF-E086FE2F3E2C62",
-      "level": "review",
-      "title": "التحالف: إحباط هجوم بـ4 طائرات مسيرة حوثية استهدفت منطقة الرياض - رؤيا الإخباري",
-      "published_at": "2026-12-23T20:09:48Z",
-      "countries": [
-        "Saudi"
-      ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "رؤيا الإخباري",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5FeHJaNVZSTDZXRDVGWHI4MFJZRU9OVGFFdkVWSjZmSHctZi1ScUVkeVdVbTJDczRERDhyVTVQdFlEUjc3ekE?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-AE31A2CE2AFF83",
-      "level": "review",
-      "title": "ألغام بحرية تشعل التوتر في مضيق هرمز.. إيران تعلن انفجار 4 ناقلات نفط جديدة - صدى البلد",
-      "published_at": "2026-12-23T19:35:00Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 2,
-      "source_urls": [
-        {
-          "name": "صدى البلد",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIZlp6dmhZVTdSUUhzbHNIbFp3cnhHdmhKRzFSLTBKN1FpMkV5Y2prT2s1OVByVjg4U2dIRVloS1VtZ0ZDRE40?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    }
-  ],
+  "generated_at": "2026-12-24T00:57:28.824713Z",
+  "alerts": [],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
