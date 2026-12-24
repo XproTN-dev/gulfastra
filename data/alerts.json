@@ -1,7 +1,29 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T00:57:28.824713Z",
-  "alerts": [],
+  "generated_at": "2026-12-24T07:17:10.656228Z",
+  "alerts": [
+    {
+      "id": "GF-25BD9E759C65C5",
+      "level": "review",
+      "title": "التحالف يعترض صاروخا حوثيا استهدف شرق السعودية - مبتدا",
+      "published_at": "2026-12-24T05:45:54Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOTnN5MTg4MExFY0pSdE1BanFtcHVkdWlhQVlCak9wUWlqQXVuNFlpRUpJYzVhbFdGWWNPRTNNU0I3SWM3Rmg1bzBwakY3bDI2cnNubVJRd2czaWFPNDlJT1dnVVdMc0xjcXZVUDMzQ0tBdnpqTlotZHRCSU1NY2xiUE1BcUpYM2ZjY195RFU4R2dxMU5aZEFlbTdCSkR4NDgyM3ItMnNqeVp6eVJWaXB3Qjc2eTV2b2dPU1hlVkZOaG1Ha3FrdzVTWWx5NWtIbklfTUhCdDhxSFpSVUdralVyQUx3V19HbDZUR0ZXTlVZRHBRRUVvVjlrNmtoVkM0YmV6UlJyLXFhSU9SNWpScm5id2ZLY3dHSW5SbWgybnM3OVdtTlNGMFNaNFRlQVRoalJZQnNLRUtTY1VIcjRmSDlCcjM0eXRJbjdZUFBYMEVrbFhUUFZnYmJDNEl0dDgtc1cwcjBVOW5UTER1MlRvQUtuQklmS1g4TGNYNl9idzZvUFc5Ukx6aEY4QXdYQkNwTmZmeTVjYk14UQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
