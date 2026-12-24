@@ -1,12 +1,117 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T14:57:07.242099Z",
+  "generated_at": "2026-12-24T20:33:22.190088Z",
   "alerts": [
+    {
+      "id": "GF-29B5F68E2343CB",
+      "level": "review",
+      "title": "سياسي / رابطةُ العالم الإسلامي تُدين الهجوم الإرهابي الذي استهدف تجمعًا لأداء صلاة الجنازة في باكستان - وكالة الأنباء السعودية",
+      "published_at": "2026-12-24T20:17:09Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAzTmJYd3BTZHlHZGhzQndSbW91bnpFY0pabmFpSDdWQ0JVTksxTFcwRnFTUHlDaGJSaEdoQ1dkdXhGNWt4Q3c?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-CF078F11874BFF",
+      "level": "review",
+      "title": "عام / مقتل 30 مدنيًا على الأقل في هجوم مسلح شرقي بوركينا فاسو - وكالة الأنباء السعودية",
+      "published_at": "2026-12-24T20:10:47Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZTkFOaDZLZ3c3WWJnZGRUcDM5TDYtU2R2YW5vdm1nSVA2eDBQR0lQeGdtWElDWEV3blZzTjJHTjRXallnd1E?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-C3A6C0B8871292",
+      "level": "review",
+      "title": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "published_at": "2026-12-24T19:36:19Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "drone",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-6A41EBEDF5AEE3",
+      "level": "review",
+      "title": "مسيرات تستهدف كتائب حزب الله في العراق وتوقع قتلى - سكاي نيوز عربية",
+      "published_at": "2026-12-24T19:18:51Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "drone",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "سكاي نيوز عربية",
+          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPeEl0THFjYnRwd2I5SGFlSll1TklXTmJacXZaMmpNQ3FTSU5mVU51QVd4d1o2R21YMUZSYm5jaUhmd3NRMnlhV3dLa3pNQlFGWjBxelpVcVIzYlQzM0t6SE5QVDdxc1ZVZ1pXMklCTHBKZUo5TC1PeEdWOHRWR3pOamw3bWdYN2pxVmY5X2VrYWdHbVBDcGJxUzNoQlJwWThwTkZzeFNsaEdIU3dSb0FQajk0WDBKTzlMMHdfRml5Nml1NVNTUnE0WUVURjk4WFg2bTJqZWh6REJuZVBaSWZDclJ5cTlBb0QtaHdVaW9peE1QeVF3WTViSlJFSm5aUkE1TDRsU2kwWDg3ZG52UlIxQTh6LXEyYUNMeGdzajU5OERNVXhBMW1GQ1NwYloyR3lRTjR4M1NJaHpScE9pdDF3T3pNT29xTjFxRnZfNXN1Ty01ZzdFa29wZk5ldlNSOFdSUmo2US14Nkhmdm8zUDRRUEdQelhGRHJDMkNyMHFwbVV0X04yRFlac3ZLdk9pUGJUcFRiOTJLRWo2Uzl3UFp3VdIBpgNBVV95cUxNaUlYQjVRcFZhZlNLMVBzMkNhb1JXZTc3ZktwMG51UjRDYWI0bktTZElQZjZGanJRWTl2UTAzYlFEWmlRaFFIYXRucGFKWnN3amFjYklUZVpGTGtiU0M5OG52Q0otNWJTeW0zUHFsczBGTm1EcDZYUUJCWXQ1WlBhcXNzbzhfQVljcGF4MDJHUkkxTnN6RWNZNnNFVVNFUzlmX0xoN1FzYjV4NEFqMGZRVTMxMjNLeUkwbk1fZmxvOWlLWkQyazBZVjFhb3NJS3BwQUZ0NEViVzlqUmV4dkxINmltVXIyQlBQS3Z1cUs3YjZabVhSUHdPWUVnMVM0UUhUdE10ZFM0RlhFYmNPaXozWkVmV2NXLW9nTzNmTnQtLVBENVFlTmw3MjE3eGJIQzNDYXlJT3d5NnlGZERZeTF2THlDR1MzZXpya2pBUDMzVEc4ZEZqNjdkR19DcWVKMVdfU21CV3M0bklFSTdhZVM5QUhkcVVOUDU2VExpcmUtQzRuenlnemR6a3VGcFlRelptYXI5Q3c1NEJHaFNBcF93a3gtS05PQQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-096D9A8AFE7677",
+      "level": "review",
+      "title": "مصادر: مقتل 5 في هجوم استهدف مركبتين لـ\"كتائب حزب الله\" في العراق - العربية",
+      "published_at": "2026-12-24T18:57:00Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "العربية",
+          "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxNd0MyeWhPOWxIYlV5RThSM3pZM0h0N1M3bXhIZ1BrVU5hMGtWZGhSbkp0eHNkYVJBZXk5dm5fNy04WGpleHJJcDl2SlZRVHZsY2x6VWJ6ZmktbjNvMy1yNVpTN21zR2VlbmRZZG1TZHNhcjlUUmFnaU0xcGZGSUNrS29RSXhqSFBqVTlpQVRxcm80cVFqM2xOdFZ2R2ZXcXFhRURtOFJ3OGlWNlFsVkpwVjBtTU5Dc0NjamN0dzN6Vy1iWXd3YlhWLUZrU3dCeXhpQ1lUbzFYWk9MUFVXWmRpZnVlSEZyQUZIWWgwVlVzWktoN1VXVUtTcFFhUlQ5RTdoWXJjcXJlcXVlUGw2eS04aVN2eTNOLWM3U3pLN0xiOFlmN2EwQVBPMjJmb3VDWXFrQXdIWjU3aU5VbHFQamViQ2o3WmdZdlp1WWtQR2pUdDhaUTJuX21lZ3ZNeGE5bHp6UHpROG55dUtCZUdDVkFXbHpwcC1uYkpEeDh5b09rREM5TVRhSmMwbDFTTHlGZ1ltelUwUy1UY3JHVVVvZjY3b0dwLS1MVThDbjgyVU1YZ2lCU3BKR1h2Y2lkTHN3UDZya2Mxb1BmSG9pN2dra2FpaU41Rlgta2hJNm0zYnotakRkSzItUjJGRzV4bWdYbTJHbmNpLU9CQ3ViSDRVS2VNOHJn0gGHBEFVX3lxTE8ycDhhUXhaQkJqM3RKSkRwTTRRc1c3cnhoRmtfNklaVnNUQ1pyeFUwYU1YMUtMTXRvYmM3YUg0MUJJWEd1ZEw5VDdHVERwT2dGbnFEZExXOXJ2UldSYWRSZUNtTmNVN0p5alZ1ZnFiZWFxdEc0Nk1TRG4tWld5V0VQcDNKbVA0SWhBUGVPYXVWOGtRMWhxSi1XM2hHX1NUVjAxVWo5LTd2Z0JNaXM5d2NDZHFFbmpPWXQ1WXZwSDhiNUFhS050YlJGM0VlVHFCU1ZNeVhSVlJuWEpyNnRlS1BRamhONEcyYWNXN21aWnE0WndQQ3Brb3RTQU5Idlo4M0dILUEzSHRxX1VPUzhoZ2VrUUlIM05oMGg4WE9kRW0wWkxfcU4wamRKUGZwMEhpVzRRQ0c0MUNhTmNFTlpPRGphdjZmejRYSjdBNXFYR0JkNjRnWklpaXF6LTdMWnd2OEQ5NHVjbExrRU1DTHEzbE9EQmhja0c3RnpCeG40Qmg4SVB5Vm1DeDBiTnBIY18xek81UTFnbFJ0d0VyakozeWlFalFKNmFZTGdsUk5yTXAzNTJRcF9JdGhPSnZqTXNDSkdjN1lIUEx0MnFURmhRRmZrS2FoZHEzYm1KanR2YldTamRtSEpULXMwOVd2Yndka2NNSUN6cG1ZR3pqU2ZDajBOd2xvd25jOA?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
     {
       "id": "GF-D7D23048AC7FD0",
       "level": "review",
       "title": "تصعيد حرب الناقلات في «هرمز»… وإصابات قبالة صحار - الشرق الأوسط",
-      "published_at": "2026-12-24T14:27:08Z",
+      "published_at": "2026-12-24T18:45:42Z",
       "countries": [],
       "category": "transport",
       "topic": "maritime",

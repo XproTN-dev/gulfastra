@@ -1,7 +1,21 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-24T14:57:12.671597Z",
+  "updated_at": "2026-12-24T20:33:25.938320Z",
   "observations": [
+    {
+      "id": "usgs:us7000u8ck",
+      "kind": "earthquake",
+      "source": "USGS",
+      "title": "M 4.4 - Owen Fracture Zone region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ck",
+      "occurred_at": "2026-12-24T18:41:02.641000Z",
+      "published_at": "2026-12-24T18:41:02.641000Z",
+      "lon": 56.6363,
+      "lat": 14.2139,
+      "magnitude": 4.4,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
     {
       "id": "usgs:us7000u7rg",
       "kind": "earthquake",
@@ -87,6 +101,19 @@
       "classification": "observed-natural-hazard"
     },
     {
+      "id": "eonet:EONET_27429",
+      "kind": "natural-event",
+      "source": "NASA EONET",
+      "title": "Wildfire in Ethiopia 1034727",
+      "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27429/geojson",
+      "occurred_at": "2026-12-16T19:00:00Z",
+      "published_at": "2026-12-16T19:00:00Z",
+      "lon": 36.627038679747,
+      "lat": 10.303189796772,
+      "coordinates_quality": "observed",
+      "classification": "observed-natural-hazard"
+    },
+    {
       "id": "usgs:us7000u6ij",
       "kind": "earthquake",
       "source": "USGS",
@@ -133,25 +160,25 @@
     {
       "source": "USGS",
       "ok": true,
-      "count": 6,
-      "last_run": "2026-12-24T14:57:07.380738Z"
+      "count": 7,
+      "last_run": "2026-12-24T20:33:22.397714Z"
     },
     {
       "source": "NASA EONET",
       "ok": true,
-      "count": 0,
-      "last_run": "2026-12-24T14:57:07.380738Z"
+      "count": 1,
+      "last_run": "2026-12-24T20:33:22.397714Z"
     },
     {
       "source": "Cloudflare Radar",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "CF_RADAR_TOKEN",
-      "last_run": "2026-12-24T14:57:07.380738Z"
+      "last_run": "2026-12-24T20:33:22.397714Z"
     },
     {
       "source": "NASA FIRMS",
-      "last_run": "2026-12-24T14:57:12.671597Z",
+      "last_run": "2026-12-24T20:33:25.938320Z",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "NASA_FIRMS_MAP_KEY"
