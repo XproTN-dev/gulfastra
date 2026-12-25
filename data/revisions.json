@@ -2,782 +2,6 @@
   "schema": 1,
   "history": [
     {
-      "id": "GF-8B8A0148CA53CB",
-      "revision": 2,
-      "at": "2026-12-21T09:41:04.523658Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 2,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-8E1F0356584501",
-      "revision": 3,
-      "at": "2026-12-21T09:41:04.523658Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-08283581EB49D5",
-      "revision": 7,
-      "at": "2026-12-21T09:41:04.523658Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-095CBBACC740C0",
-      "revision": 3,
-      "at": "2026-12-21T09:41:04.523658Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-A8E1D92E2ABFE0",
-      "revision": 2,
-      "at": "2026-12-21T09:41:04.523658Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-893A1E2CDA4BAC",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-98F9A97F22EDC6",
-      "revision": 6,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-76036DCB23B571",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-DA01559AAD4D39",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FD9D80F1C572DC",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-2F6837D1B8CE4A",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-AC71D6D3BDCB0F",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-08EE580D864906",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D5091BE9FB67E0",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-2EBEABFA1A5275",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-B9094F62FEA725",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-13CE511FC0CCD7",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-EE541E0400518A",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-39F64FD79DD4DF",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D3CA93A82C5B08",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-085FF4358651B1",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-708499138D4E77",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-154F49E75F55A0",
-      "revision": 23,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-296415184678F0",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-C9773A37AFCE8C",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-A90803BC99AF48",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-03BDE21F0B5E1A",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-2CAB93FC0593E6",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-EC4169B53B44F1",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-1AB55D74439C06",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-9570D126448D15",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D2D54CFA49087E",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-2B3AC5807DB8DD",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-2896B73769D47C",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-9FAD2D607126F0",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-C0CD47BAFEFC19",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-7B9660629ED181",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-79F85373E6D750",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-0D4AC9D479FA07",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-8E0726CF01D5DB",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-49F2427F22283F",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-45C8441717BA0E",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-4D97F57C8C910D",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-AEDD6F09890762",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-B676CF161C965B",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-B3C5ADD184C9A2",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-029EDAD56B93C9",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-5D968A5EDE8C19",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-8DDE94E2CB8A49",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-328F714CC62B60",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-454FE6936FDD14",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 5,
-      "new_source_count": 6
-    },
-    {
-      "id": "GF-AA1F0142EE3132",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 2,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-A66B1CC4F317AB",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-11876486FD2B09",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FAF3778BC2F3EC",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-3258E3F408FFD5",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-5E3AF2D15349C2",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-9300D80C0C859A",
-      "revision": 6,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-679616062FCAD7",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D0E8FABF3D10DD",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FFAD3EF6B72B16",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FE0F979797986A",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-CE60E642286476",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-E881928F33C755",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-988B4EAC1B1596",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-653AC8927A6ED4",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-A805D2879C3B3E",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-C75EA00779E731",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-9DCE1A3526985B",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-62E3DDD6082900",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-5891B090AC8DF5",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-236C71B98876D5",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-0C53D884238ADB",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-D4544BDF9C879E",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-37B74E461C9C9F",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-7664F5F8E02203",
-      "revision": 7,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-77BAE8D0C30F79",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-B192508BA88759",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-7EE690363CBF45",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-9D1FD3CDC4C317",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 3,
-      "new_source_count": 5
-    },
-    {
-      "id": "GF-6DB4F7514ABBDD",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-1DBDA1E7C66262",
-      "revision": 18,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-CE1F7AC3DE5DA9",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-4D3230A3EB906E",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FA1CB59AC5B1F6",
-      "revision": 2,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-81643AC44D764A",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-78EE06F866311E",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-FA8E6BA848CA28",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-28BB30C08515B6",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-8017FAAF6AE79E",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-EC3BE68B8B7702",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 2,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-AF612D3A647C71",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-6A929E9F5AED82",
-      "revision": 6,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-4868315B2EC84B",
-      "revision": 3,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 2
-    },
-    {
-      "id": "GF-279E2E575B7513",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-17FE57B5431D63",
-      "revision": 4,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
-      "id": "GF-AA71437171EF60",
-      "revision": 7,
-      "at": "2026-12-21T19:29:32.022909Z",
-      "change": "published-source-set-updated",
-      "previous_source_count": 1,
-      "new_source_count": 1
-    },
-    {
       "id": "GF-184AF19522BD00",
       "revision": 6,
       "at": "2026-12-21T19:29:32.022909Z",
@@ -19997,6 +19221,782 @@
       "id": "GF-54BCBD3F34011F",
       "revision": 2,
       "at": "2026-12-24T20:33:20.563551Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-26FCCDD4EACE3D",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-42D6976FDAC827",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 2
+    },
+    {
+      "id": "GF-D7D23048AC7FD0",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-6B5C82F7F9739E",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-32EB48E90FFA44",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-CB0C351A27D4AC",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 2
+    },
+    {
+      "id": "GF-D426A6C472F47E",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-CF078F11874BFF",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F27591C76CA7A9",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-032E3A50161F5D",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-82F2897A888DC7",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-5864AFF572255E",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-C3A6C0B8871292",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-2A3FEE76AA1C1F",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-669ADE2877E406",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-E98D6E4908553D",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 4,
+      "new_source_count": 4
+    },
+    {
+      "id": "GF-6A41EBEDF5AEE3",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-1DAA76A123CA1C",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-C5142D5392F964",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-096D9A8AFE7677",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-3290122032D9D7",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F2347D2E6C9774",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F8239C61638717",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-CF648D1995A0C1",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-8BA4C467E1A642",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-154F49E75F55A0",
+      "revision": 27,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-A740FDEE18C2C6",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 2,
+      "new_source_count": 2
+    },
+    {
+      "id": "GF-3C35E8DD3FF344",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 5,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F4C77777367934",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-229FF42F26E6B1",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-43AD579EBE6F59",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-A839B37CD6B302",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-AA0B87375E82CC",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-DF6E6929540A8D",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-A264251D14D37D",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-15D18B6D9703BD",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-59F44416D8ADDA",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-6A3E286DD421D1",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 2,
+      "new_source_count": 2
+    },
+    {
+      "id": "GF-A759BED4D94775",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-CEA09DCA986867",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-2B3109E9F6F3C4",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-0BCB9E0AB64E08",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-0CB606754FC84A",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-C37C1802C32975",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-D7F7136FA9746A",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-EA1A7A11990FAD",
+      "revision": 5,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-D8EE32DA98220E",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-E427A12C4D5DDA",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-5CF3AA1AC4DF6D",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-5057676B34C8F4",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-DC3917730F00FF",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-7A7E2D8EC558D1",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-90E552D64F37B7",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-ABF86E2B179A9D",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-AEA0D624D2BC93",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F1C8BA196C9FAE",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 3,
+      "new_source_count": 3
+    },
+    {
+      "id": "GF-5370BCBF100097",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-A9A317E9EDE682",
+      "revision": 9,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-88E32B3A56F8AC",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-8F48E67A7AAFAC",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-C6459670C9E5B0",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-025DA44B10B9CB",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-18BDB329539CE7",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-8E739A325E0BB4",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 6,
+      "new_source_count": 7
+    },
+    {
+      "id": "GF-E10CC10944CEDD",
+      "revision": 7,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-E6C952AA5F5A5C",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-7E4C0F91F8227A",
+      "revision": 6,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-CB03608205DC3D",
+      "revision": 5,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-D3CA93A82C5B08",
+      "revision": 6,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-54F369D0C36032",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-423305F2BB1399",
+      "revision": 6,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 5,
+      "new_source_count": 5
+    },
+    {
+      "id": "GF-6ED67E00CB3622",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-696552D5780C62",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-1BC9426E3E06F9",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F07C8337C8C3FB",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-BF9EBF2BA2255A",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-87506E891F9E2A",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-7C290D7F4633FF",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-D2B1D065450C64",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-507C93F29A568F",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F84C38890AEB6A",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-E1C34B56B6B4D3",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-DA834BF810E1F0",
+      "revision": 5,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 2,
+      "new_source_count": 2
+    },
+    {
+      "id": "GF-8A1EBF2B53828D",
+      "revision": 4,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-F29EC43CF60BA3",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-E12332B9A4778D",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-4E143B48EF0AC9",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-E63AD851B69569",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-ED547936BF03C8",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-18EE12596A5BEF",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-341EA698FA4F9A",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-CA5937F10526F4",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-B2E86B833E15A9",
+      "revision": 3,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-DF96655AD13C52",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-98F9A97F22EDC6",
+      "revision": 8,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-3358B706B7C381",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
+      "change": "published-source-set-updated",
+      "previous_source_count": 1,
+      "new_source_count": 1
+    },
+    {
+      "id": "GF-796BF36FFFBB98",
+      "revision": 2,
+      "at": "2026-12-25T00:41:54.662184Z",
       "change": "published-source-set-updated",
       "previous_source_count": 1,
       "new_source_count": 1
