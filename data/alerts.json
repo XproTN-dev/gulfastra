@@ -1,7 +1,50 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T07:03:50.482160Z",
-  "alerts": [],
+  "generated_at": "2026-12-25T14:42:27.598929Z",
+  "alerts": [
+    {
+      "id": "GF-0418347B9F94BE",
+      "level": "review",
+      "title": "إيران تتوعد واشنطن برد بلا حدود وترهن فتح «هرمز» بإنهاء الحرب.. عراقجى يدعو لـ«نظام أمنى خليجى» والجيش يكشف عن مسيرات «المنظور الأول».. انفجار ناقلتى نفط شرقى المضيق.. وماكرون يطرح تسوية تضمن حرية الملاحة - اليوم السابع",
+      "published_at": "2026-12-25T13:00:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "drone",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "اليوم السابع",
+          "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQR3ZwUjhEd2tjNldlRHI2V1h6ZlJmUERQZ2ExaGdycTVkXzlPam5RX25KV2RTa2lUcVY4SGVOVTN4SzAyNl9IdDZzSHJQc2VvWi1sN0JLM19UWG5LeEN2YmVqZ0JpbjROS19vQnFLckhtU201clVFMGhvWERubDJhUjJ2T2tFR3RQUVQ2WlI1dGNlMU52ZDVHMTJzNXo4blZsakJzejB6U1pEYzR6M1JacDhYWW5wUVNRZ0l2OFk2Y2pfNURMaGozYXBXUFhoOXF5ZzdjVXZFZ3ZsUV9acUphd1JpWXBINVphY1NGUUhHLU9sVWZaX0JoVWkxcThZNS1aelFJQWhmVVhPTFR1QlY1a25qcUU5cXJJdWw5d2NiTVFQMThBa1VkT1dfTDQyZm1uQmhnSFZTM29vT3JHSHRINGREUmhKT2h1UUZqcVRaTUt6b0t3WkhxWlNwTFF0VG9JWjdQanhUZ2g1RGtpdDZHYUptX3lBcDZ6UDZYUFk4NE5BQnZVVHF1YlhnSHkxYXFvLXc3UUp6YzFXTFVIN3QzNjhDM1ZTMWpFNHlZaGRfakpKTEEzRzk5bnF2aUhfcXhmaEo2dmNIaXJURnkyNkpyRGtJWnVDcHfSAdIDQVVfeXFMTkRZamJIbENMQ1VNcmM3dFVkT1RNdVQwZXVXZmxxUGZUSV9hSWVDM3hwTWlrNG15QXdMQW1RNDBaa3JBWEZ0aE41QlVWeHQ1bTZIMnhGNFo4RkxZM3BmeXZsUkJKZTRSa0VoTGpSWktCR2tqMFEwcjhvdXBhdkk4djJLY0V2bHk4aWdxZ2ctTEQ1a2xiZ3lNRXNkX3B3NkFka01oOGx5dzhaR0lQZFpCQ1d0WnFTYlowUVVQdUIyUnFMbGhITWlmdWpWRWk2bmRpRndOVTFyOW0zeDFRQmhsdFVneGhVbDk0b19LZkUyWjc0a1NVUDVHRGJhb2dZdVV3MDNGMnI4RWRCZXl0aVhjS2Z6N2M3N0Q2OTlBUkowdkN0U2Vkbmh4VzlzcEUwRzBISl9ibC0waDlkT2p4bUd5azhrcGV0WENVcUZBa0t1aGg3WkRJbkd5anBTQXpsLXF0ZzhTOHlWcTlBRXJJaERFNDlPNWN3aEZZS3VQeXpVYl8xTXNINTB6UUQ5Wlh6b1otWXV4RHh5VlJxLWo1V3J5V0VhS3VGaUpKQUtUTDNSMkVIWXhvNkNxNFc3UjBPMjd0dXNoLVFobWVFNWFQUDAwNXhtQQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-174EF0161FD0A3",
+      "level": "review",
+      "title": "\"لن يقتصر على مضيق هرمز\".. الحرس الثوري الإيراني يوجه تحذيراً لشركات الملاحة بعد انفجار ناقلتي نفط - CNN Arabic",
+      "published_at": "2026-12-25T12:43:25Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "CNN Arabic",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMmlNWVhxRUd5RjZTZmNELURKZmxLanZGVlgzTXE0S0M3Ri0zU0syM1lCTkhYQkdhM0lVYXN2bW03eGd1dFprXzBrWDdqZFVxanNWMDIzWldiNmJnT0FSODdncGF0NEQtMnJPNV9vZE8xU3RzcVpxeUd5VndSbTRfYWhPZjdEcGpxM2lNMkxINFNsVGtHa3JrMS1Bei1ZZVFvdWJRMnl0bTM0SktzTGNzcERsTnNOckE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
