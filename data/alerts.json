@@ -1,70 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T18:17:41.339746Z",
+  "generated_at": "2026-12-26T22:07:55.107404Z",
   "alerts": [
     {
-      "id": "GF-5A888228B21767",
+      "id": "GF-210E19F1DDE9BD",
       "level": "review",
-      "title": "الإمارات تدين هجوماً إرهابياً استهدف دورية عسكرية في تشاد - Sharjah24",
-      "published_at": "2026-12-26T18:14:49Z",
-      "countries": [
-        "UAE"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Sharjah24",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWjBncFljQjdqOGtDbVdLaVdFN2JTREZGWDVXTG1DZzFQblNxRDEyd1NEMXBBMFQxMFZBOGdCM2Q1bzZEQlllREJ4Z2dxUm1wWjlUQkpvM0pCRmc?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-6C26167F55F103",
-      "level": "critical-reporting",
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
-      "published_at": "2026-12-26T17:11:21Z",
-      "countries": [
-        "Saudi",
-        "Yemen"
-      ],
-      "category": "security",
-      "topic": "interception",
-      "outlet_count": 2,
-      "article_count": 2,
-      "source_urls": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
-        },
-        {
-          "name": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-3A0269CF2D9759",
-      "level": "review",
-      "title": "قتلى وجرحى في الرياض إثر اعتراض صاروخ أطلقه الحوثيون - DW.com",
-      "published_at": "2026-12-26T16:49:53Z",
+      "title": "هجوم صاروخي يستهدف الرياض ويخلّف ضحايا - أوراس",
+      "published_at": "2026-12-26T20:48:17Z",
       "countries": [
         "Saudi"
       ],
       "category": "security",
-      "topic": "interception",
+      "topic": "missile",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQX1VhMmNvNTJsbm5mVkw4R1JhRnB2Y29Kb1lpckhlTE1FeHVxZWd1V0dHR0tKQ3oydlZyZnJ0SkJSWFlRa1lvdzZjYWV4Z01WSUlzNjJRZUlwc0pUemd0TGdHY0VzcDBKallQMU1tUlNOU0pjbF9wVHZndXJqV29BWnBoZ2dhQW1iTU83c3VvcnVzMDlmTFZXTTJZNEpHT3R5VkVxMjF0TlZSN3V1bmhVTk9RZkFaTDVfQXRwU0tpOVNfRUQxNFR3QS02dWJpV1JocV9LVHlmdzFZand0eldXVWNiQnpGRGUyX3llN0VvLTRYazg1N2wtZGtzYXZHaUpPMnlITlM1NlVTVE5jM2ptUmpjUHoySWdET0ZMMmFDMG1YdTVKX3NxOU9zOGY5N1RCbkFoQUdJMGxLRklJa3ZFSDZIb2hfLUV0N3p6UGs3b0s5X1MwNkQ4VGVvTGhRSEpNNndoYkVKdGxNd3NZN2REaXRVZUNpbF9WeDJJSDd4Qk1fV3RRVUFyTmM1dHBJMmR4Q1YzRmp3bGdGOFNlOEN6OG9xS3d4eXhYdDA3am8xNV9vaXoyS2d1Tm1LM0xzR3NtMlZSYUh6YTcwOEpZbkJFSE1Ud0ppa2hRSVdwbnVTNkFvX2ktb3J1YkdmbEtoRDU0S0h1YjJFSUlDU3J6TjhzbGx1Z3hBVHgtMjBqa1ZWTjZjOFQ1NjFCNmR1LU51Qm5HQ2JOa0Fxa9IBpwRBVV95cUxOM3Yya0ZPbTBaa29JOUkzTGx5N3hEZS1ydW9Yc296UW5Dcm1UVWZjSFlpUEhZZmxiRGdTZUNyTTI1NU5IY05QM3RoMlRNWlJLR3JVMEI3WmgyVTN1Sy1xY1hJVlFuTU5KeDJoc1g3Sm1VcXBZcndNa3FRd2dIOXJaSTJzQTU4aEdQek9ES2lZdUdvaXBzRXZKd3lnS0FNWnFLVjZSTERQeDdXTXh1YXN2VzhYelg3SHMwd0R0aXBNeThjcHc5QkRGX1FRSDlNOExOYlZRaWx3U0JvcFJkZUVhNkkxbEsyaDNtMGFQdXFidHFOek50ZUlpNGFienlIUGxvdkZDS1Q2Tkw2NXMtRTU4cXpqN1dmSU1VR1BLS3ZDMlEzeGFvaW5JZmtaS2JOME82OEZ2N0p6VlVuWWhFTjZMZWRBa0RISmVObzZBTUZmVTlBOGZRSWtaa2tOaVd4ODBQLUVGNDhwN3lvRTgyTFY1Nmlyd2pzZ0c0TlZVNHZOcTZCdUN4SWlGcE5FdjNXenNBcUdwdWE0WXFXQmI1NlY2VDlOUElfbno4SzdfRFN6TmFZVm51N3JZdWlSWWNoSXNtSExKVUtzVDV4STgtcWcxNUJZa0Q0bVRuYWFhUDhRU2ZoYXNfZy1WdXB0b3dOODNsQUJSel9RQ2FFOFRmTHF5N1NhRG5aU3cxY3YwTDktdkQ0ZlNINFIzTUU2Zy13R0ZodmdFVUJOcw?oc=5"
+          "name": "أوراس",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPZzRMYS1TSE5EYWtMbl9kbE9aU1ljQ21RZHNXX2VpSWxNY3J0Ykk0YUJkVUw1aWFkWFo0QmxHMlFBZ2N4R1hHVFY3NzlTWGxYZ3FFVjV2a183eUFXbGRhWGM5UmZRUzZLZFVFdmgxYjVqcHdNU3pmdmZESEp6eVlrdC1BUGJLcFROOWthQjktaXlnWFR4bDc1UjZvcjM2U2Nua3lSMlhHQzl3TzNGWkpUZ0RIWHphX0lIamNxMzB2d1U3U3dxTDZaY2dibGlCd0NHRGFLV0dCc1l4SGtLQ1MyUzhFZnBqU2JvMUdoVktsQ3FqZ0RlQVZlaFBxQVV1TWl3djVfeHlKV1FVeGNaTFladGYteFkzcW5KTFRvaTFUZURZV01DZjBrSjVRTkNmaU94ZmdVb0x1d2VKS1hZVkdNTnZn?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
@@ -74,7 +27,7 @@
       "id": "GF-29E21236F8E57F",
       "level": "review",
       "title": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض - BBC",
-      "published_at": "2026-12-26T16:25:29Z",
+      "published_at": "2026-12-26T20:21:06Z",
       "countries": [
         "Saudi"
       ],
@@ -92,9 +45,7 @@
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [
-    "GF-6C26167F55F103"
-  ],
-  "critical_count": 1,
+  "new_alert_ids": [],
+  "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
