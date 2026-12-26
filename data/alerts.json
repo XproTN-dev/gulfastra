@@ -1,30 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T00:18:06.089970Z",
-  "alerts": [
-    {
-      "id": "GF-A7711C1A664D97",
-      "level": "review",
-      "title": "الكويت: هجوم بطائرات درون استهدف البلاد انطلق من الأراضي العراقية - اخبارك نت",
-      "published_at": "2026-12-25T22:41:32Z",
-      "countries": [
-        "Iraq",
-        "Kuwait"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "اخبارك نت",
-          "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxQTlRIaDB2TndDNUdUT215cDIySE9ibXZ4d2V6di1RNHdWcmpPWjhvSUlxMUtJYUFUZEZEa2JJUXFaMkNtbUlmbjV5QzVvNHV4SlVhNDF1ZUpMbDEwWnNSNWo2OFlLRjhSTjlUSjdzNVVldFJtcmVydkZxM1BKOV9mellZYUhQSFN1ZnJES2tjdTdhb3ZYczJJcUpsOVpaWHpybkNLZE1nTmhFYnMxVzVFTXh0UlNMUFhCTElMbHIzd0R2SzU5Nk94ZkxVbkVCSE9HY2p1Y1l5MVNPN05sVDlPVk02VTU2Tzh0bUZVYmhNc1JRTE9OUG9PdEpTRk05OFdMQmc0LW81V3BUbWpUVVlzd2JBc054S1pOM0NjSC1FNjEzTXl4ekhSbjdvMV9aNzIxQXk0Nl9aWlN2RHY1TDFZREpIbm9vT1duMmZUZDNyTGllb25UbTNCWmRlZ0J1N1dmT1B0c3pESFBtZDdtZTN3UGRoMVZaTi1jOUo1OTFodTNKSnpSakpsVGp4bE9RbFF4bmZmeU1sTEZkLUpUeEZEMjRrdnVqU2dSemx1SkZMSlgwa2FCeVhTcVJnd1JqOHZXYkxGVUVDZ0UzQ0dSUkNhS3dwenYtSGVqS0NvejBDdVVLZTJadDVVUVVRb1RKSHMybkJ2WWxjWG92WF9vUlV0V0dULWdsY0R3a3JwNWJ5SUd0SmpIZGpDX2JMWHA?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    }
-  ],
+  "generated_at": "2026-12-26T06:14:17.512117Z",
+  "alerts": [],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
