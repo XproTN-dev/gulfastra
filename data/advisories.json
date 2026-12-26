@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T20:15:19.935114Z",
+  "generated_at": "2026-12-26T00:18:08.992319Z",
   "items": [
     {
       "id": "gdacs:EQ:1583419",
@@ -20,10 +20,10 @@
   ],
   "sources": {
     "GDACS": {
-      "last_attempt_at": "2026-12-25T20:15:19.935114Z",
-      "ok": false,
-      "state": "failed",
-      "error": "<urlopen error timed out>"
+      "last_attempt_at": "2026-12-26T00:18:08.992319Z",
+      "ok": true,
+      "state": "healthy",
+      "new_records": 1
     },
     "ReliefWeb": {
       "ok": null,
