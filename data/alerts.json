@@ -1,50 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T22:07:55.107404Z",
-  "alerts": [
-    {
-      "id": "GF-210E19F1DDE9BD",
-      "level": "review",
-      "title": "هجوم صاروخي يستهدف الرياض ويخلّف ضحايا - أوراس",
-      "published_at": "2026-12-26T20:48:17Z",
-      "countries": [
-        "Saudi"
-      ],
-      "category": "security",
-      "topic": "missile",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "أوراس",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPZzRMYS1TSE5EYWtMbl9kbE9aU1ljQ21RZHNXX2VpSWxNY3J0Ykk0YUJkVUw1aWFkWFo0QmxHMlFBZ2N4R1hHVFY3NzlTWGxYZ3FFVjV2a183eUFXbGRhWGM5UmZRUzZLZFVFdmgxYjVqcHdNU3pmdmZESEp6eVlrdC1BUGJLcFROOWthQjktaXlnWFR4bDc1UjZvcjM2U2Nua3lSMlhHQzl3TzNGWkpUZ0RIWHphX0lIamNxMzB2d1U3U3dxTDZaY2dibGlCd0NHRGFLV0dCc1l4SGtLQ1MyUzhFZnBqU2JvMUdoVktsQ3FqZ0RlQVZlaFBxQVV1TWl3djVfeHlKV1FVeGNaTFladGYteFkzcW5KTFRvaTFUZURZV01DZjBrSjVRTkNmaU94ZmdVb0x1d2VKS1hZVkdNTnZn?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-29E21236F8E57F",
-      "level": "review",
-      "title": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض - BBC",
-      "published_at": "2026-12-26T20:21:06Z",
-      "countries": [
-        "Saudi"
-      ],
-      "category": "security",
-      "topic": "interception",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wT1dNcHJmeTZtaGZUZ3l2MWpvS3N0emgzUkNCNTEtTzJhY1pVRzM3bTVFWng0LWtZMF9kVUVPbUtUcXB4c2xFYVlIazBEOEtEeW45Tm52Rm1oNUxkQ3fSAWNBVV95cUxNYTBUa1pvNWFFdm5hT290UlQ2TWFuYm81aUtwM0JLMDM4Q3p2OFlhWm1nblhmQVhGTE40R3lMTmUxOXRIdkp3bDdIZTg3aEJpWXZ6VHNFdHk1WFlhMENsQUx6cUU?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    }
-  ],
+  "generated_at": "2026-12-27T01:29:39.938977Z",
+  "alerts": [],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."

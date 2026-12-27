@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-26T22:08:01.486998Z",
+  "updated_at": "2026-12-27T01:29:46.138626Z",
   "observations": [
     {
       "id": "usgs:us7000u8ck",
@@ -133,24 +133,24 @@
       "source": "USGS",
       "ok": true,
       "count": 6,
-      "last_run": "2026-12-26T22:07:55.333517Z"
+      "last_run": "2026-12-27T01:29:40.160282Z"
     },
     {
       "source": "NASA EONET",
       "ok": true,
       "count": 1,
-      "last_run": "2026-12-26T22:07:55.333517Z"
+      "last_run": "2026-12-27T01:29:40.160282Z"
     },
     {
       "source": "Cloudflare Radar",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "CF_RADAR_TOKEN",
-      "last_run": "2026-12-26T22:07:55.333517Z"
+      "last_run": "2026-12-27T01:29:40.160282Z"
     },
     {
       "source": "NASA FIRMS",
-      "last_run": "2026-12-26T22:08:01.486998Z",
+      "last_run": "2026-12-27T01:29:46.138626Z",
       "ok": null,
       "state": "not-configured",
       "requires_secret": "NASA_FIRMS_MAP_KEY"
