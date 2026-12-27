@@ -1,14 +1,75 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T07:43:43.494391Z",
+  "generated_at": "2026-12-27T14:51:10.988713Z",
   "alerts": [
     {
-      "id": "GF-5A888228B21767",
+      "id": "GF-639CED5568F4BA",
       "level": "review",
-      "title": "الإمارات تدين هجوماً إرهابياً استهدف دورية عسكرية في تشاد - Sharjah24",
-      "published_at": "2026-12-27T05:59:27Z",
+      "title": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran - Türkiye Today",
+      "published_at": "2026-12-27T14:35:21Z",
       "countries": [
-        "UAE"
+        "Iran"
+      ],
+      "category": "transport",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFhnT1hVRlVtNkVyZUhYZ3liMWpydm9tSU1QQ01FZ05QWHc2WGNidzZvQ1o0M3ZmeFFBZWRjR0tPSmQ2QV9leEY5T1JRQ09pbU1relQwNDIxWHhZNGlqUG5pRFVHbV94b00wcG0zLU1SLU5KVU1OS2JkRlFNbXg0ZUk1RmI4RzRPdm9rc2Nfb0xjamNmVkx3MnV3ZlAySGpMSlNzWGQwQmVRSDQwRkhjeGVQT0Y?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-27C99B50F0B1B4",
+      "level": "review",
+      "title": "انفجار ناقلتي نفط شرقي مضيق هرمز - شبكة يافا الإخبارية",
+      "published_at": "2026-12-27T14:34:45Z",
+      "countries": [],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "شبكة يافا الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuRGRCSmNIdVRUbEpEeEdQMTE2MTNHQUwzc214Q2hjQTZYMXQxQjRsRlZUZXlDVzhVcGFxZVFzMDFBbXpKMFdEUXQ4bnp5Y2h6?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-A29189688A6C55",
+      "level": "review",
+      "title": "Two women killed from intercepted Huthi missile over Riyadh region, Saudi Arabia says - Egypt Independent",
+      "published_at": "2026-12-27T14:20:35Z",
+      "countries": [
+        "Saudi"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Egypt Independent",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1kxd0gyb05qeFlyMXo3TUFsQ19DUF9YRU11Q3pOeU0zQm90cUVxU3hDT0g0cm5FMGZ1MzNJeGdRTE5STWdZRDFZclRUSng5eXVkODRTTTcwdjhRb29KeWswaE9mdURudVdpaHpaU1hXWXJUVm40QWJobjZobVNkVjRjZGhQU2s5RmZJSmNna2x1dy10YXBGVkF1MWVHV0VaM2oxZHYzM0lUQ1FrR1M1OS1Sc2NpYkN2bFE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-54C98EA61A107F",
+      "level": "review",
+      "title": "سياسي / رابطة العالم الإسلامي تدين الهجوم الإرهابي الذي استهدف دورية عسكرية في بحيرة تشاد - وكالة الأنباء السعودية",
+      "published_at": "2026-12-27T14:07:16Z",
+      "countries": [
+        "Saudi"
       ],
       "category": "security",
       "topic": "regional",
@@ -16,8 +77,8 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Sharjah24",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSWjBncFljQjdqOGtDbVdLaVdFN2JTREZGWDVXTG1DZzFQblNxRDEyd1NEMXBBMFQxMFZBOGdCM2Q1bzZEQlllREJ4Z2dxUm1wWjlUQkpvM0pCRmc?oc=5"
+          "name": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHUE1LWF9hTUhrNFNVSGstVDNGbmttYVRvQjJKSFk5UHNZblVTWTktZWhPVmQxSVc3YXRHdlRGVHQzbTBGWVE?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
