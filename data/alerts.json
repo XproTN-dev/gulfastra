@@ -1,40 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T10:32:01.397133Z",
+  "generated_at": "2026-12-28T21:06:05.212611Z",
   "alerts": [
     {
-      "id": "GF-D4C885F30D6E36",
+      "id": "GF-B8074CC6CEC5D9",
       "level": "review",
-      "title": "UKMTO reports tanker hit in Strait of Hormuz - Mehr News Agency",
-      "published_at": "2026-12-28T08:55:00Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Mehr News Agency",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcEdGR09XSklOOUpfYWJ3MUJXdGw3bDhvODJXeXlLQXFmZHdnMjdncTUwbTlhNVpEZ3BEQ1V6a1d0ZS1zcG9acVJjdW0tdEFKWTktNHlEc2NtcEpvWm5BSkVaVXp5Nk96NExzVlk1SmNzT0hYVDNDbnZEMEMzN2dmRjdWbU15WkU?oc=5"
-        }
+      "title": "Iran, Hezbollah condemn US strikes on Cuba as Gulf states stay silent - Al-Monitor",
+      "published_at": "2026-12-28T19:37:44Z",
+      "countries": [
+        "Iran"
       ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-90B2E95A7AF9C9",
-      "level": "review",
-      "title": "Tanker hit by projectile in Strait of Hormuz, UKMTO reports crew safe - The Tribune",
-      "published_at": "2026-12-28T08:47:21Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
+      "category": "security",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTjd4dUg3MF9aZDh4RHdWTkxHZGZ6UElzR1hlNElCTGF2TUpfcVJlekNFNlVEUlFXaHV3ZjNUV0R6TnBIRlEwS1BIRXc2a0U0eUdKMFJIT0trd1hsakczWXlaakFLcWVHMUdWSWFCVlVEdVUwSngxUTJoWUVqQ0Rpc1VwQVFyZDUySDZMU1RtNWpxdE9TaDFfUjliQXBVY1lwUHlNZWlyLWhXV1RrZnfSAbIBQVVfeXFMTVV5ZU0yZEg2Q3pUSHd2LVJ1cXNSa2N4N09nRVhqenBJa2VfaVVyejY3Vi1ENnFtb0RIaWRTYkRuSjhMWnVvTnVlTjI4UlNSZDJCdGItN05NNEt2XzlpYkZ0OGRxNzYyd25KUlNJQU5kSF9CZlItaHlQekEyVGpGa0N6ZUdkWW1jZWZNLTVTemRfVWZrRlNOZ1VpcnAzb2tCX0JNM0V3Q3FtR2tJX1JSQzBwUQ?oc=5"
+          "name": "Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk82dGsyZjBzVGJCcnhoclpjR21iYWx1ZmVORzI3bS1uVTJpS3pMemptcVZyYlo2azU3Xy1pVVRrT2FLRXM4MFFmTzNNblM2RlMtdFYzdmFmcC1BTG5VeENfSi1IbmJjeThxZmpTemQ4NmNpNGtXN096NGpuRDV4NUhQWDkxZk9DdmFwSUtmei1pUnV3aU9EYktCcU0?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
