@@ -1,29 +1,7 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T21:06:05.212611Z",
-  "alerts": [
-    {
-      "id": "GF-B8074CC6CEC5D9",
-      "level": "review",
-      "title": "Iran, Hezbollah condemn US strikes on Cuba as Gulf states stay silent - Al-Monitor",
-      "published_at": "2026-12-28T19:37:44Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "regional",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk82dGsyZjBzVGJCcnhoclpjR21iYWx1ZmVORzI3bS1uVTJpS3pMemptcVZyYlo2azU3Xy1pVVRrT2FLRXM4MFFmTzNNblM2RlMtdFYzdmFmcC1BTG5VeENfSi1IbmJjeThxZmpTemQ4NmNpNGtXN096NGpuRDV4NUhQWDkxZk9DdmFwSUtmei1pUnV3aU9EYktCcU0?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    }
-  ],
+  "generated_at": "2026-12-29T03:41:06.305037Z",
+  "alerts": [],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
