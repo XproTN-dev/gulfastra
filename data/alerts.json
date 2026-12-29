@@ -1,31 +1,12 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T11:43:43.286696Z",
+  "generated_at": "2026-12-29T19:14:23.974208Z",
   "alerts": [
-    {
-      "id": "GF-ECC5FA92B1EE12",
-      "level": "review",
-      "title": "Seafarer Killed in Drone Attack on Vessel in the Strait of Hormuz - Ship & Bunker",
-      "published_at": "2026-12-29T11:34:41Z",
-      "countries": [],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "Ship & Bunker",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOC1lZ3I5SVpaNlFwc3FXLTRHakhIVHQxSS00NjNMaDJTWGhzdEh6a0NUZG9sUVgtTFEtbGJ4NTcyRkItSDl5djFZMUVtXzNOdmExOHRTYkZKREl6VzRVRHpBRTFUUnhPaWhaeDVueDZmcWdlUEtuWS12RWFCcllDemtyMFR6QmJJbGEyUHcxM2tIZW1JdzE3RnRBbm1vQmlWbkNNRVowcGM4ejlB?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
     {
       "id": "GF-13242CAAA7D8A2",
       "level": "review",
       "title": "الهند تعلن مقتل بحّار في هجوم بمسيّرة على سفينة في مضيق هرمز - الشرق الأوسط",
-      "published_at": "2026-12-29T10:36:03Z",
+      "published_at": "2026-12-29T18:24:12Z",
       "countries": [],
       "category": "security",
       "topic": "drone",
@@ -41,56 +22,10 @@
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-B3BDD2D6D2673B",
-      "level": "critical-reporting",
-      "title": "مقتل بحار هندي بهجوم مسيّرة على سفينة قبالة سواحل الإمارات - وكالة الصحافة الفلسطينية - صفا",
-      "published_at": "2026-12-29T10:27:00Z",
-      "countries": [
-        "UAE"
-      ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 2,
-      "article_count": 2,
-      "source_urls": [
-        {
-          "name": "وكالة الصحافة الفلسطينية - صفا",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxOQzBzZ19MUW11STBlejZVRzhraXd5OVpldzhDQXRDUldiVXNJekgtNkJONWtNZlNWaF9tbHRmdUlQTHJOOHBpamdVNFhmd2FicmRyUjROcmFOdkZDUk5QSVJkQnk4YVl2NFB0cUJaRmtTVkxGTmwyTWNEbUh1RGh6OExGNG9UZ1ktUkJGcjluZHhjelhVZVVBeWNpWTR3MjBTNGRKVUhnT3gwNWlMQTY0RnlKbHVmMWlUOW9odzE0aXFJcTNYaWlodkdCZkYyckk5VFFTTnRzUXlSbUVFUk5Bb2RHWUJTRVAtQzR0eDlWOURiQVlqbUo3QmZuLWVPZ0kxSjVmbzdQdGZjZjEzaHE5UmtGVzJxNExMVDFtUkdQaGlDY1d1akFreHNXRERoSDc0a1FTcjdTVW1lSHJVRC0zT3RrcW0zaXN6XzVpU081MXMteExVOU9VclF3LWNya1BibjNPTVl6QmhjQVlkNlhWcWdnc01IYTFzODhVaV9YTWlGMGUtcXVBUkNmZUtmSnB3ZHhnN0JZNXZ2R3ZOT1hXTmYwaEJxWXlUVHlSWWQ4VUhLYl8zNGF4dVhFU29NRWJOeHZIdy01Ni1ZSjhOTGNr?oc=5"
-        },
-        {
-          "name": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQZ1REbE0xRGNMZ0ZQa2VPY2hjRDludVItdl83Vkpucmx4OFQ0b0tlVWM5VFhhTGMwVkpoTld1ZDJuZk9OSEpCTVdwUkFjNHMtb0tYcUItZHZWWW5VSi1NTUlBR05Qd2Q2UzNEY2JqMl92NzhQSFlYVm1NZ2EwZUxDRWFJTUlHQ0FRUTY5TXl0aG9nZ3JDQlczbDdPOHQ0dnJNVlg3ZWg2TUk0bWQ0TnJaVEdiaWtPSGF0Sm5VZ0UwMHA4dmdpZWZFMkJlQlBFVkU2LURkNEZxckI0MDlKVHZWdG1saDEzdFYwbUZLZkwxSEprOHpQX1U2TjFpVTdMV2N5MG54ZHp2dlJHV1p1d1hhSzlqVk9TVjRFWGRKcjJCWlQwbDhSRDQ5aUgwa3VuSEtjMkpkcVB1cXMtdFlqbG5nLUV1RzdwN1hZSWh1VHd0T3VlSDJoanBsbldFQ1EtN0lCelJhUEJYeEx6eURtRmlqSWQ4bGpkeldlWGdBZXEySlhxTlIwQy12cFFkckQxTnltUFBVOHhnRXJtVFlqaGg0a29yNEt0d0xKOU93bkFfa3ZWd25CNEFQdnlrRVpXcnhobE5JNUN1aVRNSlMzYmZ3aXpEUmZZclNvTkpJTkJPNmRmNEcwTllvNXBqZlktWDhXRXRGWTV3eGJCdDlkcjdpUTQyMEd3RFV6amlQUER5WjhyUQ?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-A7886BBDBAA7EC",
+      "id": "GF-ECC5FA92B1EE12",
       "level": "review",
-      "title": "وفاة بحار هندي في هجوم بمسيرة استهدف سفينة قبالة الإمارات - نيوز رووم",
-      "published_at": "2026-12-29T10:12:15Z",
-      "countries": [
-        "UAE"
-      ],
-      "category": "security",
-      "topic": "drone",
-      "outlet_count": 1,
-      "article_count": 8,
-      "source_urls": [
-        {
-          "name": "نيوز رووم",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wN1dDLUx4NnhoSUl2RDhQN2xFSmRWTFg2bnpGZGNOcWhLQ0R2TUtKZEhGYlpFdWZRb0ZSeW5NQURydw?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-0F184D6A9404F4",
-      "level": "review",
-      "title": "الهند تعلن مقتل بحّار في هجوم بمسيّرة على سفينة في مضيق هرمز - العربية",
-      "published_at": "2026-12-29T10:05:00Z",
+      "title": "Seafarer Killed in Drone Attack on Vessel in the Strait of Hormuz - Ship & Bunker",
+      "published_at": "2026-12-29T17:26:15Z",
       "countries": [],
       "category": "security",
       "topic": "drone",
@@ -98,36 +33,36 @@
       "article_count": 1,
       "source_urls": [
         {
-          "name": "العربية",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPUmozMnlOd1hiQzdvTExjYlZDNkVnVXBSVVJPRFFoNTVMS1h1aXR6dEoxNDFvMnV6bm0wX041TVZQRExGRE9CbENxQWlKaVhITmdVOXZ1dG5HUTlRN1oxekpDNmFtTC0zY0hxcWM4TFFNbXNzV3lmRVJDM0JEeTIyUkh2b20tYmRZMi1PUERObEhRbWFjT196c1VnSm02MnFuVWZpUHBDVzVrYXc0TUtrWWFkNFJLWnl5TzY3UWk0Q1FXWHBMeGhlMjd5bXZHUm1rZHdDdnpWSE1adkoteWwza3ZWeGp6NDhwSmsybi1XREJxbWF3ZVZDTjBudzhYMmx1d0Jnb2tvWUcwSHBYZFBjd0ZYMWdNVV9EeGFDZG9SZ3RZMDBVaUZzQlpzcUp4bTZCNFBDY0lUNTduTEE3WlhfWC1zZHFPUk9DazlWYnk4Z2RKdkNLa2Vna2ZjSGdUNmZYdzBucjVhRkRTUjhQU2x0MndwTW9ISFFOS1hiTnIwbC0zSmhFVHJoUzBjTEwxeFV2aEZtTFJiRS1Dejk4bEw4NUdHVE9wMjJtRFJfeWoyM204UDVPU0k5Ml9oYm5NSTBDMGZLZ3JmWHBhUUVjZDF5M2stRldhNGhDd3k2Skd2WdIB5ANBVV95cUxNMXNhZzRuV2FSTXpEaTZWNWJTVlJ4MFBQVkgwc2VOWFdvcXkzUG9qY3VCdC0zaHg3WFZucEo5TTktMDNudVJabUx1T0R6Z2t1YW9ESTlGNV9LTHk2b0EzMWJDR2dHWjZ1a2hnT1Y3OThEelNTWEZFRXE3VENweUowNFM5b25EM05pYktraGJKalhhckM5UFQ2YkhnSElhY2JSd191WlNIcThIOUVGbnppMlFKZ1Y3R1RieWZrdjBQZmlFV1ZtQ1MwUXUzTE5lYWcwQnpMdjM3aUF4NmhlRnl0WEFiZTZ1RjZzRFBjYXJkZFVtVmg0UnduN2p5TTFFUWxmYmp4d2s5T3Y2UU96Y3ZlbGQzMXRaRTdnQXdkRzh1WmZ5a3pvclQ5c3pneE12STZpalZQcXQ1dklac2hmXzg0Tl9kVUU3dTh5YjhXV3lmTXFxUUtTYjgzd2xjZnFSdGQwWXlNSlU2bjNfM0h6YWxyczN6ZDVoLVJPQjBwUUhtZ2U2STNQS2Z5QW9MQmNLcHRPZ3EzZG03S2p3MjNBMUR2emdncGpGOWNaWEFaUUJ6X0JVemotMXA1U3p2UFNSX0NDTllPNTZXOGFBSi1oblBtVkd0ZUhvcHFSRlA1RlAtMlhwN3M0?oc=5"
+          "name": "Ship & Bunker",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOC1lZ3I5SVpaNlFwc3FXLTRHakhIVHQxSS00NjNMaDJTWGhzdEh6a0NUZG9sUVgtTFEtbGJ4NTcyRkItSDl5djFZMUVtXzNOdmExOHRTYkZKREl6VzRVRHpBRTFUUnhPaWhaeDVueDZmcWdlUEtuWS12RWFCcllDemtyMFR6QmJJbGEyUHcxM2tIZW1JdzE3RnRBbm1vQmlWbkNNRVowcGM4ejlB?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     },
     {
-      "id": "GF-2C5F7AF969ADFB",
+      "id": "GF-AEBFA19F87AEAF",
       "level": "review",
-      "title": "One dead after bulker hit while running the Hormuz gauntlet on first voyage under new owner - TradeWinds News",
-      "published_at": "2026-12-29T09:57:30Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
+      "title": "هيئة بحرية بريطانية: انفجار مقذوف قرب ناقلة قبالة العراق - بوابة أخبار اليوم الإلكترونية",
+      "published_at": "2026-12-29T17:15:00Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "TradeWinds News",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbTJJNjlhVktwMGYtVkU2c0RxMjY0OFpFaG9yZ0JoMWNuTXIxc1dITE1GRkdJT0RPcHY2bHZxalBpU2ptMnhZQUxCSVFVTEJhdnhQdXB6VXVoMVpnRlJjMDFTcXBCSWhUVzZJUHRaUVkzQnUwcnJ6Ri1Nc2ZfZjlXdExUOWhhMjVxZ0VOSVhabXRtRE83VzBzZmRueG9MVXBOWFNDYU1aaEk4V0U4aFBhZ1ZrZkdYeVNfck1fTHhqdTd1a0ctQlBBZHZ0MlpyNkhxbEwxbTZ1R3U?oc=5"
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dGRwY1V6aGJCVGpDNnZFTFhBVUJ3Y2ZOSHJzdk11Z1ZJTF9yc0lpWjVCMlB0bjVRSTdYRW9MbDU0clY4LUJybG4tVGtRQ1VCakZQTDdscGwybEthLUdBQw?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
       "verification": "unverified-reporting"
     }
   ],
-  "new_alert_ids": [
-    "GF-B3BDD2D6D2673B"
-  ],
-  "critical_count": 1,
+  "new_alert_ids": [],
+  "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
