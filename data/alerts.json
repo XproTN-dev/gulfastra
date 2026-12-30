@@ -1,44 +1,24 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T07:27:37.474182Z",
+  "generated_at": "2026-12-30T15:29:51.186413Z",
   "alerts": [
     {
-      "id": "GF-68B4D50CD5FDB3",
+      "id": "GF-EF281112D6F37B",
       "level": "review",
-      "title": "الجيش الإيراني: انفجار ألغام بحرية بـ4 ناقلات نفط شرقي هرمز - مبتدا",
-      "published_at": "2026-12-30T07:09:24Z",
+      "title": "Inside Israel's strikes on two covert military cyber sites in Tehran - Iran International",
+      "published_at": "2026-12-30T14:05:05Z",
       "countries": [
-        "Iran"
+        "Iran",
+        "Israel"
       ],
       "category": "security",
-      "topic": "maritime",
+      "topic": "regional",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "مبتدا",
-          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNdUVZNG5qa1UzSml3TUZJdWN5QTFqNWlUVVRFRmJMWWIyUzJhU0ZIYkJDNEtPT3NtTDJSX0NVdjk1OGhOWm9NYWJxYklSandsMXhNWnpWOGo0YnRUc0sxN2t1SlBDeFN1VmdiN1BOdkRQb0MxallGSzVscms0WGxrY2ZsaTBJODlSRk0xRXVSZVNqdG5ZQmwyalNCRVdRVEMyblRSSFExeDc0bjEzNWpoVUlxcDdBLVYyLXFJdnI0MWZ3R3RtSzhqV2FJdDhCUDJtSHBwMHRuS1BVaDVVRnZ4bzFnMl9FZHdLRlNRNms0V3dsMUp4bVhjTWYwRS11N3dSVXVpdWlkVFFYV3FobVpsaHRvYTNsaTJOdjN3WHpSOEk0VFNGQ0I3cG80QTE5YWx3YW9sUlpuVklLN1BpZlZHQVJTRmh0RUZ5TlY1TThURTJ3OFBDRlQtWnJIVFB5a3c3cmhFXzExTW1SS2ZWcW0xYWZFLWZIWDBIek1uUE1pQUlDS190aERVZ0U2RktESGRrWkFIUnhiRUhVMk9Da3pNbFdVa1FRUk1FWkxaYmM2ZW1LYlZ5NGpidzhVOEFoOUF1blZ5d2tjYjRkVlVib2dwcEtFUHBrdGtBS2RkXw?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-78BF2A7A3C7D1B",
-      "level": "review",
-      "title": "الحرس الثوري الإيراني يعلن انفجار ناقلتي نفط بمضيق هرمز ويحذر شركات الملاحة - أهل مصر",
-      "published_at": "2026-12-30T05:31:53Z",
-      "countries": [
-        "Iran"
-      ],
-      "category": "security",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "أهل مصر",
-          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPNW1FeXYwUXZ5UTJ6a2tMUDhnbmRKV2lrN2ZxVDQ5MmlUM2lGQ3VHdmxFc0Q1bGlZWERyUUdoYTVieDNOTzhjUlJVakdkNFloeEVFb2xHX2d6YzZxSlhYdEl4SVRLZFR4b0c1bUh2Wmt2VXYxQzJDVXBvN0ZFN0lNb0JWdEJ2QWlPaDVpR1Jscy1pampRYmlhYW9wNVowSVNOdVVJbF9mRm4zQnVMZVFDLVc4Z2ZPREdWRlRhbTdCenlsX0thVkgtRDc0bUpyQzVxc0lOZjktRVdZTHdMNE50YXA0a2RJVldUR3FEczY5TFRLanJ3bk85WnpBNXViNm9hdzVZc25McTJNOUxCbmZqN2ZabFpWTDVyeHZkckVSTnFCa0cyVVJjeHpSdWJ2eElQVms4cFpZV3hFREQwYV9Od1B5MTVEai1YWXR5NFNqWXE1ZFFQMWxhbTNpOWhvWHFiTU14VFE3MWh1d1c0eXhieGpyTXBvWnRZQ0JSUDQzQlA0MmYtQ0liUk9jdWhlcGZUY2d3YkZ5OXFkTkQ3TDd4VG5TV2dIZmV4eXdwUjF2aHRpLTVnSVNhc0MzMVRZRnVYRlpmZ09HMXRtUHpEbWZJMzRRREh3cmRhb2pTUFhBYVNQUmJsVEtlNDhkVm83WndpVWM3MTFOXzlIV3l5YWhodVd3TFBTQ0RUOFZKTUVnZWVLY0JSV3dCbzlvVDRBUGMzVERXWVpyWHd2UHdyenc?oc=5"
+          "name": "Iran International",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdDM3ZklVeXE0NmU4U3hJOUl5dkNuNm1qZkkyRDRZRUZHcl91VkhvMnhtWWduY3ZZTnRVZ1owZk9zR0xZbFBOWnhkS1FWd3p0RWc?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
