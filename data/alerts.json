@@ -1,62 +1,44 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T00:49:17.714384Z",
+  "generated_at": "2026-12-30T07:27:37.474182Z",
   "alerts": [
     {
-      "id": "GF-FE5B55806EE786",
+      "id": "GF-68B4D50CD5FDB3",
       "level": "review",
-      "title": "Hormuz tanker struck in 3rd UK alert of the day - DNE Africa",
-      "published_at": "2026-12-29T23:59:27Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "DNE Africa",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVzk5M095UzhEZXVzcmU2Q0tBcU1MZ2hUWHkxSUtpbXdCVUNxa2k4bmFjRERFeWtwN09FMHIyZkJZYTJmSFpaS1BFOGFCTVNHdzVTNEw4aVNZMWNKMWdFVko5MjFMWDFLQkRmZEg5Yjk?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-BD865D79C1788C",
-      "level": "review",
-      "title": "UKMTO says tanker struck by unknown projectile in Strait of Hormuz - FXStreet",
-      "published_at": "2026-12-29T23:48:16Z",
-      "countries": [],
-      "category": "transport",
-      "topic": "maritime",
-      "outlet_count": 1,
-      "article_count": 1,
-      "source_urls": [
-        {
-          "name": "FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjhiQk91YWtQaF9vcVlIUDFjY2F5czVxUmVibHFobTVrQ2UyZTYwUTUtSmh5dkliSy1kUDVkQkFJeVJScU9OU000N3RNNmNPbnR1Y05uS25UNUJFQTV2RU1oQ1pYMUY3Wk9YSGxYX3VQWFBaTUdEOXhodUVUSGJaMHNOXzMzZFZCX2loUkRzWWRIQ3RPWWZLM0pTN0NXUTE5cUlmeVlBdUIwV0pWY3c?oc=5"
-        }
-      ],
-      "context": "New public reporting; original event time/ongoing status not established.",
-      "verification": "unverified-reporting"
-    },
-    {
-      "id": "GF-75CFC27F12C93E",
-      "level": "review",
-      "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-      "published_at": "2026-12-29T23:40:15Z",
+      "title": "الجيش الإيراني: انفجار ألغام بحرية بـ4 ناقلات نفط شرقي هرمز - مبتدا",
+      "published_at": "2026-12-30T07:09:24Z",
       "countries": [
-        "Saudi",
-        "Yemen"
+        "Iran"
       ],
       "category": "security",
-      "topic": "regional",
+      "topic": "maritime",
       "outlet_count": 1,
       "article_count": 1,
       "source_urls": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5"
+          "name": "مبتدا",
+          "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNdUVZNG5qa1UzSml3TUZJdWN5QTFqNWlUVVRFRmJMWWIyUzJhU0ZIYkJDNEtPT3NtTDJSX0NVdjk1OGhOWm9NYWJxYklSandsMXhNWnpWOGo0YnRUc0sxN2t1SlBDeFN1VmdiN1BOdkRQb0MxallGSzVscms0WGxrY2ZsaTBJODlSRk0xRXVSZVNqdG5ZQmwyalNCRVdRVEMyblRSSFExeDc0bjEzNWpoVUlxcDdBLVYyLXFJdnI0MWZ3R3RtSzhqV2FJdDhCUDJtSHBwMHRuS1BVaDVVRnZ4bzFnMl9FZHdLRlNRNms0V3dsMUp4bVhjTWYwRS11N3dSVXVpdWlkVFFYV3FobVpsaHRvYTNsaTJOdjN3WHpSOEk0VFNGQ0I3cG80QTE5YWx3YW9sUlpuVklLN1BpZlZHQVJTRmh0RUZ5TlY1TThURTJ3OFBDRlQtWnJIVFB5a3c3cmhFXzExTW1SS2ZWcW0xYWZFLWZIWDBIek1uUE1pQUlDS190aERVZ0U2RktESGRrWkFIUnhiRUhVMk9Da3pNbFdVa1FRUk1FWkxaYmM2ZW1LYlZ5NGpidzhVOEFoOUF1blZ5d2tjYjRkVlVib2dwcEtFUHBrdGtBS2RkXw?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-78BF2A7A3C7D1B",
+      "level": "review",
+      "title": "الحرس الثوري الإيراني يعلن انفجار ناقلتي نفط بمضيق هرمز ويحذر شركات الملاحة - أهل مصر",
+      "published_at": "2026-12-30T05:31:53Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPNW1FeXYwUXZ5UTJ6a2tMUDhnbmRKV2lrN2ZxVDQ5MmlUM2lGQ3VHdmxFc0Q1bGlZWERyUUdoYTVieDNOTzhjUlJVakdkNFloeEVFb2xHX2d6YzZxSlhYdEl4SVRLZFR4b0c1bUh2Wmt2VXYxQzJDVXBvN0ZFN0lNb0JWdEJ2QWlPaDVpR1Jscy1pampRYmlhYW9wNVowSVNOdVVJbF9mRm4zQnVMZVFDLVc4Z2ZPREdWRlRhbTdCenlsX0thVkgtRDc0bUpyQzVxc0lOZjktRVdZTHdMNE50YXA0a2RJVldUR3FEczY5TFRLanJ3bk85WnpBNXViNm9hdzVZc25McTJNOUxCbmZqN2ZabFpWTDVyeHZkckVSTnFCa0cyVVJjeHpSdWJ2eElQVms4cFpZV3hFREQwYV9Od1B5MTVEai1YWXR5NFNqWXE1ZFFQMWxhbTNpOWhvWHFiTU14VFE3MWh1d1c0eXhieGpyTXBvWnRZQ0JSUDQzQlA0MmYtQ0liUk9jdWhlcGZUY2d3YkZ5OXFkTkQ3TDd4VG5TV2dIZmV4eXdwUjF2aHRpLTVnSVNhc0MzMVRZRnVYRlpmZ09HMXRtUHpEbWZJMzRRREh3cmRhb2pTUFhBYVNQUmJsVEtlNDhkVm83WndpVWM3MTFOXzlIV3l5YWhodVd3TFBTQ0RUOFZKTUVnZWVLY0JSV3dCbzlvVDRBUGMzVERXWVpyWHd2UHdyenc?oc=5"
         }
       ],
       "context": "New public reporting; original event time/ongoing status not established.",
