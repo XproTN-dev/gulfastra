@@ -1,7 +1,29 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T03:19:48.681181Z",
-  "alerts": [],
+  "generated_at": "2027-01-01T11:33:26.778212Z",
+  "alerts": [
+    {
+      "id": "GF-631689508744CC",
+      "level": "review",
+      "title": "مضيق هرمز وخليج عُمان تحت التهديد.. انفجارات وألغام تطارد ناقلات النفط - صوت بيروت إنترناشونال",
+      "published_at": "2027-01-01T11:20:05Z",
+      "countries": [
+        "Oman"
+      ],
+      "category": "security",
+      "topic": "maritime",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "صوت بيروت إنترناشونال",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZUFlWWc1Mlc4a3J2M3QxV1U3V3RTWDVjNGVkN2tCcUlpRkJ4d0RYX0lKMTBFTV9ISlM3SFgzQUdNN0ZQOHVTUjd0MDRld3Izb1VNUEk0REhFQWdEY0ctdmFSdVhCSVduWEFEWmxnSFlIbkc5N3AwdXBCMFIwb2hVRTBUYm5YSGhYbkNQSUp6VGlYNEx1MUNTZVFna1N2LWJDWk9rbkpBSThVN05UbWxoMWtvbTBGQzdhcW5XOGJVTklGeVh0clFJbElJX01fSDNpT2xGSWJWX1J1S1ZnUDNPb0g5ZVBuRWdsMld4YkFiVG5UVTJhbXpWdW85NFVjMFRSSmZuUkw4NHBpX1pDZmdrV081RU1wd2NrUUtfd05Takc3UWlLemw3X21UZmdnMHZnazJ0dGpWemZPdlRNOHhDTkozbGhlNEdaM0RLM0JfRkhyeF9sWk5feg?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
   "new_alert_ids": [],
   "critical_count": 0,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
