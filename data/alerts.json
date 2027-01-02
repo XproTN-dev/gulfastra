@@ -1,8 +1,561 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T19:00:33.091562Z",
-  "alerts": [],
-  "new_alert_ids": [],
-  "critical_count": 0,
+  "generated_at": "2027-01-02T00:36:28.785112Z",
+  "alerts": [
+    {
+      "id": "GF-E5083DB3E6CFBC",
+      "level": "review",
+      "title": "اعتراض صواريخ إيرانية في سماء إسرائيل وإغلاق المجال الجوي - العين الإخبارية",
+      "published_at": "2027-01-02T00:31:05Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "العين الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudWVKbTJndWF0T2k3eUZDRF9hVXpyUUl1UkRWSkFxV3QzU0czaExYMzZjX3VzYjZWQmlPTElVa25yQWU2OTN6OEZyT20tcWlrdS1QQUh3TmpkZmNVdUswRWVOdllMUQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-622B096C688DC6",
+      "level": "review",
+      "title": "انفجارات تهز تل أبيب بالتزامن مع اعتراض صواريخ إيرانية - البوابة نيوز",
+      "published_at": "2027-01-02T00:31:00Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ydG9UUXo0SmpCU2hsdkRubGw5OWV3RXlWbTJ1eXA4WXhfMEZBdHprWHoyM1EzRVUwREJGbE9meDZmS2ZhUUFVNFV0YWU?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-76897D25E98893",
+      "level": "review",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "published_at": "2027-01-02T00:30:33Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "The Guardian · Middle East",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-0DA14BE9AAADBF",
+      "level": "review",
+      "title": "انفجارات ضخمة في تل أبيب والقدس وهجمات على مدن إيرانية - الجزيرة نت",
+      "published_at": "2027-01-02T00:21:24Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "الجزيرة نت",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNb2oxMTd0eGI0NGNwTW5uNmREaXVJUGN4T1ROa3hDdUZFWnoxLVcyWEVERU9ETzB3SnRqelNWSERiUHU5SjZ6VFBDVHZrSWFCdTdRWkFmRFZXMHhQM2JobTMtdDBRRFBaTWd4ZjlWYmZKY1F0SERkaGFfMmFYMl9SaFI1dVhWcGhCQnN6TEUydDZvWWEzUlhDbG4wQUJjWVhqSU5lMlZjOXdnRXg5NXVaVmtfS3c5bzNnMUIzYS1WY1ZPaXp6UFMxVUFnN2JyNVR2YVJlOVdxZTB6Zm9YaVFyeWpxZzdnNU9GazJPcUs2TVRNOGdWWjVXRE5leW81dnVDcFlSWWpuWTl5dHFEMXhXczNMV2tJcDA3ekVDY1lRZG9yRF93dTZlSkVhdTR1RjdIZlFNVkc3YTRPSUdyYV9DMC1CRXpydnYyb2tralhJNA?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-85771719744CC9",
+      "level": "review",
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news - Oregon Public Broadcasting - OPB",
+      "published_at": "2027-01-02T00:15:22Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Oregon Public Broadcasting - OPB",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd3pES0UtV2RsejdYc093YkE2OS1FT1hab2JITUl0TURUb1VyNVlWNUdVeFZyUDlQWUk2bEs3VVdGRHpuT0ExbG1LeVZleXlJbElUVmY4VGdGSVRDMkFJZzNSb2JIYmRvd1hRQVB1dll5bV9UZmdYcDVFcHlqTnZLQkR0Z1diWHhHdzV0WjJ0VGtvSHdxNjdIUXFJVVVpaXNpc1RBZUxGYkZHQWpoV1psRzFDdlFIRHlmaDRKT3k1RXFDYXAxVkZNMUt4UDR5TVhG?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-BB664FC620D914",
+      "level": "review",
+      "title": "Iran launched strikes on Israel and U.S. military bases in response to U.S. attacks - Українські Національні Новини (УНН)",
+      "published_at": "2027-01-02T00:15:05Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0hmbEZtbGlGaUFlVnNMYU05b1I2Qjh3OGtmQ01tRkVyNFAwNERFVUVMZDNmMHNtVG9JS3h0ZTBXMUZaSjBLajMyRC00YW5nSTFXV3ZQVmZvalc5dE1ORnpGQUpUU3o5a1Vfd2xhbmJKWUpOeHdPYkw2eHRjaVZVRklEMDJDSEtFUGFsM2RobVM5NHpkazBaUDllc2FmX3F0MzRzZdIBowFBVV95cUxORkR1RGNVLVotWjViMjFqQzFIU1VzdGNMcGhIaEl6UTEyZmI1TVRIZ0NHZTk3RnVSSWEyREhNd1h4cXYxYTZiQTliODhva1k5MXBrN0VrYWZiSlhhSmM2MnNEWjRlNlctNk45N2N3aTA4TE5tbm44MTVMQXVkNTBTdkxfZFc0dnlaSUdZRXZWQXVMcUxmTFp5UU1jYXZFYVlIRWdn?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-C3BB1B9B3281A2",
+      "level": "review",
+      "title": "New U.S.-Israeli strikes on Iran put regional allies on edge - Thirteen.org",
+      "published_at": "2027-01-02T00:10:42Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Thirteen.org",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtVFR3bWJ5TndWZE8xWWlaQjRfVjBUUzNGMTV5ekw0Y3oyZUdWc21jSWV1Y1c0anBTMndDblMxekdHT3ZIaFVZSlNkS2tjM096LTd6SDctUlhjNFhOQnJXaldXczVNaVhRZHUyc0tyUHBlQ1FadnNNb2QwUzhlWjg?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-3F20BEAB9044DD",
+      "level": "review",
+      "title": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks - Anadolu Ajansı",
+      "published_at": "2027-01-02T00:03:48Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXN2V1pEcm5NWkRpUGQwMVk5a3BWcUhLdE5kcE9KY2xkMmR1MERzWFc4ekxYVWpjeHk3Smd2WGtVSXpSSW12NlhycURHTjlmWGJDNENHSlMtZ2J0RktneV80ZzRwS2daV1VFQzFVUWNNcUVoRFg2TTdMOTNsb1Z3MGh1bEZ4a1I1bWhJZDNJWFM2OU1OUDRralhvWk1id0JHUTZZd0ttMFRWeEZPckhsQ2N6SFVEVXNCQUd1Z2tnX0s3ZWY1enJ2b0RiNC00WkRkcld3?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-D3D2C01D241CF7",
+      "level": "review",
+      "title": "Trump announces joint US-Israel strikes on Iran, explosions reported across the country - DW.com",
+      "published_at": "2027-01-01T23:57:25Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NNEpDc3B2TGRXcjhVOVVrRENMUm14VjBKQnd4YS1YdGhEMm42RlhSdWQ1U3hvOXVFamlQUU1jOTlPZnJFLXpRbW50SmFaSmxfMXBMMmJZN0drWjdwZTJpTzhLb2haUEZKZVFXM0R5Z3dwcjJGTUZva1didkE?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-971CE1EDB16BD0",
+      "level": "review",
+      "title": "Is It Safe to Fly to Dubai and Doha? UK Travel Advice Changes After New Strikes on Iran - BBN Times",
+      "published_at": "2027-01-01T23:53:28Z",
+      "countries": [
+        "Iran",
+        "Qatar",
+        "UAE"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1hSaEdyQ3UyWGVQYTA1QXA3ZzV2aFRFYVpRbjJTaDFQNUhfSWdHMThoT216WmdWbHJtRldkM3NJNE02TnZNbU1mTG9nT3FGZW44MG5kMVFXd0ZNMjhpOExFU2dnaFlRRXVjSDZJa2xEOHo1Z3ZpbmZvVDNxTnA0LURlcFNoNFpFOVR0YzlkTQ?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-489BBF7755174D",
+      "level": "review",
+      "title": "2027 Israel-U.S.-Iran war • Israel, U.S. launch strikes on Iran; IDF orders Israelis to stay near shelters - Haaretz",
+      "published_at": "2027-01-01T23:53:00Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSnpvbEFYdEhqU0VkUHNPaTJwZHh4SXRUQS1CUVl4Mi1fQVRtZEVwR2UzY3N2Ny1hTnh4SXdqRGNyc3VtaEFjMHEwcVZRQXY1YVdoRHZmNy04cUJ2VDEwWWdiZnV2SjJWVWdiX2EtZWdUSGh0VzFqcGVCV1UzX1otRldSUFVfekhiNmF6X3NNcDJPUnZNVDBFNXJOLUtFaDR1YlpQbW02SFJVSjNCRXpFYkhSOFFtZUxlWU45RUZjTHJGODh5dWx0aXhBYWI0QnhGV0hiV0NvY2tzaFBNSkZOQzduS2tfRklaX3hEM1VxNUhEVFRnRVg3NlgzSVBRcllJZndMT2VCYndGekpLNDU3eEln?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-6BF113CA0A2CF1",
+      "level": "review",
+      "title": "التلفزيون الإيراني: انفجارات في طهران وكرج وتفعيل أنظمة الدفاع الجوي - البوابة نيوز",
+      "published_at": "2027-01-01T23:51:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "البوابة نيوز",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrYmhISnQ2bExSR0JKdzJkVGdkUy1WZzBfb0dlb2ZVR3lQRThnYXhCSVR1a3ZuRG1yZ0hNNDNYRklXRENGbm9NTEpiSDM?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-999CE55F72A2A1",
+      "level": "critical-reporting",
+      "title": "Trump says US struck Iran in missile, aerial and drone attack - Middle East Eye",
+      "published_at": "2027-01-01T23:43:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 3,
+      "article_count": 3,
+      "source_urls": [
+        {
+          "name": "Middle East Eye",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0NvZW00RnZfQUswMktZLUZBcnNGdFJIckYzbEJsWlViZHdoSkJOZzBfYk5iSkZxc01lSjRtQXU0NG04R240T1pLZ1pHYXhObXkxOVRCd3phSHFaTHA5SjdqQ21QaUVPVm1WeGdENFJpc2dzNFo2WmJ5WHE2bU15NDlBZ01vZzlzenBQTGxRQzZfN0hFTExzZ0dPWHptbFlxQ3pfRmV0b1I5Ujg1a1lYWENINUY?oc=5"
+        },
+        {
+          "name": "Japan Wire by Kyodo News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53aFVSWFlOemFsRWticzhuRWtRSUNfUGN5RXVtSjlxcm1RSklpTEZ5QUh2QjJ2TjJCSjU0NVNYNUZxQmtib2hrQnlVaHVNajFFanhGa2VydkxIZw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-1928AB0BE0C1AB",
+      "level": "review",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "published_at": "2027-01-01T23:42:40Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Al Jazeera RSS",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-55178BF5A190E0",
+      "level": "review",
+      "title": "Israel closes airspace and shuts down Ben Gurion Airport following strikes on Iran - Ynetnews",
+      "published_at": "2027-01-01T23:40:45Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "aviation",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFS1FDbU9DVGtHNmVzWTlUN2ljSE82VXhvcEg1U1dNRWxSWjB6R0ZkeTNKUVZFMzBkOUJlSGNsVDVaaUE2Nk1VMkM2Z1otTFd1YW9WUUFB?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-1F10F2E59D5016",
+      "level": "review",
+      "title": "الجيش الإسرائيلي: الضربات على إيران استهدفت قادة عسكريين وأنظمة دفاع جوي - LBCI Lebanon",
+      "published_at": "2027-01-01T23:39:32Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "interception",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "LBCI Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQMWVFQjRlXzJaRjIwVUh2eVFYMnk5ZFFTdmRtdHh4ZktkaDRydHFGOTNZQTdHb2E3aHFOZUFDQVZ2ZG12NGc2dmZ6NmVxVFdadEppc3MyZFJiNHAzV0NORC0xMWNjeTZ1dVZpY0pNRlc2TnNDaXBpektocVpSX0oxRUJXOVdfOENOTFRNU1ZUX2FnQl9WbkJ5VUllemNPSzhUUGVSR3Q5dDk4T1c1djJLU2g2SWdBdkVBRnZzNFpXQUl6VUF5S3EzMmtYV00xVGpqckNPYkRkRUh6MTNlWXhJQXVwck5Sa1hPMW5mMVhhWC0yM2ZXaFJNWFBVd3Joc1ZKRXR6THdjSUlLTUNsbzFkcFQ5c0dFNGpERnhQOXRjYkg1RUZaaVd6NDRfQkVzOG5UQkdWSlFJdFBXSVZtQ2wwT25zbFdxcEJtd210RlJMZUMwS3Z6ZWcwY21OemdzYXhTN3JoQlZTdDlfODlWb251eVk1MEdkaEVfY2JGYkhwN3I4QjFxSkVUbzBDejNCTUhGbDV6WlVPRUZ5b0lNbUgyTndNVzJKZWtkUzMzX2lvQUFVdThpNFp0R2xma1p3ZWRUWXUwbVAwWkIzNS1tWXVZOXdETlc4ZnBDX0xVR3RYR2ZheG5CMnpjeEItdmhPSnNaV3hQNzNHTkQzZjBkSWx2ZktKMlR3QTEzNkVVcUtDeVN4VGcyY2dNMnNYNHgyTWFCd1NvZWZyT3g3OVZqdHBMRXotMFV5UUx1allHaXluVkRFOEg4TXctbVc4bTNlY1cx?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-E6FC5410863016",
+      "level": "review",
+      "title": "دوي أكثر من 20 انفجارًا في طهران.. والتلفزيون الإيراني يعلن تفعيل الدفاع الجوي - أهل مصر",
+      "published_at": "2027-01-01T23:31:18Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "أهل مصر",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPUTlGdjJveHhfaUFVX01wcVYxbi02TDNZSmo1MEQ0RlgzWWtWVVNxa01NOUZRU0VJMFp3aV8xMjh6TUcxN1BLNk5FakNqc3pHUTJSTHhBSGxRU3ZtdUxvczd0d29EU1daRnpidnQ0SG9xNndMQU90WUpiXzNEQU8zdmFLM1lhTDNHZThMaHRKUUhWOF8xb2hjdklSUDVXemQ4T25wdFdWOF9nQ2owaEFtVDJycmlpV0ZNVGdsZjJ1NWdnVmZCakM4NzRiU3YwTFZHRXFfYWJ3TWU1czZqbFZtdU5WWmdFVUhNd1ZYbktFQUJUV2lDTjZON04zLTJhMkdpeEYwZk5OWE1jSVNsbmU3RVpoQWlMTkxHUnZYVzRmMm1pLUtFRms2Uk5CQU5Kc1l3X1FsWkxTNXhPM1IwaFg2QUdRQTJna0IwYlhzMzlJZTB1MTlrZ1VtVFNnYzEyenR4ck1halppMGNnMWFQc1BBU1U2bHV1VS1qMmlLWEM4SUNXRDFmTGc?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-CAD49DC1FF0DFE",
+      "level": "review",
+      "title": "US and Israel launch new strikes on Iran - Politico",
+      "published_at": "2027-01-01T23:28:00Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Politico",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZk5aNUZ1ZmFtSlBQOVdES3FoMnpIM3lMWnk4ZVJPTGc0VHVwczRaS2xEbURWX29sVFVoT3luN1J1UDJqUGlZdG4tV0tSZDgtazNjUEM1dnZPS04xeEYyVWk0Q2NFcnQzM1hHM293R3djN0FhMzBld1hzWFBucFRJOEZheTNIcE0?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-F3DAED9CE808FF",
+      "level": "review",
+      "title": "إيران تطلق صواريخ باتجاه إسرائيل.. صفارات الإنذار تدوي وإغلاق المجال الجوي الإسرائيلي أمام الرحلات #عاجل - جو 24",
+      "published_at": "2027-01-01T23:26:15Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "جو 24",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyY1VCUTV2emtVbjVxbGRuTHlNNHN4MHpQUWVtcDNuWmZzdW1QTFZhWERhb1ZPT1ItLWFuaHZiaXNMQzZsSmc?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-729EE4590C0D87",
+      "level": "review",
+      "title": "ترامب يعلن ضرب إيران بهجوم صاروخي وجوي غير مسبوق: إذا استهدفت منشآت الطاقة في المنطقة فسنمحو طاقتها واقتصادها - صحيفة عاجل",
+      "published_at": "2027-01-01T23:19:00Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "missile",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "صحيفة عاجل",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wNkRuU3BGOW9ldVgycGw4dXROSzBiVy10TGZza2lwLUhrMkItOXNGekFJclQtUy1aMzBGUVd0VWIxOVl6dlhHZjMtRFg3bzJ5?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-BFFBFCAF50045F",
+      "level": "review",
+      "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated' - PBS",
+      "published_at": "2027-01-01T23:16:01Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2VCSUtXQ2ZuTHRZV2tCWDB1N0NyRHR4d29qSzZYTV9RdUcxY0F6RkY2YW16T0R3YzlXT1FXVXF0VXY2c21DaXZyMGp3Z1l3YjQ5dldYdVNPaEtVMThUYUZERnRhR3dXS3RhLXJPaWo5emtBdW1xckJ3SDR0eU9PSzlQNzl6V05XRWtXWE9BeEFnVXZKLUN1amJnbVdnaEk2ams3dml1ZFVhd2JWWV9aTkt2QzlvZWlVMy1rVWpjaHI2eVdLRF9Uc1V1WEbSAdIBQVVfeXFMUHgtQlhjU2RZc2xlTGNCLXNRRFg5Um94Y1ZOYm1KckxpTFZNT2dxWU1QbU40TV9kZVNPUXFveXpqNUw5RWJDNnNUcGthNk54S1FXZUV4cEVuMS1TUjJPalJwSWxRbXp5bFprVVhzLTBSaVpLckZLTHcydWZSQkwwQ09IcHd0WEVFS1A4MWZmeFotbnlZWVJfMnM4YXotMkRhR0V5dmd5M1IzODFvNmUzNXU4eXpwQ09MX3ZUXzJJTFVKS3Rfcm5rdVl1dEJqbnFQT2xn?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-81A6D409F739B4",
+      "level": "review",
+      "title": "دوي انفجارات في غزيرات ورصد مقاتلات في العراق وسوريا - النجاح الإخباري",
+      "published_at": "2027-01-01T23:07:34Z",
+      "countries": [
+        "Iraq"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "النجاح الإخباري",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12cW1mbGVpa1h5cnhJTGswMHgwVWJiSm41TnpXNkRUYi1EcTluUEZZbUVOWHloSzRFak5kWVVza2Qya0RUX3V4d1pzQThmV3owWW1lejRoRXFNdW9XaHFuMjktcmRCc015c1pTV1JJV2M?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-1ED3770DB9EA30",
+      "level": "review",
+      "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
+      "published_at": "2027-01-01T22:56:14Z",
+      "countries": [
+        "Saudi",
+        "Yemen"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-0D1D341C860436",
+      "level": "review",
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "published_at": "2027-01-01T22:48:52Z",
+      "countries": [
+        "Iran"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "The Guardian · Middle East",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    },
+    {
+      "id": "GF-6C27BBFF13F9E6",
+      "level": "review",
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
+      "published_at": "2027-01-01T22:48:41Z",
+      "countries": [
+        "Iran",
+        "Israel"
+      ],
+      "category": "security",
+      "topic": "regional",
+      "outlet_count": 1,
+      "article_count": 1,
+      "source_urls": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5"
+        }
+      ],
+      "context": "New public reporting; original event time/ongoing status not established.",
+      "verification": "unverified-reporting"
+    }
+  ],
+  "new_alert_ids": [
+    "GF-999CE55F72A2A1"
+  ],
+  "critical_count": 1,
   "notice": "CRITICAL REPORTING means multiple named outlets published related headlines. This is NOT confirmation, real-time detection or official emergency advice."
 }
